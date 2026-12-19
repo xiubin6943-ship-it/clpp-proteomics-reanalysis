@@ -1,0 +1,7 @@
+background	background_value	nominal_candidates_screened	contained	outside	contained_pct_of_background	rule
+union_2202	2202	332	286	46	12.99	ProteinPilot GN= locus union across the three PXD034842 runs
+crosswalk_annotated_1433	1433	265	219	46	15.28	product-annotated candidates inside the 1433-locus annotated subset
+tested_transcriptome_3374	3374	332	332	0	9.84	all mapped candidates are members of the tested transcriptome
+accession_joined_contained_220	2202	220	220	0	9.99	candidates joined by RefSeq/UniProt accession and contained in the union
+contained_candidate_set_286	2202	286	286	0	12.99	set tested in Table 2 and Table S3.5
+contained_annotated_219	1433	219	219	0	15.28	set tested in Table S3.6

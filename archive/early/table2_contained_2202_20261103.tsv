@@ -1,0 +1,8 @@
+Functional category	Measured proteins (2202-locus union)	Candidates	OR vs measured proteome (95% CI)	P	q	OR vs tested transcriptome	q
+Cofactor, heme, iron and respiration	47	13	2.69 (1.42-5.12)	0.006527	0.01142	3.16	0.002093
+Envelope, transport and secretion	196	51	2.66 (1.88-3.76)	2.89e-07	2.023e-06	1.85	0.001693
+Central and secondary metabolism	350	70	1.90 (1.41-2.56)	5.842e-05	0.0001363	1.79	0.0009861
+Proteostasis and protein quality control	60	6	0.79 (0.35-1.80)	0.6956	0.6956	0.87	0.8436
+Other annotated	609	67	0.78 (0.58-1.04)	0.0893	0.1042	0.62	0.001693
+Unannotated	769	67	0.53 (0.40-0.71)	7.93e-06	2.776e-05	0.76	0.06406
+Information flow	171	12	0.50 (0.28-0.90)	0.01277	0.01788	0.52	0.02766

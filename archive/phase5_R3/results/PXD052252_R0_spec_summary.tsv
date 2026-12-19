@@ -1,0 +1,3 @@
+contrast	spec_id	unit	eligibility	candidate_definition	background	annotation	n_units_total	n_eligible	n_background	n_background_annotated	n_candidate_full	n_candidate_full_annotated	n_candidate_tested	n_terms	coverage_background	coverage_candidate_full	coverage_gap_pp
+primary	R0	PG	E_two	C_label	B_all	A_union	1863	1456	1456	1267	125	110	125	1026	0.8701923076923077	0.88	0.9807692307692295
+secondary	R0	PG	E_two	C_label	B_all	A_union	1863	1442	1442	1250	146	122	146	1010	0.8668515950069348	0.8356164383561644	-3.123515665077037

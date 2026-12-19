@@ -1,0 +1,9 @@
+Table S2. The seven disjoint functional categories and the product-description keywords that assign each locus to exactly one category, in the fixed decision priority shown.		
+priority_order	category	matched_product_description_keywords
+1	proteostasis_quality_control	chaperone; heat shock; protease; peptidase; clp; clpx; clpp; atp-dependent; hslu; hslv; lon protease; ftsh; proteasome; foldase; disulfide; groel; groes; dnak; dnaj; grpe; molecular chaperone
+2	cofactor_heme_iron_respiration	heme; haem; cytochrome; ferredoxin; iron; ferritin; ferric; siderophore; bacterioferritin; nitrate reductase; nitrite reductase; cbb3; oxidase; nitrogenase; molybdopterin; cobalamin; porphyrin; coproporphyrinogen
+3	envelope_transport_secretion	transport; permease; porin; efflux; abc transporter; transporter; outer membrane; inner membrane; membrane protein; secretion; secretin; lipoprotein; virb; type iv; ompa; omp25; bep
+4	information_flow	polymerase; ribosomal; trna; rrna; transcription; translation; sigma factor; repressor; elongation factor; initiation factor; methyltransferase; restriction; crispr; replication; recombinase; helicase; topoisomerase; integrase
+5	central_and_secondary_metabolism	synthase; synthetase; dehydrogenase; reductase; kinase; isomerase; lyase; lyases; hydrolase; transferase; oxidoreductase; decarboxylase; aminotransferase; mutase; phosphatase; aldolase
+6	other_annotated	(product description present but matched none of the above)
+7	unannotated	(no NCBI product description available)

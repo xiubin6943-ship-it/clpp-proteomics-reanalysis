@@ -1,0 +1,338 @@
+accession_raw	uniprot_accession	primary_locus_tag	gene_symbol	refseq_protein_accession	crosswalk_match_basis	crosswalk_mapping_confidence_english	log2FC	q_value	regulation	protein_name
+tr|Q2YJW2|Q2YJW2_BRUA2	Q2YJW2		nosZ		gene_symbol	not_assigned	2.448744256	1.69e-11	up_in_Delta_clpP	Nitrous-oxide reductase
+sp|Q2YJB2|BHUA_BRUA2	Q2YJB2	BAB2_1150	bhuA	WP_006099340.1	uniprot_accession	reference_annotation	-3.484837324	2.07e-11	down_in_Delta_clpP	Heme transporter BhuA
+tr|Q2YKT9|Q2YKT9_BRUA2	Q2YKT9	BAB2_0559		WP_002969323.1	uniprot_accession	reference_annotation	-1.784698689	2.07e-11	down_in_Delta_clpP	Hydantoinase/oxoprolinase:Hydantoinase B/oxoprolinase
+sp|Q2YKR5|UGPB_BRUA2	Q2YKR5		ugpB		gene_symbol	not_assigned	-3.598571022	4.19e-11	down_in_Delta_clpP	sn-glycerol-3-phosphate-binding periplasmic protein UgpB
+tr|Q2YRN2|Q2YRN2_BRUA2	Q2YRN2	BAB1_1508	carB	WP_002964595.1	uniprot_accession	reference_annotation	-1.664690079	4.31e-11	down_in_Delta_clpP	Carbamoyl-phosphate synthase large chain
+sp|Q2YRK5|MASZ_BRUA2	Q2YRK5	BAB1_1663	glcB	WP_002966937.1	uniprot_accession	reference_annotation	-1.855826809	2.92e-10	down_in_Delta_clpP	Malate synthase G
+tr|Q2YPN9|Q2YPN9_BRUA2	Q2YPN9	BAB1_0018		WP_002970910.1	uniprot_accession	reference_annotation	-5.009493632	8.93e-10	down_in_Delta_clpP	Biotin/lipoyl attachment:Biotin-requiring enzyme, attachment site:Carbamoyl-phosphate synthase L chain, ATP-binding:Carbamoyl
+tr|Q2YP95|Q2YP95_BRUA2	Q2YP95	BAB1_0241		WP_002967115.1	uniprot_accession	reference_annotation	2.843233497	7.94e-09	up_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase
+sp|Q2YLU0|SECA_BRUA2	Q2YLU0	BAB1_1946	secA	WP_002965012.1	uniprot_accession	reference_annotation	1.352352441	1.63e-08	up_in_Delta_clpP	Protein translocase subunit SecA
+tr|Q2YJY3|Q2YJY3_BRUA2	Q2YJY3		narH		gene_symbol	not_assigned	2.290134187	2.27e-08	up_in_Delta_clpP	Cytochrome c heme-binding site:4Fe-4S ferredoxin, iron-sulfur binding domain:Nitrate reductase, beta subunit
+tr|Q2YP88|Q2YP88_BRUA2	Q2YP88	BAB1_0248		WP_002965491.1	uniprot_accession	reference_annotation	2.316524291	4e-08	up_in_Delta_clpP	L-fuconate dehydratase
+tr|Q2YJV3|Q2YJV3_BRUA2	Q2YJV3	BAB2_0938		WP_002967363.1	uniprot_accession	reference_annotation	-1.26518367	6.63e-08	down_in_Delta_clpP	Periplasmic binding protein/LacI transcriptional regulator
+sp|Q2YK44|PHK_BRUA2	Q2YK44	BAB2_0836		WP_002967332.1	uniprot_accession	reference_annotation	1.497583411	7.96e-08	up_in_Delta_clpP	Probable phosphoketolase
+tr|Q2YIG7|Q2YIG7_BRUA2	Q2YIG7	BAB2_0335		WP_002965745.1	uniprot_accession	reference_annotation	-1.689337436	1.36e-07	down_in_Delta_clpP	NADH:flavin oxidoreductase/NADH oxidase
+tr|Q2YL14|Q2YL14_BRUA2	Q2YL14	BAB2_0476		WP_002965881.1	uniprot_accession	reference_annotation	2.268538718	1.39e-07	up_in_Delta_clpP	Glutamate--cysteine ligase
+tr|Q2YKU0|Q2YKU0_BRUA2	Q2YKU0		fliY		gene_symbol	not_assigned	-2.819114971	1.7e-07	down_in_Delta_clpP	Solute-binding protein/glutamate receptor:Bacterial extracellular solute-binding protein, family 3
+tr|Q2YPP2|Q2YPP2_BRUA2	Q2YPP2	BAB1_0051		WP_002965301.1	uniprot_accession	reference_annotation	-2.22659781	2.36e-07	down_in_Delta_clpP	DUF1775 domain-containing protein
+tr|Q2YKU9|Q2YKU9_BRUA2	Q2YKU9	BAB2_0547		WP_002967274.1	uniprot_accession	reference_annotation	-4.056923568	5.21e-07	down_in_Delta_clpP	Bacterial extracellular solute-binding protein, family 1
+tr|Q2YQK6|Q2YQK6_BRUA2	Q2YQK6		cobN		gene_symbol	not_assigned	-1.338241109	5.21e-07	down_in_Delta_clpP	CobN/magnesium chelatase
+tr|Q2YQE3|Q2YQE3_BRUA2	Q2YQE3	BAB1_1362		WP_002964457.1	uniprot_accession	reference_annotation	-2.383566122	7.57e-07	down_in_Delta_clpP	Periplasmic binding protein/LacI transcriptional regulator
+tr|Q2YP63|Q2YP63_BRUA2	Q2YP63	BAB1_0211		WP_002965457.1	uniprot_accession	reference_annotation	1.850906273	7.57e-07	up_in_Delta_clpP	Aldehyde dehydrogenase
+tr|Q2YK11|Q2YK11_BRUA2	Q2YK11	BAB2_0869	bepF	WP_002967341.1	uniprot_accession	reference_annotation	2.150975473	1.01e-06	up_in_Delta_clpP	Secretion protein HlyD
+tr|Q2YKZ2|Q2YKZ2_BRUA2	Q2YKZ2	BAB2_0502		WP_002969318.1	uniprot_accession	reference_annotation	-2.977295943	1.29e-06	down_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):Substrate-binding region of ABC-type glycine betaine transport system
+tr|Q2YKT2|Q2YKT2_BRUA2	Q2YKT2	BAB2_0566		WP_002965966.1	uniprot_accession	reference_annotation	1.77818278	1.44e-06	up_in_Delta_clpP	Aldehyde dehydrogenase
+tr|Q2YM50|Q2YM50_BRUA2	Q2YM50	BAB1_1563		WP_002969587.1	uniprot_accession	reference_annotation	-3.28799424	1.5e-06	down_in_Delta_clpP	Purine nucleoside permease
+sp|Q2YJA9|LIVB5_BRUA2	Q2YJA9	BAB2_1153		WP_002966589.1	uniprot_accession	reference_annotation	1.979176476	1.55e-06	up_in_Delta_clpP	Leu/Ile/Val-binding protein homolog 5
+tr|Q2YQQ0|Q2YQQ0_BRUA2	Q2YQQ0	BAB1_2182		WP_002967051.1	uniprot_accession	reference_annotation	-3.662473164	3.14e-06	down_in_Delta_clpP	Cytosol aminopeptidase
+tr|Q2YNA6|Q2YNA6_BRUA2	Q2YNA6	BAB1_0776		WP_002963891.1	uniprot_accession	reference_annotation	-1.830249553	3.89e-06	down_in_Delta_clpP	Uncharacterized protein
+sp|Q2YLP7|LEUC_BRUA2	Q2YLP7		leuC		gene_symbol	not_assigned	2.134876758	4.21e-06	up_in_Delta_clpP	3-isopropylmalate dehydratase large subunit
+sp|Q2YQD8|URE12_BRUA2	Q2YQD8	BAB1_1378	ureC2	WP_002966881.1	uniprot_accession	reference_annotation	1.98884332	4.21e-06	up_in_Delta_clpP	Urease subunit alpha 2
+tr|Q2YQ47|Q2YQ47_BRUA2	Q2YQ47	BAB1_1043		WP_002966822.1	uniprot_accession	reference_annotation	1.521712593	4.66e-06	up_in_Delta_clpP	Uncharacterized protein
+tr|Q2YK02|Q2YK02_BRUA2	Q2YK02	BAB2_0880		WP_002966265.1	uniprot_accession	reference_annotation	3.159047274	4.81e-06	up_in_Delta_clpP	DUF3597 domain-containing protein
+tr|Q2YLB2|Q2YLB2_BRUA2	Q2YLB2	BAB2_0289		WP_002972123.1	uniprot_accession	reference_annotation	-1.723714909	4.83e-06	down_in_Delta_clpP	Pyruvate decarboxylase
+tr|Q2YLV2|Q2YLV2_BRUA2	Q2YLV2	BAB1_1968	cysK	WP_006076866.1	uniprot_accession	reference_annotation	-3.488973968	5.77e-06	down_in_Delta_clpP	Cysteine synthase
+sp|Q2YPX3|LON_BRUA2	Q2YPX3	BAB1_1130	lon	WP_002966840.1	uniprot_accession	reference_annotation	1.554656979	5.77e-06	up_in_Delta_clpP	Lon protease
+sp|Q2YNA7|SYDND_BRUA2	Q2YNA7		aspS		gene_symbol	not_assigned	-1.309212678	5.77e-06	down_in_Delta_clpP	Aspartate--tRNA(Asp/Asn) ligase
+tr|Q2YLZ5|Q2YLZ5_BRUA2	Q2YLZ5		recN		gene_symbol	not_assigned	1.868730488	5.99e-06	up_in_Delta_clpP	DNA repair protein RecN
+tr|Q2YNN5|Q2YNN5_BRUA2	Q2YNN5	BAB1_0932		WP_002966792.1	uniprot_accession	reference_annotation	1.593314592	7.3e-06	up_in_Delta_clpP	DD-transpeptidase
+sp|Q2YLH5|ACSA_BRUA2	Q2YLH5	BAB1_1819	acs	WP_002964888.1	uniprot_accession	reference_annotation	-1.827797647	7.66e-06	down_in_Delta_clpP	Acetyl-coenzyme A synthetase
+tr|Q2YKE7|Q2YKE7_BRUA2	Q2YKE7	BAB2_0713		WP_002966105.1	uniprot_accession	reference_annotation	-2.531007642	8.72e-06	down_in_Delta_clpP	Dihydrolipoamide acetyltransferase component of pyruvate dehydrogenase complex
+sp|Q2YNA4|BPT_BRUA2	Q2YNA4	BAB1_0778	bpt	WP_002963894.1	uniprot_accession	reference_annotation	2.781890099	9.9e-06	up_in_Delta_clpP	Aspartate/glutamate leucyltransferase
+tr|Q2YIE9|Q2YIE9_BRUA2	Q2YIE9	BAB2_0050		WP_002966528.1	uniprot_accession	reference_annotation	2.407966805	1.01e-05	up_in_Delta_clpP	Heat shock protein Hsp20
+tr|Q2YS19|Q2YS19_BRUA2	Q2YS19	BAB1_1489		WP_002971090.1	uniprot_accession	reference_annotation	-1.894632666	1.07e-05	down_in_Delta_clpP	Uncharacterized protein
+tr|Q2YP92|Q2YP92_BRUA2	Q2YP92	BAB1_0244		WP_002965488.1	uniprot_accession	reference_annotation	2.34778016	1.15e-05	up_in_Delta_clpP	Oxidoreductase, N-terminal
+tr|Q2YP89|Q2YP89_BRUA2	Q2YP89	BAB1_0247		WP_002967116.1	uniprot_accession	reference_annotation	1.766211676	1.15e-05	up_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):Fumarylacetoacetate (FAA) hydrolase
+tr|Q2YPV5|Q2YPV5_BRUA2	Q2YPV5		aceF		gene_symbol	not_assigned	-1.940842759	1.19e-05	down_in_Delta_clpP	Acetyltransferase component of pyruvate dehydrogenase complex
+tr|Q2YJU8|Q2YJU8_BRUA2	Q2YJU8	BAB2_0943	nirK	WP_002966326.1	uniprot_accession	reference_annotation	2.109383844	1.27e-05	up_in_Delta_clpP	Copper-containing nitrite reductase
+tr|Q2YLS0|Q2YLS0_BRUA2	Q2YLS0		sucC		gene_symbol	not_assigned	2.829616463	1.31e-05	up_in_Delta_clpP	Succinate--CoA ligase [ADP-forming] subunit beta
+tr|Q2YM26|Q2YM26_BRUA2	Q2YM26		rpoD		gene_symbol	not_assigned	1.321691286	1.33e-05	up_in_Delta_clpP	RNA polymerase sigma factor RpoD
+sp|Q2YPD5|URE11_BRUA2	Q2YPD5		ureC1		unmapped	unmapped	-3.142694183	1.87e-05	down_in_Delta_clpP	Urease subunit alpha 1
+tr|Q2YQ38|Q2YQ38_BRUA2	Q2YQ38	BAB1_1054		WP_002966823.1	uniprot_accession	reference_annotation	1.585470096	1.94e-05	up_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):YcjX-like protein
+tr|Q2YNC4|Q2YNC4_BRUA2	Q2YNC4	BAB1_0793	hppA	WP_002963908.1	uniprot_accession	reference_annotation	-2.458549931	2.17e-05	down_in_Delta_clpP	K(+)-insensitive pyrophosphate-energized proton pump
+tr|Q2YL95|Q2YL95_BRUA2	Q2YL95	BAB2_0014		WP_002969261.1	uniprot_accession	reference_annotation	-2.383459035	2.33e-05	down_in_Delta_clpP	Eubacterial/plasma membrane H+-transporting two-sector ATPase, C subunit:AMP-dependent synthetase and ligase
+tr|Q2YQI1|Q2YQI1_BRUA2	Q2YQI1		serC		gene_symbol	not_assigned	-1.385969517	2.48e-05	down_in_Delta_clpP	Phosphoserine transaminase
+tr|Q2YPW4|Q2YPW4_BRUA2	Q2YPW4		ntrC		gene_symbol	not_assigned	-1.334035489	2.48e-05	down_in_Delta_clpP	DNA-binding transcriptional regulator NtrC
+tr|Q2YRL5|Q2YRL5_BRUA2	Q2YRL5	BAB1_1537		WP_002964625.1	uniprot_accession	reference_annotation	-2.51727168	2.96e-05	down_in_Delta_clpP	Bacterial regulatory protein, MarR family
+tr|Q2YQI3|Q2YQI3_BRUA2	Q2YQI3	BAB1_1697	serA	WP_002964775.1	uniprot_accession	reference_annotation	-1.161901874	2.96e-05	down_in_Delta_clpP	D-3-phosphoglycerate dehydrogenase
+tr|Q2YRL8|Q2YRL8_BRUA2	Q2YRL8	BAB1_1534		WP_002966909.1	uniprot_accession	reference_annotation	-3.044489521	3.3e-05	down_in_Delta_clpP	Beta-lactamase-like
+tr|Q2YMN5|Q2YMN5_BRUA2	Q2YMN5	BAB1_0553	wbkA	WP_002969840.1	uniprot_accession	reference_annotation	-1.796924756	3.37e-05	down_in_Delta_clpP	Glycosyl transferase, group 1
+tr|Q2YP94|Q2YP94_BRUA2	Q2YP94	BAB1_0242		WP_002965486.1	uniprot_accession	reference_annotation	2.710977814	3.62e-05	up_in_Delta_clpP	Mandelate racemase/muconate lactonizing enzyme
+tr|Q2YPS4|Q2YPS4_BRUA2	Q2YPS4		pgm		gene_symbol	not_assigned	1.832463947	3.63e-05	up_in_Delta_clpP	Phosphoglucomutase/phosphomannomutase:Phosphogluc omutase/phosphomannomutase C terminal:Phosphoglucomutase/phosphomannomutase
+tr|Q2YIK8|Q2YIK8_BRUA2	Q2YIK8	BAB2_0233		WP_002971189.1	uniprot_accession	reference_annotation	1.348608942	3.65e-05	up_in_Delta_clpP	Heme transporter BhuA
+tr|Q2YS32|Q2YS32_BRUA2	Q2YS32		ilvB		gene_symbol	not_assigned	1.458360843	3.9e-05	up_in_Delta_clpP	Acetolactate synthase
+sp|Q2YK66|Y3312_BRUA2	Q2YK66	BAB2_0812		WP_002966198.1	uniprot_accession	reference_annotation	-1.263736788	3.91e-05	down_in_Delta_clpP	Putative ABC transporter peptide-binding protein BAB2_0812
+sp|Q2YQB2|MNMA_BRUA2	Q2YQB2		mnmA		unmapped	unmapped	1.699139183	3.96e-05	up_in_Delta_clpP	tRNA-specific 2-thiouridylase MnmA
+tr|Q2YN08|Q2YN08_BRUA2	Q2YN08	BAB1_0675	hemN	WP_002963799.1	uniprot_accession	reference_annotation	1.526794212	4.01e-05	up_in_Delta_clpP	Coproporphyrinogen-III oxidase
+tr|Q2YQU1|Q2YQU1_BRUA2	Q2YQU1	BAB1_2141		WP_002965202.1	uniprot_accession	reference_annotation	-1.375356591	4.06e-05	down_in_Delta_clpP	PBP_domain domain-containing protein
+tr|Q2YJ52|Q2YJ52_BRUA2	Q2YJ52	BAB2_0113		WP_002966466.1	uniprot_accession	reference_annotation	-1.273504343	4.36e-05	down_in_Delta_clpP	Bacterial extracellular solute-binding protein, family 1
+tr|Q2YPW3|Q2YPW3_BRUA2	Q2YPW3	BAB1_1141		WP_002964246.1	uniprot_accession	reference_annotation	-2.258676549	4.86e-05	down_in_Delta_clpP	Histidine kinase
+tr|Q2YP45|Q2YP45_BRUA2	Q2YP45	BAB1_0194	cysN	WP_002967101.1	uniprot_accession	reference_annotation	1.650552727	4.86e-05	up_in_Delta_clpP	Multifunctional fusion protein
+tr|Q2YKU7|Q2YKU7_BRUA2	Q2YKU7	BAB2_0551		WP_002967276.1	uniprot_accession	reference_annotation	-3.568620805	5.06e-05	down_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase
+sp|Q2YQV1|DNAJ_BRUA2	Q2YQV1		dnaJ		gene_symbol	not_assigned	1.571003735	5.46e-05	up_in_Delta_clpP	Chaperone protein DnaJ
+tr|Q2YJT8|Q2YJT8_BRUA2	Q2YJT8	BAB2_0953		WP_002966336.1	uniprot_accession	reference_annotation	2.436284077	6.17e-05	up_in_Delta_clpP	Chaperonin clpA/B:ATP/GTP-binding site motif A (P-loop)
+tr|Q2YRZ8|Q2YRZ8_BRUA2	Q2YRZ8	BAB1_1744		WP_002966954.1	uniprot_accession	reference_annotation	2.952521621	6.51e-05	up_in_Delta_clpP	AMP-dependent synthetase and ligase
+tr|Q2YLF6|Q2YLF6_BRUA2	Q2YLF6	BAB1_1796		WP_002964867.1	uniprot_accession	reference_annotation	-2.90695537	7.220000000000001e-05	down_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):Mitochondrial substrate carrier:ABC transporter:AAA ATPase
+sp|Q2YLF8|LIVB1_BRUA2	Q2YLF8	BAB1_1794		WP_002966965.1	uniprot_accession	reference_annotation	-2.682001938	7.220000000000001e-05	down_in_Delta_clpP	Leu/Ile/Val-binding protein homolog 1
+sp|Q2YMP8|BETB_BRUA2	Q2YMP8	BAB1_0576	betB	WP_002963701.1	uniprot_accession	reference_annotation	2.53239764	7.220000000000001e-05	up_in_Delta_clpP	NAD/NADP-dependent betaine aldehyde dehydrogenase
+sp|Q2YRP7|RRF_BRUA2	Q2YRP7		frr		gene_symbol	not_assigned	-1.500979016	7.220000000000001e-05	down_in_Delta_clpP	Ribosome-recycling factor
+tr|Q2YIW6|Q2YIW6_BRUA2	Q2YIW6		hsdM		gene_symbol	not_assigned	1.495109766	7.47e-05	up_in_Delta_clpP	Site-specific DNA-methyltransferase (adenine-specific)
+tr|Q2YJK7|Q2YJK7_BRUA2	Q2YJK7	BAB2_1043		WP_002968915.1	uniprot_accession	reference_annotation	-1.975181345	7.98e-05	down_in_Delta_clpP	Bacterial extracellular solute-binding protein, family 5
+tr|Q2YRI3|Q2YRI3_BRUA2	Q2YRI3		gabD		gene_symbol	not_assigned	1.533677557	8.01e-05	up_in_Delta_clpP	Aldehyde dehydrogenase
+tr|Q2YJL5|Q2YJL5_BRUA2	Q2YJL5	BAB2_1035		WP_002965581.1	uniprot_accession	reference_annotation	2.160482142	8.059999999999999e-05	up_in_Delta_clpP	Aldehyde dehydrogenase
+sp|Q2YIL5|HUTI_BRUA2	Q2YIL5	BAB2_0306	hutI	WP_002965718.1	uniprot_accession	reference_annotation	1.498648385	8.449999999999999e-05	up_in_Delta_clpP	Imidazolonepropionase
+tr|Q2YIU4|Q2YIU4_BRUA2	Q2YIU4	BAB2_0316		WP_002965728.1	uniprot_accession	reference_annotation	1.49086138	8.68e-05	up_in_Delta_clpP	Molybdopterin oxidoreductase:Molydopterin dinucleotide binding domain
+tr|Q2YKG0|Q2YKG0_BRUA2	Q2YKG0	BAB2_0700		WP_002966094.1	uniprot_accession	reference_annotation	-1.140997529	8.74e-05	down_in_Delta_clpP	Bacterial extracellular solute-binding protein, family 5
+tr|Q2YRJ0|Q2YRJ0_BRUA2	Q2YRJ0	BAB1_1186	eipB	WP_002966849.1	uniprot_accession	reference_annotation	-1.517055915	9.37e-05	down_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop)
+tr|Q2YKG1|Q2YKG1_BRUA2	Q2YKG1	BAB2_0699		WP_002967303.1	uniprot_accession	reference_annotation	-1.427021602	9.37e-05	down_in_Delta_clpP	Bacterial extracellular solute-binding protein, family 5
+sp|Q2YQD6|UREG2_BRUA2	Q2YQD6	BAB1_1381	ureG	WP_002964473.1	uniprot_accession	reference_annotation	2.893613842	0.000107681	up_in_Delta_clpP	Urease accessory protein UreG 2
+tr|Q2YKF7|Q2YKF7_BRUA2	Q2YKF7	BAB2_0703		WP_002966097.1	uniprot_accession	reference_annotation	1.233111288	0.00011819	up_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase
+tr|Q2YKA5|Q2YKA5_BRUA2	Q2YKA5	BAB2_0759		WP_002966149.1	uniprot_accession	reference_annotation	1.663352314	0.000126652	up_in_Delta_clpP	Uncharacterized protein
+sp|Q2YPX5|UVRA_BRUA2	Q2YPX5	BAB1_1128	uvrA	WP_002964233.1	uniprot_accession	reference_annotation	1.647102638	0.000128637	up_in_Delta_clpP	UvrABC system protein A
+tr|Q2YPL0|Q2YPL0_BRUA2	Q2YPL0	BAB1_0017		WP_002967058.1	uniprot_accession	reference_annotation	-3.351757807	0.000131434	down_in_Delta_clpP	HMG-CoA lyase-like
+tr|Q2YRV7|Q2YRV7_BRUA2	Q2YRV7	BAB1_1214		WP_002964320.1	uniprot_accession	reference_annotation	-4.0695455	0.00016525	down_in_Delta_clpP	Membrane protein, putative
+sp|Q2YLS2|ODO1_BRUA2	Q2YLS2		sucA		gene_symbol	not_assigned	1.768136686	0.000183047	up_in_Delta_clpP	2-oxoglutarate dehydrogenase E1 component
+tr|Q2YJS0|Q2YJS0_BRUA2	Q2YJS0	BAB2_0976		WP_002971942.1	uniprot_accession	reference_annotation	1.064411711	0.000205006	up_in_Delta_clpP	Aldehyde dehydrogenase
+tr|Q2YPZ1|Q2YPZ1_BRUA2	Q2YPZ1	BAB1_1112		WP_002964216.1	uniprot_accession	reference_annotation	1.891400252	0.000216306	up_in_Delta_clpP	Acriflavin resistance protein
+sp|Q2YQ23|NQOR_BRUA2	Q2YQ23	BAB1_1070	wrbA	WP_002964168.1	uniprot_accession	reference_annotation	1.955736256	0.000227488	up_in_Delta_clpP	NAD(P)H dehydrogenase (quinone)
+tr|Q2YKV7|Q2YKV7_BRUA2	Q2YKV7	BAB2_0539		WP_002965941.1	uniprot_accession	reference_annotation	-1.482890712	0.000243038	down_in_Delta_clpP	Bacterial extracellular solute-binding protein, family 1
+tr|Q2YP69|Q2YP69_BRUA2	Q2YP69	BAB1_0236		WP_002965480.1	uniprot_accession	reference_annotation	2.010672258	0.000291874	up_in_Delta_clpP	Amidohydrolase 2
+tr|Q2YJX6|Q2YJX6_BRUA2	Q2YJX6	BAB2_0914	ubiU	WP_002966295.1	uniprot_accession	reference_annotation	1.968976037	0.000291874	up_in_Delta_clpP	Peptidase U32
+tr|Q2YM85|Q2YM85_BRUA2	Q2YM85	BAB1_0389	ccoP	WP_002963524.1	uniprot_accession	reference_annotation	1.751977396	0.000298398	up_in_Delta_clpP	Cbb3-type cytochrome c oxidase subunit
+tr|Q2YQK7|Q2YQK7_BRUA2	Q2YQK7		cobO		gene_symbol	not_assigned	-3.561291082	0.000310095	down_in_Delta_clpP	Corrinoid adenosyltransferase
+tr|Q2YMJ5|Q2YMJ5_BRUA2	Q2YMJ5	BAB1_0486	fabF	WP_002963618.1	uniprot_accession	reference_annotation	-2.280297074	0.000311241	down_in_Delta_clpP	3-oxoacyl-[acyl-carrier-protein] synthase 2
+sp|Q2YNT7|MOAA_BRUA2	Q2YNT7	BAB1_0973	moaA	WP_002966802.1	uniprot_accession	reference_annotation	1.86805253	0.000318295	up_in_Delta_clpP	GTP 3',8-cyclase
+sp|Q2YKI6|PBP_BRUA2	Q2YKI6	BAB2_0673		WP_032449323.1	uniprot_accession	reference_annotation	-3.074234335	0.000361	down_in_Delta_clpP	Purine-binding protein BAB2_0673
+tr|Q2YJE8|Q2YJE8_BRUA2	Q2YJE8		xylF		gene_symbol	not_assigned	-1.921258908	0.000361	down_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):Periplasmic binding protein/LacI transcriptional regulator:Twin-arginine translocation
+tr|Q2YLS1|Q2YLS1_BRUA2	Q2YLS1	BAB1_1925	sucD	WP_002964993.1	uniprot_accession	reference_annotation	2.222952832	0.00036331	up_in_Delta_clpP	Succinate--CoA ligase [ADP-forming] subunit alpha
+tr|Q2YPV4|Q2YPV4_BRUA2	Q2YPV4	BAB1_1151		WP_002964257.1	uniprot_accession	reference_annotation	-2.588621778	0.000364599	down_in_Delta_clpP	Pyruvate dehydrogenase E1 component subunit beta
+tr|Q2YMW6|Q2YMW6_BRUA2	Q2YMW6	BAB1_0645		WP_002963770.1	uniprot_accession	reference_annotation	-1.148933312	0.000364599	down_in_Delta_clpP	Electron transfer flavoprotein-ubiquinone oxidoreductase
+tr|Q2YPD9|Q2YPD9_BRUA2	Q2YPD9	BAB1_0296		WP_002963427.1	uniprot_accession	reference_annotation	-4.969285939	0.000406143	down_in_Delta_clpP	Uncharacterized protein
+tr|Q2YQE6|Q2YQE6_BRUA2	Q2YQE6	BAB1_1357		WP_002964453.1	uniprot_accession	reference_annotation	-4.406102755	0.000406143	down_in_Delta_clpP	Short-chain dehydrogenase/reductase SDR:Glucose/ribitol dehydrogenase
+tr|Q2YJ21|Q2YJ21_BRUA2	Q2YJ21	BAB2_0294		WP_002965707.1	uniprot_accession	reference_annotation	2.235119421	0.000408076	up_in_Delta_clpP	Dihydroxy-acid and 6-phosphogluconate dehydratase:ATP/GTP-binding site motif A (P-loop)
+sp|Q2YKX9|GCSP_BRUA2	Q2YKX9		gcvP		gene_symbol	not_assigned	1.175186983	0.000410365	up_in_Delta_clpP	Glycine dehydrogenase (decarboxylating)
+sp|Q2YJ50|VJBR_BRUA2	Q2YJ50	BAB2_0118	vjbR	WP_002966460.1	uniprot_accession	reference_annotation	-3.080920547	0.000665281	down_in_Delta_clpP	HTH-type quorum sensing-dependent transcriptional regulator VjbR
+tr|Q2YNM3|Q2YNM3_BRUA2	Q2YNM3	BAB1_0907	dipM	WP_002964019.1	uniprot_accession	reference_annotation	-1.261063882	0.000668566	down_in_Delta_clpP	Peptidoglycan-binding LysM:Peptidase M23/M37
+tr|Q2YKW8|Q2YKW8_BRUA2	Q2YKW8	BAB2_0526		WP_002970621.1	uniprot_accession	reference_annotation	-1.237963233	0.000668566	down_in_Delta_clpP	Carbohydrate kinase, PfkB
+tr|Q2YLM7|Q2YLM7_BRUA2	Q2YLM7	BAB1_1885		WP_002966987.1	uniprot_accession	reference_annotation	1.753700357	0.000669439	up_in_Delta_clpP	Uncharacterized protein
+tr|Q2YKA8|Q2YKA8_BRUA2	Q2YKA8	BAB2_0756		WP_002966146.1	uniprot_accession	reference_annotation	-2.474156507	0.000671608	down_in_Delta_clpP	Glyoxalase/Bleomycin resistance protein/dioxygenase domain
+tr|Q2YLQ4|Q2YLQ4_BRUA2	Q2YLQ4	BAB1_1898		WP_002969491.1	uniprot_accession	reference_annotation	1.841173178	0.000671608	up_in_Delta_clpP	NAD binding site:UbiH/COQ6 monooxygenase:Flavoprotein monooxygenase:Pyridine nucleotide-disulphide oxidoreductase, class I:FA
+tr|Q2YP76|Q2YP76_BRUA2	Q2YP76	BAB1_0226	osmF	WP_002971682.1	uniprot_accession	reference_annotation	1.734218394	0.000678324	up_in_Delta_clpP	Substrate-binding region of ABC-type glycine betaine transport system
+tr|Q2YPF8|Q2YPF8_BRUA2	Q2YPF8	BAB1_0310		WP_002963443.1	uniprot_accession	reference_annotation	-2.602208908	0.000694249	down_in_Delta_clpP	Peptidase M20/M25/M40
+tr|Q2YQH7|Q2YQH7_BRUA2	Q2YQH7	BAB1_1703	ftsH	WP_002964780.1	uniprot_accession	reference_annotation	1.823840482	0.000694249	up_in_Delta_clpP	ATP-dependent zinc metalloprotease FtsH
+tr|Q2YP20|Q2YP20_BRUA2	Q2YP20	BAB1_0150		WP_002965399.1	uniprot_accession	reference_annotation	1.711237193	0.000797794	up_in_Delta_clpP	SAM dependent methyltransferase, putative
+tr|Q2YJN0|Q2YJN0_BRUA2	Q2YJN0	BAB2_1019		WP_002965595.1	uniprot_accession	reference_annotation	1.525629011	0.000806113	up_in_Delta_clpP	Aldehyde dehydrogenase
+tr|Q2YRM2|Q2YRM2_BRUA2	Q2YRM2		uvrB		gene_symbol	not_assigned	1.422741283	0.000840284	up_in_Delta_clpP	UvrABC system protein B
+tr|Q2YP74|Q2YP74_BRUA2	Q2YP74	BAB1_0228		WP_002965474.1	uniprot_accession	reference_annotation	1.318017118	0.000919504	up_in_Delta_clpP	Glutamate dehydrogenase
+tr|Q2YL68|Q2YL68_BRUA2	Q2YL68	BAB2_0439		WP_002972099.1	uniprot_accession	reference_annotation	-1.209427341	0.000919504	down_in_Delta_clpP	Acyl-CoA dehydrogenase:Acyl-CoA dehydrogenase, C-terminal:Acyl-CoA dehydrogenase, central domain:Acyl-CoA dehydrogenase, N-te
+tr|Q2YKW6|Q2YKW6_BRUA2	Q2YKW6	BAB2_0528	iolG	WP_002965930.1	uniprot_accession	reference_annotation	-1.07588871	0.000919504	down_in_Delta_clpP	Oxidoreductase, N-terminal:Oxidoreductase, C-terminal:TrkA potassium uptake protein
+tr|Q2YQN4|Q2YQN4_BRUA2	Q2YQN4	BAB1_1397		WP_002964489.1	uniprot_accession	reference_annotation	-2.029115084	0.000920325	down_in_Delta_clpP	Aminotransferase, class I and II
+tr|Q2YNU1|Q2YNU1_BRUA2	Q2YNU1	BAB1_0090	acnA	WP_002965341.1	uniprot_accession	reference_annotation	1.36085597	0.000958541	up_in_Delta_clpP	Aconitate hydratase
+tr|Q2YIV4|Q2YIV4_BRUA2	Q2YIV4	BAB2_0275		WP_002967209.1	uniprot_accession	reference_annotation	1.299221089	0.000961404	up_in_Delta_clpP	Lipoprotein
+tr|Q2YLA0|Q2YLA0_BRUA2	Q2YLA0	BAB2_0009		WP_002969020.1	uniprot_accession	reference_annotation	2.125936287	0.001013223	up_in_Delta_clpP	Adenine nucleotide translocator 1:Basic membrane lipoprotein
+sp|Q2YKW2|AHPD_BRUA2	Q2YKW2	BAB2_0532	ahpD	WP_002965934.1	uniprot_accession	reference_annotation	1.362836542	0.001013223	up_in_Delta_clpP	Alkyl hydroperoxide reductase AhpD
+tr|Q2YIG4|Q2YIG4_BRUA2	Q2YIG4	BAB2_0338		WP_002965748.1	uniprot_accession	reference_annotation	1.272854577	0.001015769	up_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):Ornithine cyclodeaminase/mu-crystallin
+tr|Q2YJ99|Q2YJ99_BRUA2	Q2YJ99	BAB2_0097		WP_002967173.1	uniprot_accession	reference_annotation	-2.557020438	0.001095891	down_in_Delta_clpP	Amidase
+tr|Q2YK12|Q2YK12_BRUA2	Q2YK12	BAB2_0868		WP_002966254.1	uniprot_accession	reference_annotation	2.497443579	0.001097234	up_in_Delta_clpP	Uncharacterized protein
+tr|Q2YQB6|Q2YQB6_BRUA2	Q2YQB6	BAB1_1650		WP_002966935.1	uniprot_accession	reference_annotation	1.36664937	0.001290148	up_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase
+sp|P0C145|UREE1_BRUA2	P0C145	BAB1_0301	ureE	WP_002963435.1	uniprot_accession	reference_annotation	-2.764170829	0.001318448	down_in_Delta_clpP	Urease accessory protein UreE 1
+sp|Q2YQ07|SYT_BRUA2	Q2YQ07	BAB1_1093	thrS	WP_002969106.1	uniprot_accession	reference_annotation	-1.236605172	0.001318448	down_in_Delta_clpP	Threonine--tRNA ligase
+tr|Q2YJY7|Q2YJY7_BRUA2	Q2YJY7	BAB2_0897		WP_002969368.1	uniprot_accession	reference_annotation	-3.015938354	0.001429418	down_in_Delta_clpP	Oxidoreductase, N-terminal:Oxidoreductase, C-terminal
+tr|Q2YM25|Q2YM25_BRUA2	Q2YM25	BAB1_1499	dnaG	WP_002966904.1	uniprot_accession	reference_annotation	1.184731489	0.001610811	up_in_Delta_clpP	DNA primase
+tr|Q2YQK5|Q2YQK5_BRUA2	Q2YQK5	BAB1_1327	cobW	WP_002964425.1	uniprot_accession	reference_annotation	-1.799375129	0.001619776	down_in_Delta_clpP	Dynamin:ATP/GTP-binding site motif A (P-loop):Cobalamin synthesis protein/P47K
+tr|Q2YJZ9|Q2YJZ9_BRUA2	Q2YJZ9		minD		gene_symbol	not_assigned	-1.258483538	0.001656206	down_in_Delta_clpP	Cell division inhibitor MinD
+tr|Q2YM67|Q2YM67_BRUA2	Q2YM67	BAB1_1454	murF	WP_002964543.1	uniprot_accession	reference_annotation	-1.212574634	0.001656206	down_in_Delta_clpP	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+tr|Q2YPK8|Q2YPK8_BRUA2	Q2YPK8	BAB1_0364		WP_002963500.1	uniprot_accession	reference_annotation	-1.673483512	0.0016624	down_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):Saccharopine dehydrogenase
+tr|Q2YK64|Q2YK64_BRUA2	Q2YK64	BAB2_0816		WP_002967325.1	uniprot_accession	reference_annotation	-2.725730885	0.001666742	down_in_Delta_clpP	Carbohydrate kinase, FGGY:Dihydrodipicolinate synthetase:Glucose/ribitol dehydrogenase
+tr|Q2YRM6|Q2YRM6_BRUA2	Q2YRM6		aspC		gene_symbol	not_assigned	1.32029239	0.001782991	up_in_Delta_clpP	Aminotransferase
+tr|Q2YKZ4|Q2YKZ4_BRUA2	Q2YKZ4	BAB2_0500	proV		uniprot_accession	reference_annotation	-3.575975277	0.001815711	down_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase:Glycine betaine/L-proline transport ATP-binding subunit
+tr|Q2YKT8|Q2YKT8_BRUA2	Q2YKT8	BAB2_0560		WP_002965961.1	uniprot_accession	reference_annotation	-1.801168757	0.001824986	down_in_Delta_clpP	HTH marR-type domain-containing protein
+sp|Q2YNJ9|SYR_BRUA2	Q2YNJ9		argS		gene_symbol	not_assigned	-1.109983281	0.001825077	down_in_Delta_clpP	Arginine--tRNA ligase
+tr|Q2YL96|Q2YL96_BRUA2	Q2YL96	BAB2_0013		WP_002967157.1	uniprot_accession	reference_annotation	-1.654925321	0.001991854	down_in_Delta_clpP	Isochorismatase
+tr|Q2YRF8|Q2YRF8_BRUA2	Q2YRF8	BAB1_1302		WP_002964402.1	uniprot_accession	reference_annotation	-1.77672557	0.00200078	down_in_Delta_clpP	Membrane protein, putative
+tr|Q2YJS2|Q2YJS2_BRUA2	Q2YJS2	BAB2_0974		WP_002969376.1	uniprot_accession	reference_annotation	1.38499724	0.00200078	up_in_Delta_clpP	Bacterial extracellular solute-binding protein, family 5
+tr|Q2YKT4|Q2YKT4_BRUA2	Q2YKT4	BAB2_0564		WP_002972089.1	uniprot_accession	reference_annotation	-1.21288689	0.002188572	down_in_Delta_clpP	Periplasmic binding protein
+sp|Q2YPD7|URE31_BRUA2	Q2YPD7		ureA1		unmapped	unmapped	-3.315887111	0.002290114	down_in_Delta_clpP	Urease subunit gamma 1
+tr|Q2YMU8|Q2YMU8_BRUA2	Q2YMU8	BAB1_0631	ccmI	WP_002969443.1	uniprot_accession	reference_annotation	1.306466431	0.002336425	up_in_Delta_clpP	TPR repeat
+tr|Q2YNN8|Q2YNN8_BRUA2	Q2YNN8	BAB1_0929		WP_002964040.1	uniprot_accession	reference_annotation	1.257333445	0.002431104	up_in_Delta_clpP	1-aminocyclopropane-1-carboxylate synthase:Aminotransferase, class I and II
+tr|Q2YIP1|Q2YIP1_BRUA2	Q2YIP1	BAB2_0083		WP_002966494.1	uniprot_accession	reference_annotation	-1.75396076	0.002527752	down_in_Delta_clpP	2-dehydro-3-deoxy-phosphogluconate aldolase
+tr|Q2YP78|Q2YP78_BRUA2	Q2YP78	BAB1_0224		WP_002965470.1	uniprot_accession	reference_annotation	1.506219776	0.002527752	up_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase
+tr|Q2YRH8|Q2YRH8_BRUA2	Q2YRH8	BAB1_1672		WP_002966939.1	uniprot_accession	reference_annotation	-3.516606497	0.002565277	down_in_Delta_clpP	RNA polymerase sigma factor
+tr|Q2YR35|Q2YR35_BRUA2	Q2YR35	BAB1_2037		WP_002965100.1	uniprot_accession	reference_annotation	1.146436238	0.002626043	up_in_Delta_clpP	D-alanyl-D-alanine carboxypeptidase 1, S11 family
+tr|Q2YLC0|Q2YLC0_BRUA2	Q2YLC0	BAB2_0281		WP_002965694.1	uniprot_accession	reference_annotation	2.419051752	0.002675871	up_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase
+sp|Q2YLR9|MDH_BRUA2	Q2YLR9		mdh		gene_symbol	not_assigned	2.386570814	0.002675871	up_in_Delta_clpP	Malate dehydrogenase
+sp|Q2YLN5|UBIG_BRUA2	Q2YLN5		ubiG		gene_symbol	not_assigned	2.869354162	0.002862047	up_in_Delta_clpP	Ubiquinone biosynthesis O-methyltransferase
+tr|Q2YNK6|Q2YNK6_BRUA2	Q2YNK6	BAB1_0887		WP_002963998.1	uniprot_accession	reference_annotation	-1.638864405	0.002862047	down_in_Delta_clpP	Bacterial regulatory proteins, AsnC family
+tr|Q2YRU2|Q2YRU2_BRUA2	Q2YRU2	BAB1_1229		WP_002964336.1	uniprot_accession	reference_annotation	-1.506059378	0.002862047	down_in_Delta_clpP	Periplasmic serine endoprotease DegP-like
+tr|Q2YMJ3|Q2YMJ3_BRUA2	Q2YMJ3	BAB1_0488		WP_002963621.1	uniprot_accession	reference_annotation	1.439226366	0.002973147	up_in_Delta_clpP	Uncharacterized protein
+tr|Q2YJ20|Q2YJ20_BRUA2	Q2YJ20	BAB2_0295		WP_002967213.1	uniprot_accession	reference_annotation	1.417398386	0.003049945	up_in_Delta_clpP	2-keto-3-deoxy-galactonokinase
+tr|Q2YKQ4|Q2YKQ4_BRUA2	Q2YKQ4		pcaL		gene_symbol	not_assigned	1.795051217	0.003138109	up_in_Delta_clpP	Alpha/beta hydrolase fold:Esterase/lipase/thioesterase, active site:ATP/GTP-binding site motif A (P-loop):Alpha/beta hydrolase
+tr|Q2YRH4|Q2YRH4_BRUA2	Q2YRH4	BAB1_1676		WP_002964757.1	uniprot_accession	reference_annotation	1.676672842	0.003269365	up_in_Delta_clpP	Uncharacterized protein
+tr|Q2YKX5|Q2YKX5_BRUA2	Q2YKX5	BAB2_0519		WP_002965921.1	uniprot_accession	reference_annotation	-1.554667704	0.003269365	down_in_Delta_clpP	Bacterial periplasmic spermidine/putrescine-binding protein:Gliadin, alpha/beta:Bacterial extracellular solute-binding protei
+tr|Q2YLC1|Q2YLC1_BRUA2	Q2YLC1	BAB2_0280		WP_002969295.1	uniprot_accession	reference_annotation	2.017982406	0.003307471	up_in_Delta_clpP	Shikimate kinase:ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase
+tr|Q2YLM8|Q2YLM8_BRUA2	Q2YLM8	BAB1_1884		WP_002969487.1	uniprot_accession	reference_annotation	1.438210329	0.003397413	up_in_Delta_clpP	HemY_N domain-containing protein
+tr|Q2YPV3|Q2YPV3_BRUA2	Q2YPV3	BAB1_1152	pdhA	WP_002964258.1	uniprot_accession	reference_annotation	-1.701214953	0.003652282	down_in_Delta_clpP	Pyruvate dehydrogenase E1 component subunit alpha
+sp|Q2YIL8|HUTU_BRUA2	Q2YIL8	BAB2_0303	hutU	WP_002965715.1	uniprot_accession	reference_annotation	1.181968182	0.003758083	up_in_Delta_clpP	Urocanate hydratase
+tr|Q2YJ49|Q2YJ49_BRUA2	Q2YJ49	BAB2_0110	potA	WP_002967176.1	uniprot_accession	reference_annotation	-1.152898092	0.003851547	down_in_Delta_clpP	Spermidine/putrescine import ATP-binding protein PotA
+tr|Q2YL90|Q2YL90_BRUA2	Q2YL90	BAB2_0019		WP_002969263.1	uniprot_accession	reference_annotation	-4.395441249	0.003867352	down_in_Delta_clpP	Uncharacterized protein
+tr|Q2YRV0|Q2YRV0_BRUA2	Q2YRV0	BAB1_1221		WP_002964327.1	uniprot_accession	reference_annotation	-1.526341217	0.003867352	down_in_Delta_clpP	Isocitrate dehydrogenase [NADP]
+tr|Q2YKE6|Q2YKE6_BRUA2	Q2YKE6	BAB2_0714		WP_002966106.1	uniprot_accession	reference_annotation	-1.281277787	0.003870088	down_in_Delta_clpP	Transketolase, central region:Transketolase, C terminal
+tr|Q2YK29|Q2YK29_BRUA2	Q2YK29	BAB2_0851	guaB	WP_002969361.1	uniprot_accession	reference_annotation	-1.216311195	0.003870088	down_in_Delta_clpP	Inosine-5'-monophosphate dehydrogenase
+sp|Q2YKR3|ADEC_BRUA2	Q2YKR3	BAB2_0587	ade	WP_002965984.1	uniprot_accession	reference_annotation	1.720140295	0.004035263	up_in_Delta_clpP	Adenine deaminase
+sp|Q2YQS8|MIAB_BRUA2	Q2YQS8	BAB1_2154	miaB	WP_002965216.1	uniprot_accession	reference_annotation	1.311927415	0.004042343	up_in_Delta_clpP	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+tr|Q2YPZ7|Q2YPZ7_BRUA2	Q2YPZ7	BAB1_0292		WP_002969029.1	uniprot_accession	reference_annotation	-1.689408649	0.00406106	down_in_Delta_clpP	Site-specific recombinase:Resolvase, N-terminal
+sp|Q2YRW5|QUEF_BRUA2	Q2YRW5	BAB1_1206	queF	WP_002964310.1	uniprot_accession	reference_annotation	-2.183397312	0.004490841	down_in_Delta_clpP	NADPH-dependent 7-cyano-7-deazaguanine reductase
+sp|Q2YLG0|LIVB2_BRUA2	Q2YLG0	BAB1_1792		WP_002966964.1	uniprot_accession	reference_annotation	-1.903535747	0.004599819	down_in_Delta_clpP	Leu/Ile/Val-binding protein homolog 2
+tr|Q2YPZ0|Q2YPZ0_BRUA2	Q2YPZ0	BAB1_1113		WP_002971432.1	uniprot_accession	reference_annotation	1.805284493	0.004599819	up_in_Delta_clpP	HlyD_D23 domain-containing protein
+tr|Q2YKP7|Q2YKP7_BRUA2	Q2YKP7	BAB2_0607		WP_002975888.1	uniprot_accession	reference_annotation	-3.067073568	0.0047023	down_in_Delta_clpP	Twin-arginine translocation pathway signal
+tr|Q2YQJ6|Q2YQJ6_BRUA2	Q2YQJ6	BAB1_1337		WP_002966867.1	uniprot_accession	reference_annotation	2.7085792	0.004901637	up_in_Delta_clpP	Bacterial regulatory protein LysR, HTH motif:LysR substrate binding domain
+tr|Q2YKM6|Q2YKM6_BRUA2	Q2YKM6	BAB2_0633		WP_002968964.1	uniprot_accession	reference_annotation	1.458500725	0.005192351	up_in_Delta_clpP	NUDIX hydrolase
+tr|Q2YND6|Q2YND6_BRUA2	Q2YND6	BAB1_0813		WP_002963928.1	uniprot_accession	reference_annotation	1.224437582	0.005360159	up_in_Delta_clpP	Cys/Met metabolism pyridoxal-phosphate-dependent enzymes:O-acetylhomoserine/O-acetylserine sulfhydrylase
+tr|Q2YM83|Q2YM83_BRUA2	Q2YM83		ccoO		gene_symbol	not_assigned	1.730391521	0.005405828	up_in_Delta_clpP	Cytochrome c heme-binding site:Cytochrome C oxidase, mono-heme subunit/FixO
+tr|Q2YKD8|Q2YKD8_BRUA2	Q2YKD8	BAB2_0724		WP_002966116.1	uniprot_accession	reference_annotation	-2.183318835	0.005425963	down_in_Delta_clpP	ATPase, BadF/BadG/BcrA/BcrD type
+tr|Q2YQK0|Q2YQK0_BRUA2	Q2YQK0	BAB1_1333		WP_002964431.1	uniprot_accession	reference_annotation	-1.01951536	0.005531893	down_in_Delta_clpP	Acyl-CoA dehydrogenase:Acyl-CoA dehydrogenase, C-terminal:Acyl-CoA dehydrogenase, central domain:Acyl-CoA dehydrogenase, N-te
+tr|Q2YKJ2|Q2YKJ2_BRUA2	Q2YKJ2		ubiH		gene_symbol	not_assigned	1.263988815	0.005711404	up_in_Delta_clpP	Phosphofructokinase:Flavoprotein monooxygenase:Aromatic-ring hydroxylase
+tr|Q2YNP0|Q2YNP0_BRUA2	Q2YNP0	BAB1_0927		WP_002966790.1	uniprot_accession	reference_annotation	-1.952331343	0.005728374	down_in_Delta_clpP	DSBA oxidoreductase
+tr|Q2YRY8|Q2YRY8_BRUA2	Q2YRY8		purK		gene_symbol	not_assigned	-1.186118643	0.005730696	down_in_Delta_clpP	N5-carboxyaminoimidazole ribonucleotide synthase
+tr|Q2YRY3|Q2YRY3_BRUA2	Q2YRY3	BAB1_1763		WP_002964836.1	uniprot_accession	reference_annotation	1.760108806	0.005762925	up_in_Delta_clpP	N-formylglutamate amidohydrolase
+sp|Q2YQN2|ILVC_BRUA2	Q2YQN2	BAB1_1399	ilvC	WP_002964491.1	uniprot_accession	reference_annotation	-1.366363909	0.006115673	down_in_Delta_clpP	Ketol-acid reductoisomerase (NADP(+))
+tr|Q2YKI9|Q2YKI9_BRUA2	Q2YKI9	BAB2_0670		WP_002966064.1	uniprot_accession	reference_annotation	1.282232832	0.006210576	up_in_Delta_clpP	Rhodopsin-like GPCR superfamily:ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase
+tr|Q2YKA6|Q2YKA6_BRUA2	Q2YKA6	BAB2_0758		WP_002966148.1	uniprot_accession	reference_annotation	1.661777506	0.006303566	up_in_Delta_clpP	Flavin-containing monooxygenase FMO:Pyridine nucleotide-disulphide oxidoreductase, class I:FAD-dependent pyridine nucleotide
+tr|Q2YIP7|Q2YIP7_BRUA2	Q2YIP7	BAB2_0077		WP_002966501.1	uniprot_accession	reference_annotation	1.638539153	0.006399451	up_in_Delta_clpP	Homospermidine synthase
+sp|Q2YNW9|ILVD_BRUA2	Q2YNW9		ilvD		gene_symbol	not_assigned	1.541282657	0.006639952	up_in_Delta_clpP	Dihydroxy-acid dehydratase
+tr|Q2YP35|Q2YP35_BRUA2	Q2YP35		grpE		gene_symbol	not_assigned	2.214040885	0.006648762	up_in_Delta_clpP	Protein GrpE
+tr|Q2YNQ2|Q2YNQ2_BRUA2	Q2YNQ2	BAB1_0951		WP_002964058.1	uniprot_accession	reference_annotation	-1.019028447	0.006800445	down_in_Delta_clpP	Cysteine desulfurase
+tr|Q2YL97|Q2YL97_BRUA2	Q2YL97	BAB2_0012	dhbA	WP_002966566.1	uniprot_accession	reference_annotation	-1.745585307	0.006921418	down_in_Delta_clpP	Short-chain dehydrogenase/reductase SDR:Blood group Rhesus C/E and D polypeptide:Glucose/ribitol dehydrogenase
+tr|Q2YM86|Q2YM86_BRUA2	Q2YM86	BAB1_0388	ccoG	WP_002963523.1	uniprot_accession	reference_annotation	1.326257528	0.006921418	up_in_Delta_clpP	4Fe-4S ferredoxin, iron-sulfur binding domain
+tr|Q2YIW7|Q2YIW7_BRUA2	Q2YIW7		hsdS		gene_symbol	not_assigned	1.319637056	0.006921418	up_in_Delta_clpP	Type I restriction-modification system, S subunit
+sp|Q2YN94|NRDR_BRUA2	Q2YN94	BAB1_0788	nrdR	WP_002966765.1	uniprot_accession	reference_annotation	1.594433843	0.007149471	up_in_Delta_clpP	Transcriptional repressor NrdR
+tr|Q2YMH4|Q2YMH4_BRUA2	Q2YMH4	BAB1_0475		WP_002963606.1	uniprot_accession	reference_annotation	-1.106478003	0.007165942	down_in_Delta_clpP	Replicative DNA helicase
+tr|Q2YQP2|Q2YQP2_BRUA2	Q2YQP2	BAB1_1389	crcB	WP_002964481.1	uniprot_accession	reference_annotation	1.467984908	0.007371427	up_in_Delta_clpP	Putative fluoride ion transporter CrcB
+tr|Q2YRN0|Q2YRN0_BRUA2	Q2YRN0	BAB1_1510		WP_002964597.1	uniprot_accession	reference_annotation	1.195518234	0.007656275	up_in_Delta_clpP	ABC transporter
+sp|Q2YM22|CARA_BRUA2	Q2YM22	BAB1_1502	carA	WP_002964590.1	uniprot_accession	reference_annotation	-1.306054308	0.008306999000000001	down_in_Delta_clpP	Carbamoyl-phosphate synthase small chain
+tr|Q2YKR9|Q2YKR9_BRUA2	Q2YKR9	BAB2_0579		WP_002965977.1	uniprot_accession	reference_annotation	-2.068434784	0.008386073000000001	down_in_Delta_clpP	Cytidine/deoxycytidylate deaminase, zinc-binding region
+tr|Q2YK32|Q2YK32_BRUA2	Q2YK32	BAB2_0848	katA	WP_002966234.1	uniprot_accession	reference_annotation	1.170099343	0.008697877	up_in_Delta_clpP	Catalase
+tr|Q2YNU6|Q2YNU6_BRUA2	Q2YNU6	BAB1_0083		WP_002965335.1	uniprot_accession	reference_annotation	1.194095178	0.008958984999999999	up_in_Delta_clpP	Uncharacterized protein
+sp|Q2YLN8|RF1_BRUA2	Q2YLN8		prfA		gene_symbol	not_assigned	1.01556602	0.009347902	up_in_Delta_clpP	Peptide chain release factor 1
+tr|Q2YPH7|Q2YPH7_BRUA2	Q2YPH7	BAB1_0327	ppk2	WP_002963462.1	uniprot_accession	reference_annotation	1.774380298	0.009350710999999999	up_in_Delta_clpP	Polyphosphate kinase
+tr|Q2YMQ4|Q2YMQ4_BRUA2	Q2YMQ4		rbsB-1		gene_symbol	not_assigned	-1.17313883	0.009594706	down_in_Delta_clpP	Periplasmic binding protein/LacI transcriptional regulator
+tr|Q2YMT5|Q2YMT5_BRUA2	Q2YMT5	BAB1_0607		WP_002969866.1	uniprot_accession	reference_annotation	1.200047456	0.009880793000000001	up_in_Delta_clpP	Penicillin-insensitive transglycosylase
+tr|Q2YJU9|Q2YJU9_BRUA2	Q2YJU9	BAB2_0942		WP_002967364.1	uniprot_accession	reference_annotation	1.709038643	0.010090714	up_in_Delta_clpP	FGE-sulfatase domain-containing protein
+tr|Q2YQZ9|Q2YQZ9_BRUA2	Q2YQZ9	BAB1_2075		WP_002965138.1	uniprot_accession	reference_annotation	1.216300894	0.010242469	up_in_Delta_clpP	Calcium-binding EF-hand
+tr|Q2YJM9|Q2YJM9_BRUA2	Q2YJM9	BAB2_1020		WP_002965594.1	uniprot_accession	reference_annotation	1.104920922	0.01085621	up_in_Delta_clpP	Endonuclease/exonuclease/phosphatase family
+tr|Q2YLD5|Q2YLD5_BRUA2	Q2YLD5		phbA-1		gene_symbol	not_assigned	1.566465627	0.010887689	up_in_Delta_clpP	Thiolase
+tr|Q2YNP3|Q2YNP3_BRUA2	Q2YNP3		accC		gene_symbol	not_assigned	-1.463490946	0.011550053	down_in_Delta_clpP	Biotin carboxylase
+tr|Q2YLV3|Q2YLV3_BRUA2	Q2YLV3	BAB1_1967		WP_002965031.1	uniprot_accession	reference_annotation	1.745203112	0.011564341	up_in_Delta_clpP	Universal stress protein
+tr|Q2YNI2|Q2YNI2_BRUA2	Q2YNI2	BAB1_0875		WP_002963986.1	uniprot_accession	reference_annotation	-4.962227245	0.011896253	down_in_Delta_clpP	PG_binding_3 domain-containing protein
+tr|Q2YNY4|Q2YNY4_BRUA2	Q2YNY4	BAB1_0115		WP_002965367.1	uniprot_accession	reference_annotation	-5.272710597	0.012189977	down_in_Delta_clpP	Outer membrane protein, putative
+sp|Q2YJN7|DAPB_BRUA2	Q2YJN7		dapB		gene_symbol	not_assigned	1.220625174	0.012609248	up_in_Delta_clpP	4-hydroxy-tetrahydrodipicolinate reductase
+tr|Q2YLQ7|Q2YLQ7_BRUA2	Q2YLQ7	BAB1_1895			uniprot_accession	reference_annotation	1.40895978	0.012612959	up_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):Cell divisionFtsK/SpoIIIE protein:AAA ATPase
+tr|Q2YPL7|Q2YPL7_BRUA2	Q2YPL7	BAB1_0009		WP_002965256.1	uniprot_accession	reference_annotation	1.360488281	0.012723346	up_in_Delta_clpP	Bacterial extracellular solute-binding protein, family 5
+tr|Q2YIG5|Q2YIG5_BRUA2	Q2YIG5		rocF		gene_symbol	not_assigned	1.305848946	0.013101576	up_in_Delta_clpP	Arginase
+tr|Q2YMI9|Q2YMI9_BRUA2	Q2YMI9	BAB1_0492	coxB	WP_002971556.1	uniprot_accession	reference_annotation	-3.628950581	0.013144362	down_in_Delta_clpP	Cytochrome c oxidase subunit 2
+sp|Q2YPN6|AROA_BRUA2	Q2YPN6		aroA		gene_symbol	not_assigned	-1.173089774	0.013266231	down_in_Delta_clpP	3-phosphoshikimate 1-carboxyvinyltransferase
+tr|Q2YK03|Q2YK03_BRUA2	Q2YK03	BAB2_0879		WP_002967344.1	uniprot_accession	reference_annotation	-1.568603842	0.013282067	down_in_Delta_clpP	Bacterial extracellular solute-binding protein, family 1
+sp|Q2YJB6|Y3646_BRUA2	Q2YJB6	BAB2_1146		WP_002967147.1	uniprot_accession	reference_annotation	-1.493705314	0.013282067	down_in_Delta_clpP	Putative binding protein BAB2_1146
+sp|Q2YK69|NANM_BRUA2	Q2YK69	BAB2_0809	nanM	WP_002966193.1	uniprot_accession	reference_annotation	1.535257359	0.013370288	up_in_Delta_clpP	N-acetylneuraminate epimerase
+tr|Q2YR34|Q2YR34_BRUA2	Q2YR34	BAB1_2038		WP_002967022.1	uniprot_accession	reference_annotation	1.595360114	0.013711414	up_in_Delta_clpP	Antifreeze protein, type I:Peptidase M20/M25/M40
+tr|Q2YLI9|Q2YLI9_BRUA2	Q2YLI9	BAB1_1849	rsfS	WP_002972331.1	uniprot_accession	reference_annotation	-2.762322603	0.01404077	down_in_Delta_clpP	Ribosomal silencing factor RsfS
+tr|Q2YRI6|Q2YRI6_BRUA2	Q2YRI6	BAB1_1652	vceA	WP_002969602.1	uniprot_accession	reference_annotation	2.288096192	0.01404077	up_in_Delta_clpP	PepSY domain-containing protein
+tr|Q2YQV3|Q2YQV3_BRUA2	Q2YQV3	BAB1_2128		WP_002965189.1	uniprot_accession	reference_annotation	-1.146469363	0.014255028	down_in_Delta_clpP	Oxidoreductase, N-terminal:Oxidoreductase, C-terminal
+tr|Q2YR23|Q2YR23_BRUA2	Q2YR23	BAB1_2051		WP_002965114.1	uniprot_accession	reference_annotation	1.02949064	0.014255028	up_in_Delta_clpP	Uncharacterized protein
+tr|Q2YPX4|Q2YPX4_BRUA2	Q2YPX4	BAB1_1129		WP_002964234.1	uniprot_accession	reference_annotation	-1.615194309	0.014380164	down_in_Delta_clpP	Histone-like bacterial DNA-binding protein
+sp|Q2YIL6|HUTH_BRUA2	Q2YIL6		hutH		gene_symbol	not_assigned	1.498655592	0.014424924	up_in_Delta_clpP	Histidine ammonia-lyase
+tr|Q2YM10|Q2YM10_BRUA2	Q2YM10		nusG		gene_symbol	not_assigned	-1.5835454	0.014443287	down_in_Delta_clpP	Transcription termination/antitermination protein NusG
+tr|Q2YNU9|Q2YNU9_BRUA2	Q2YNU9	BAB1_0080	thpR	WP_002965332.1	uniprot_accession	reference_annotation	-1.586280638	0.01491598	down_in_Delta_clpP	RNA 2',3'-cyclic phosphodiesterase
+tr|Q2YMD5|Q2YMD5_BRUA2	Q2YMD5	BAB1_0440		WP_002963570.1	uniprot_accession	reference_annotation	-1.005320845	0.015015741	down_in_Delta_clpP	Acyl-CoA dehydrogenase, C-terminal:Acyl-CoA dehydrogenase, central domain
+tr|Q2YR76|Q2YR76_BRUA2	Q2YR76		ppa		gene_symbol	not_assigned	-1.75602778	0.015129954	down_in_Delta_clpP	Inorganic pyrophosphatase
+tr|Q2YL92|Q2YL92_BRUA2	Q2YL92	BAB2_0017		WP_002966561.1	uniprot_accession	reference_annotation	-3.292879892	0.01552207	down_in_Delta_clpP	Eukaryotic molybdopterin oxidoreductase:Twin-arginine translocation pathway signal
+sp|Q2YL69|NIKE_BRUA2	Q2YL69	BAB2_0438	nikE	WP_002965842.1	uniprot_accession	reference_annotation	-3.100865845	0.01552207	down_in_Delta_clpP	Nickel import ATP-binding protein NikE
+tr|Q2YRZ5|Q2YRZ5_BRUA2	Q2YRZ5	BAB1_1749		WP_002964823.1	uniprot_accession	reference_annotation	-1.488657762	0.01552207	down_in_Delta_clpP	Uncharacterized protein
+tr|Q2YK45|Q2YK45_BRUA2	Q2YK45	BAB2_0835	ackA	WP_002966221.1	uniprot_accession	reference_annotation	1.036969591	0.01552207	up_in_Delta_clpP	Acetate kinase
+tr|Q2YQP0|Q2YQP0_BRUA2	Q2YQP0	BAB1_1391		WP_002966885.1	uniprot_accession	reference_annotation	1.220066093	0.015719215	up_in_Delta_clpP	Uncharacterized protein
+tr|Q2YLY4|Q2YLY4_BRUA2	Q2YLY4	BAB1_1543		WP_002964631.1	uniprot_accession	reference_annotation	1.736666982	0.015844083	up_in_Delta_clpP	Uncharacterized protein
+tr|Q2YMP3|Q2YMP3_BRUA2	Q2YMP3		gmd		gene_symbol	not_assigned	-1.767726871	0.015923011	down_in_Delta_clpP	GDP-mannose 4,6-dehydratase
+sp|Q2YJM4|UBIE_BRUA2	Q2YJM4	BAB2_1026	ubiE	WP_002965588.1	uniprot_accession	reference_annotation	1.124784251	0.015923011	up_in_Delta_clpP	Ubiquinone/menaquinone biosynthesis C-methyltransferase UbiE
+sp|Q2YM06|RL2_BRUA2	Q2YM06		rplB		gene_symbol	not_assigned	-1.647259307	0.016306612	down_in_Delta_clpP	50S ribosomal protein L2
+tr|Q2YRJ3|Q2YRJ3_BRUA2	Q2YRJ3	BAB1_1192	clpS	WP_002964297.1	uniprot_accession	reference_annotation	-5.393357444	0.016357986	down_in_Delta_clpP	ATP-dependent Clp protease adapter protein ClpS
+tr|Q2YNU7|Q2YNU7_BRUA2	Q2YNU7	BAB1_0082		WP_002965334.1	uniprot_accession	reference_annotation	1.636513717	0.016357986	up_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase:Sugar transporter superfamily
+tr|Q2YN81|Q2YN81_BRUA2	Q2YN81	BAB1_0770		WP_002966758.1	uniprot_accession	reference_annotation	1.156558979	0.016357986	up_in_Delta_clpP	NAD binding site:Flavoprotein monooxygenase:Adrenodoxin reductase:Aromatic-ring hydroxylase
+tr|Q2YJX5|Q2YJX5_BRUA2	Q2YJX5	BAB2_0915		WP_002966296.1	uniprot_accession	reference_annotation	1.950212003	0.017616913	up_in_Delta_clpP	Protease, putative
+tr|Q2YMK4|Q2YMK4_BRUA2	Q2YMK4	BAB1_0514		WP_002963648.1	uniprot_accession	reference_annotation	1.571960074	0.017631083	up_in_Delta_clpP	Haloacid dehalogenase/epoxide hydrolase:Haloacid dehalogenase-like hydrolase:HAD-superfamily hydrolase, subfamily IA, variant
+tr|Q2YK47|Q2YK47_BRUA2	Q2YK47	BAB2_0833		WP_002966219.1	uniprot_accession	reference_annotation	2.083267368	0.017730324	up_in_Delta_clpP	Cytochrome P450:B-class P450:E-class P450, group IV
+tr|Q2YQ88|Q2YQ88_BRUA2	Q2YQ88	BAB1_1000		WP_002964102.1	uniprot_accession	reference_annotation	-1.008712009	0.017792912	down_in_Delta_clpP	Glycosyl transferase, group 1
+tr|Q2YRY2|Q2YRY2_BRUA2	Q2YRY2	BAB1_1591		WP_002969591.1	uniprot_accession	reference_annotation	1.030273081	0.018474118	up_in_Delta_clpP	Uncharacterized protein
+tr|Q2YMR6|Q2YMR6_BRUA2	Q2YMR6	BAB1_0591		WP_002963716.1	uniprot_accession	reference_annotation	2.467038658	0.018581146	up_in_Delta_clpP	Superoxide dismutase
+sp|Q2YJP8|LEPA_BRUA2	Q2YJP8	BAB2_1001	lepA	WP_002967379.1	uniprot_accession	reference_annotation	-1.075937586	0.018581146	down_in_Delta_clpP	Elongation factor 4
+tr|Q2YJ40|Q2YJ40_BRUA2	Q2YJ40	BAB2_0427		WP_002967249.1	uniprot_accession	reference_annotation	-1.154961074	0.018802861	down_in_Delta_clpP	ABC transporter, periplasmic substrate-binding protein
+tr|Q2YIS2|Q2YIS2_BRUA2	Q2YIS2		cycA		gene_symbol	not_assigned	1.797917861	0.01889895	up_in_Delta_clpP	Cytochrome c heme-binding site:Cytochrome c, class IA/ IB:Cytochrome c, class I
+tr|Q2YJ94|Q2YJ94_BRUA2	Q2YJ94	BAB2_0104		WP_002966475.1	uniprot_accession	reference_annotation	1.19075608	0.019218194	up_in_Delta_clpP	Uncharacterized protein
+tr|Q2YLZ4|Q2YLZ4_BRUA2	Q2YLZ4	BAB1_1441	bamD	WP_002964530.1	uniprot_accession	reference_annotation	1.157490738	0.019396391	up_in_Delta_clpP	Outer membrane protein assembly factor BamD
+sp|Q2YKV1|RISB2_BRUA2	Q2YKV1		ribH2		unmapped	unmapped	3.150320806	0.019444208	up_in_Delta_clpP	6,7-dimethyl-8-ribityllumazine synthase 2
+tr|Q2YPG1|Q2YPG1_BRUA2	Q2YPG1	BAB1_0343		WP_002966682.1	uniprot_accession	reference_annotation	1.816164958	0.019579396	up_in_Delta_clpP	Uncharacterized protein
+tr|Q2YLF5|Q2YLF5_BRUA2	Q2YLF5	BAB1_1798	livM	WP_002966967.1	uniprot_accession	reference_annotation	-2.045038022	0.019906166	down_in_Delta_clpP	Bacterial inner-membrane translocator
+tr|Q2YKP5|Q2YKP5_BRUA2	Q2YKP5	BAB2_0611		WP_002971234.1	uniprot_accession	reference_annotation	1.453694742	0.020568729	up_in_Delta_clpP	Solute-binding protein/glutamate receptor:Ionotropic glutamate receptor:Bacterial extracellular solute-binding protein, family 3
+tr|Q2YIG6|Q2YIG6_BRUA2	Q2YIG6	BAB2_0336		WP_002965746.1	uniprot_accession	reference_annotation	-1.767540459	0.02121602	down_in_Delta_clpP	Bacterial regulatory proteins, AsnC family:Binding-protein-dependent transport systems inner membrane component:Bacterial reg
+sp|Q2YL51|LEUD_BRUA2	Q2YL51		leuD		gene_symbol	not_assigned	2.01026254	0.021351016	up_in_Delta_clpP	3-isopropylmalate dehydratase small subunit
+tr|Q2YNR9|Q2YNR9_BRUA2	Q2YNR9		valS		gene_symbol	not_assigned	1.29695941	0.021396538	up_in_Delta_clpP	Valine--tRNA ligase
+tr|Q2YKI4|Q2YKI4_BRUA2	Q2YKI4		bfr		gene_symbol	not_assigned	-2.79083493	0.021493299	down_in_Delta_clpP	Bacterioferritin
+tr|Q2YK67|Q2YK67_BRUA2	Q2YK67	BAB2_0811		WP_002969353.1	uniprot_accession	reference_annotation	-1.225981652	0.021573538	down_in_Delta_clpP	Bacterial regulatory protein, GntR family
+sp|Q2YPV0|ENO_BRUA2	Q2YPV0		eno		gene_symbol	not_assigned	-1.273057667	0.022058086	down_in_Delta_clpP	Enolase
+tr|Q2YMQ6|Q2YMQ6_BRUA2	Q2YMQ6	BAB1_0565		WP_002963692.1	uniprot_accession	reference_annotation	1.825753016	0.022131669	up_in_Delta_clpP	ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase
+tr|Q2YQZ8|Q2YQZ8_BRUA2	Q2YQZ8	BAB1_2076	mltA	WP_002967031.1	uniprot_accession	reference_annotation	1.173480356	0.022590506	up_in_Delta_clpP	Murein hydrolase A
+tr|Q2YJE9|Q2YJE9_BRUA2	Q2YJE9	BAB2_1108		WP_002966633.1	uniprot_accession	reference_annotation	1.563414261	0.022856077	up_in_Delta_clpP	Putative integral membrane protein
+tr|Q2YP21|Q2YP21_BRUA2	Q2YP21	BAB1_0149		WP_002967091.1	uniprot_accession	reference_annotation	1.261561815	0.02336258	up_in_Delta_clpP	tRNA/rRNA methyltransferase (SpoU)
+tr|Q2YM99|Q2YM99_BRUA2	Q2YM99	BAB1_0404		WP_002963538.1	uniprot_accession	reference_annotation	1.291983363	0.024383568	up_in_Delta_clpP	TPR_21 domain-containing protein
+tr|Q2YLB9|Q2YLB9_BRUA2	Q2YLB9	BAB2_0282		WP_002965695.1	uniprot_accession	reference_annotation	1.074249259	0.024704941	up_in_Delta_clpP	Leu/Ile/Val-binding protein family
+tr|Q2YQB9|Q2YQB9_BRUA2	Q2YQB9	BAB1_1647		WP_002966933.1	uniprot_accession	reference_annotation	2.057026929	0.025544564	up_in_Delta_clpP	Short-chain dehydrogenase/reductase SDR:Glucose/ribitol dehydrogenase
+sp|Q2YRA7|RL5_BRUA2	Q2YRA7		rplE		gene_symbol	not_assigned	-1.262256691	0.025624346	down_in_Delta_clpP	50S ribosomal protein L5
+sp|Q2YQZ4|HSLU_BRUA2	Q2YQZ4		hslU		gene_symbol	not_assigned	1.200041337	0.025624346	up_in_Delta_clpP	ATP-dependent protease ATPase subunit HslU
+sp|Q2YL70|NIKD_BRUA2	Q2YL70	BAB2_0437	nikD	WP_002965841.1	uniprot_accession	reference_annotation	-3.696416712	0.025973886	down_in_Delta_clpP	Nickel import ATP-binding protein NikD
+tr|Q2YQG6|Q2YQG6_BRUA2	Q2YQG6	BAB1_1281	cysE	WP_002964384.1	uniprot_accession	reference_annotation	-1.162200142	0.025973886	down_in_Delta_clpP	Serine acetyltransferase
+tr|Q2YKJ4|Q2YKJ4_BRUA2	Q2YKJ4	BAB2_0665		WP_002971243.1	uniprot_accession	reference_annotation	-1.647591655	0.026157243	down_in_Delta_clpP	Uncharacterized protein
+tr|Q2YRK3|Q2YRK3_BRUA2	Q2YRK3	BAB1_1665	rpoH	WP_002964743.1	uniprot_accession	reference_annotation	1.078338805	0.026463188	up_in_Delta_clpP	RNA polymerase sigma factor RpoH
+tr|Q2YQ09|Q2YQ09_BRUA2	Q2YQ09	BAB1_1091		WP_002964188.1	uniprot_accession	reference_annotation	1.21720338	0.02721708	up_in_Delta_clpP	Putative NAD(P)H nitroreductase
+tr|Q2YMS4|Q2YMS4_BRUA2	Q2YMS4	BAB1_0580		WP_002963706.1	uniprot_accession	reference_annotation	1.405136223	0.027852189	up_in_Delta_clpP	Prokaryotic transcription elongation factor GreA/GreB
+tr|Q2YQJ3|Q2YQJ3_BRUA2	Q2YQJ3	BAB1_1342		WP_002969561.1	uniprot_accession	reference_annotation	1.190104235	0.027852189	up_in_Delta_clpP	Mechanosensitive (MS) ion channel:Mechanosensitive (MS) ion channel subdomain
+tr|Q2YK54|Q2YK54_BRUA2	Q2YK54	BAB2_0826	fabG	WP_002966211.1	uniprot_accession	reference_annotation	-1.007173857	0.02891777	down_in_Delta_clpP	Short-chain dehydrogenase/reductase SDR:Glucose/ribitol dehydrogenase
+sp|Q2YK18|HDEA_BRUA2	Q2YK18		hdeA		gene_symbol	not_assigned	2.612371508	0.030757413	up_in_Delta_clpP	Probable acid stress chaperone HdeA
+tr|Q2YQ60|Q2YQ60_BRUA2	Q2YQ60	BAB1_1030	gor	WP_002966817.1	uniprot_accession	reference_annotation	1.423174051	0.03081653	up_in_Delta_clpP	Glutathione reductase
+tr|Q2YNP2|Q2YNP2_BRUA2	Q2YNP2		accB		gene_symbol	not_assigned	-2.06692241	0.031714359	down_in_Delta_clpP	Biotin carboxyl carrier protein of acetyl-CoA carboxylase
+tr|Q2YPS8|Q2YPS8_BRUA2	Q2YPS8	BAB1_1435		WP_002964524.1	uniprot_accession	reference_annotation	-4.481078277	0.031938842	down_in_Delta_clpP	Electron transport protein SCO1/SenC
+tr|Q2YJK8|Q2YJK8_BRUA2	Q2YJK8	BAB2_1042		WP_002967386.1	uniprot_accession	reference_annotation	1.266090475	0.032679226	up_in_Delta_clpP	Alpha/beta hydrolase fold:Biotin/lipoyl attachment:Esterase/lipase/thioesterase, active site:2-oxo acid dehydrogenase, acyltr
+tr|Q2YQG1|Q2YQG1_BRUA2	Q2YQG1	BAB1_1279		WP_002964382.1	uniprot_accession	reference_annotation	2.468347234	0.032980744	up_in_Delta_clpP	Bacterial transferase hexapeptide repeat
+tr|Q2YL41|Q2YL41_BRUA2	Q2YL41	BAB2_0449		WP_002967253.1	uniprot_accession	reference_annotation	-2.100369184	0.033058335	down_in_Delta_clpP	Carbonic anhydrase
+tr|Q2YQH0|Q2YQH0_BRUA2	Q2YQH0	BAB1_1274		WP_002964378.1	uniprot_accession	reference_annotation	1.026887394	0.033993691	up_in_Delta_clpP	CBS domain
+sp|Q2YIQ9|F16PA_BRUA2	Q2YIQ9	BAB2_0364	fbp	WP_002965774.1	uniprot_accession	reference_annotation	1.043879212	0.034400322	up_in_Delta_clpP	Fructose-1,6-bisphosphatase class 1
+tr|Q2YQ18|Q2YQ18_BRUA2	Q2YQ18	BAB1_1075	sseA	WP_002964174.1	uniprot_accession	reference_annotation	1.041581714	0.034466384	up_in_Delta_clpP	Thiosulfate sulfurtransferase:Rhodanese-like
+tr|Q2YJT0|Q2YJT0_BRUA2	Q2YJT0	BAB2_0961		WP_002966346.1	uniprot_accession	reference_annotation	1.065159518	0.036309893	up_in_Delta_clpP	Dihydrodipicolinate synthetase
+tr|Q2YJ22|Q2YJ22_BRUA2	Q2YJ22	BAB2_0293		WP_002967212.1	uniprot_accession	reference_annotation	1.440468696	0.036778352	up_in_Delta_clpP	Oxidoreductase, N-terminal:Oxidoreductase, C-terminal
+sp|Q2YNL2|GATB_BRUA2	Q2YNL2		gatB		gene_symbol	not_assigned	-1.082253426	0.037608336	down_in_Delta_clpP	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+sp|Q2YRA5|RL14_BRUA2	Q2YRA5		rplN		gene_symbol	not_assigned	-1.919760775	0.03934524	down_in_Delta_clpP	50S ribosomal protein L14
+sp|Q2YPD6|URE21_BRUA2	Q2YPD6		ureB1		unmapped	unmapped	-2.910055453	0.039465119	down_in_Delta_clpP	Urease subunit beta 1
+tr|Q2YPS1|Q2YPS1_BRUA2	Q2YPS1	BAB1_0058		WP_002965308.1	uniprot_accession	reference_annotation	1.188474756	0.041108684	up_in_Delta_clpP	Esterase/lipase/thioesterase, active site
+tr|Q2YIQ8|Q2YIQ8_BRUA2	Q2YIQ8		fbaA		gene_symbol	not_assigned	1.063568792	0.041108684	up_in_Delta_clpP	Fructose-1,6-bisphosphate aldolase
+tr|Q2YPJ6|Q2YPJ6_BRUA2	Q2YPJ6	BAB1_0380	xdhC	WP_002969782.1	uniprot_accession	reference_annotation	-3.315582814	0.041945464	down_in_Delta_clpP	Chaperone XdhC, putative
+tr|Q2YLD4|Q2YLD4_BRUA2	Q2YLD4	BAB1_1784		WP_002964855.1	uniprot_accession	reference_annotation	-1.051931089	0.041945464	down_in_Delta_clpP	Uncharacterized protein
+tr|Q2YN33|Q2YN33_BRUA2	Q2YN33	BAB1_0722	omp25	WP_002963844.1	uniprot_accession	reference_annotation	-1.771961964	0.042015535	down_in_Delta_clpP	OmpA-like transmembrane domain
+tr|Q2YP97|Q2YP97_BRUA2	Q2YP97	BAB1_0239		WP_002969532.1	uniprot_accession	reference_annotation	2.954972397	0.042096166	up_in_Delta_clpP	Binding-protein-dependent transport systems inner membrane component
+sp|Q2YNL3|TIG_BRUA2	Q2YNL3	BAB1_0917	tig	WP_002969410.1	uniprot_accession	reference_annotation	-1.545416292	0.04254903	down_in_Delta_clpP	Trigger factor
+tr|Q2YLV6|Q2YLV6_BRUA2	Q2YLV6	BAB1_1964		WP_002971902.1	uniprot_accession	reference_annotation	2.821359504	0.043274589	up_in_Delta_clpP	Tetracycline resistance protein:NADH-ubiquinone oxidoreductase, chain 4:General substrate transporter:Major facilitator super
+tr|Q2YJT6|Q2YJT6_BRUA2	Q2YJT6	BAB2_0955		WP_002967367.1	uniprot_accession	reference_annotation	2.115730573	0.043274589	up_in_Delta_clpP	Cytochrome c heme-binding site
+tr|Q2YP80|Q2YP80_BRUA2	Q2YP80	BAB1_0222	cueR	WP_002965468.1	uniprot_accession	reference_annotation	2.056586665	0.043274589	up_in_Delta_clpP	Bacterial regulatory protein, MerR family:ATP/GTP-binding site motif A (P-loop)
+tr|Q2YQ32|Q2YQ32_BRUA2	Q2YQ32	BAB1_1061		WP_002971030.1	uniprot_accession	reference_annotation	-1.622826491	0.043274589	down_in_Delta_clpP	Beta-lactamase
+tr|Q2YM52|Q2YM52_BRUA2	Q2YM52	BAB1_1561		WP_002966915.1	uniprot_accession	reference_annotation	1.246589664	0.043274589	up_in_Delta_clpP	ABC transporter, transmembrane region:ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase
+tr|Q2YL21|Q2YL21_BRUA2	Q2YL21	BAB2_0469		WP_002965873.1	uniprot_accession	reference_annotation	1.004629852	0.043274589	up_in_Delta_clpP	NAD binding site:Pyridine nucleotide-disulphide oxidoreductase, class I:FAD dependent oxidoreductase
+tr|Q2YNH9|Q2YNH9_BRUA2	Q2YNH9		phnM		gene_symbol	not_assigned	1.073252953	0.04387462	up_in_Delta_clpP	Amidohydrolase
+tr|Q2YN65|Q2YN65_BRUA2	Q2YN65	BAB1_0725		WP_002963847.1	uniprot_accession	reference_annotation	1.223962733	0.045530319	up_in_Delta_clpP	Uncharacterized protein
+sp|Q2YRP5|EFTS_BRUA2	Q2YRP5		tsf		gene_symbol	not_assigned	-1.686809702	0.045553904	down_in_Delta_clpP	Elongation factor Ts
+tr|Q2YPM4|Q2YPM4_BRUA2	Q2YPM4		dnaN		gene_symbol	not_assigned	-1.352292906	0.045553904	down_in_Delta_clpP	Beta sliding clamp
+tr|Q2YLU4|Q2YLU4_BRUA2	Q2YLU4		argJ		gene_symbol	not_assigned	1.102768436	0.045876543	up_in_Delta_clpP	Arginine biosynthesis bifunctional protein ArgJ
+tr|Q2YQ82|Q2YQ82_BRUA2	Q2YQ82	BAB1_1008	arsC	WP_002964107.1	uniprot_accession	reference_annotation	-1.320137156	0.045937987	down_in_Delta_clpP	Arsenate reductase
+tr|Q2YNI4|Q2YNI4_BRUA2	Q2YNI4	BAB1_0873		WP_002963984.1	uniprot_accession	reference_annotation	-1.381278815	0.046102142	down_in_Delta_clpP	Beta-ketoacyl synthase
+tr|Q2YP08|Q2YP08_BRUA2	Q2YP08	BAB1_0162		WP_002965411.1	uniprot_accession	reference_annotation	1.232673706	0.046196296	up_in_Delta_clpP	Heat shock protein Hsp20
+tr|Q2YL61|Q2YL61_BRUA2	Q2YL61		trx-2		gene_symbol	not_assigned	1.147014006	0.046928756	up_in_Delta_clpP	Thioredoxin:Thioredoxin type domain:Thioredoxin domain 2
+tr|Q2YP66|Q2YP66_BRUA2	Q2YP66	BAB1_0204	adhP	WP_002965452.1	uniprot_accession	reference_annotation	2.114027454	0.048258105	up_in_Delta_clpP	Zinc-containing alcohol dehydrogenase superfamily:Zinc-containing alcohol dehydrogenase
+tr|Q2YN93|Q2YN93_BRUA2	Q2YN93		ribD		gene_symbol	not_assigned	1.189335318	0.049037749	up_in_Delta_clpP	Riboflavin biosynthesis protein RibD
+tr|Q2YRP8|Q2YRP8_BRUA2	Q2YRP8	BAB1_1180		WP_002964285.1	uniprot_accession	reference_annotation	-1.21784116	0.04945371	down_in_Delta_clpP	Isoprenyl transferase
