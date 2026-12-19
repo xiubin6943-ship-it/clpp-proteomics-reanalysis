@@ -1,0 +1,47 @@
+member_index,accession,protein_name_mmc4,category_label,mmc4_primary_locus_tag,ps_gn,ps_gn_in_2202,mmc4_locus_in_2202,candidate_C337,candidate_C332,candidate_C286_historical,eligible_2076
+1,Q2YKW2,Alkyl hydroperoxide reductase AhpD,"Cofactor, heme, iron and respiration",BAB2_0532,ahpD,1,0,1,1,0,1
+2,Q2YK29,Inosine-5'-monophosphate dehydrogenase,Central and secondary metabolism,BAB2_0851,guaB,1,0,1,1,0,1
+3,Q2YM22,Carbamoyl-phosphate synthase small chain,Central and secondary metabolism,BAB1_1502,carA,1,0,1,1,0,1
+4,Q2YMP8,NAD/NADP-dependent betaine aldehyde dehydrogenase,Central and secondary metabolism,BAB1_0576,betB,1,0,1,1,0,1
+5,Q2YP45,Multifunctional fusion protein,Central and secondary metabolism,BAB1_0194,cysN,1,0,1,1,0,1
+6,Q2YPV3,Pyruvate dehydrogenase E1 component subunit alpha,Central and secondary metabolism,BAB1_1152,pdhA,1,0,1,1,0,1
+7,Q2YQN2,Ketol-acid reductoisomerase (NADP(+)),Central and secondary metabolism,BAB1_1399,ilvC,1,0,1,1,0,1
+8,Q2YRN2,Carbamoyl-phosphate synthase large chain,Central and secondary metabolism,BAB1_1508,carB,1,0,1,1,0,1
+9,Q2YRW5,NADPH-dependent 7-cyano-7-deazaguanine reductase,Central and secondary metabolism,BAB1_1206,queF,1,0,1,1,0,1
+10,Q2YPX3,Lon protease,Proteostasis and protein quality control,BAB1_1130,lon,1,0,1,1,0,1
+11,Q2YQH7,ATP-dependent zinc metalloprotease FtsH,Proteostasis and protein quality control,BAB1_1703,ftsH,1,0,1,1,0,1
+12,Q2YRJ3,ATP-dependent Clp protease adapter protein ClpS,Proteostasis and protein quality control,BAB1_1192,clpS,1,0,1,1,0,1
+13,Q2YJ50,HTH-type quorum sensing-dependent transcriptional regulator VjbR,Information flow,BAB2_0118,vjbR,1,0,1,1,0,1
+14,Q2YJM4,Ubiquinone/menaquinone biosynthesis C-methyltransferase UbiE,Information flow,BAB2_1026,ubiE,1,0,1,1,0,1
+15,Q2YJP8,Elongation factor 4,Information flow,BAB2_1001,lepA,1,0,1,1,0,1
+16,Q2YN94,Transcriptional repressor NrdR,Information flow,BAB1_0788,nrdR,1,0,1,1,0,1
+17,Q2YQ07,Threonine--tRNA ligase,Information flow,BAB1_1093,thrS,1,0,1,1,0,1
+18,Q2YQS8,tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase,Information flow,BAB1_2154,miaB,1,0,1,1,0,1
+19,Q2YRK3,RNA polymerase sigma factor RpoH,Information flow,BAB1_1665,rpoH,1,0,1,1,0,1
+20,Q2YIL5,Imidazolonepropionase,Other annotated,BAB2_0306,hutI,1,0,1,1,0,1
+21,Q2YIL8,Urocanate hydratase,Other annotated,BAB2_0303,hutU,1,0,1,1,0,1
+22,Q2YKR3,Adenine deaminase,Other annotated,BAB2_0587,ade,1,0,1,1,0,1
+23,Q2YL69,Nickel import ATP-binding protein NikE,Other annotated,BAB2_0438,nikE,1,0,1,1,0,1
+24,Q2YL70,Nickel import ATP-binding protein NikD,Other annotated,BAB2_0437,nikD,1,0,1,1,0,1
+25,Q2YLI9,Ribosomal silencing factor RsfS,Other annotated,BAB1_1849,rsfS,1,0,1,1,0,1
+26,Q2YLS1,Succinate--CoA ligase [ADP-forming] subunit alpha,Other annotated,BAB1_1925,sucD,1,0,1,1,0,1
+27,Q2YLU0,Protein translocase subunit SecA,Other annotated,BAB1_1946,secA,1,0,1,1,0,1
+28,Q2YM25,DNA primase,Other annotated,BAB1_1499,dnaG,1,0,1,1,0,1
+29,Q2YNL3,Trigger factor,Other annotated,BAB1_0917,tig,1,0,1,1,0,1
+30,Q2YNT7,"GTP 3',8-cyclase",Other annotated,BAB1_0973,moaA,1,0,1,1,0,1
+31,Q2YPX5,UvrABC system protein A,Other annotated,BAB1_1128,uvrA,1,0,1,1,0,1
+32,P0C145,Urease accessory protein UreE 1,Unannotated,BAB1_0301,ureE1,1,0,1,1,0,1
+33,Q2YIQ9,"Fructose-1,6-bisphosphatase class 1",Unannotated,BAB2_0364,fbp,1,0,1,1,0,1
+34,Q2YJ49,Spermidine/putrescine import ATP-binding protein PotA,Unannotated,BAB2_0110,potA,1,0,1,1,0,1
+35,Q2YJB2,Heme transporter BhuA,Unannotated,BAB2_1150,bhuA,1,0,1,1,0,1
+36,Q2YK45,Acetate kinase,Unannotated,BAB2_0835,ackA,1,0,1,1,0,1
+37,Q2YK69,N-acetylneuraminate epimerase,Unannotated,BAB2_0809,nanM,1,0,1,1,0,1
+38,Q2YLH5,Acetyl-coenzyme A synthetase,Unannotated,BAB1_1819,acsA,1,0,1,1,0,1
+39,Q2YLZ4,Outer membrane protein assembly factor BamD,Unannotated,BAB1_1441,bamD,1,0,1,1,0,1
+40,Q2YM67,UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase,Unannotated,BAB1_1454,murF,1,0,1,1,0,1
+41,Q2YNA4,Aspartate/glutamate leucyltransferase,Unannotated,BAB1_0778,bpt,1,0,1,1,0,1
+42,Q2YNC4,K(+)-insensitive pyrophosphate-energized proton pump,Unannotated,BAB1_0793,hppA,1,0,1,1,0,1
+43,Q2YQD6,Urease accessory protein UreG 2,Unannotated,BAB1_1381,ureG2,1,0,1,1,0,1
+44,Q2YQD8,Urease subunit alpha 2,Unannotated,BAB1_1378,ureC2,1,0,1,1,0,1
+45,Q2YQP2,Putative fluoride ion transporter CrcB,Unannotated,BAB1_1389,crcB,1,0,1,1,0,1
+46,Q2YRK5,Malate synthase G,Unannotated,BAB1_1663,glcB,1,0,1,1,0,1

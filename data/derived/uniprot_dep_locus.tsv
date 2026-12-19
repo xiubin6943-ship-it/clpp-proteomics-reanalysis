@@ -1,0 +1,338 @@
+accession	uniprot_accession	entry_name	ordered_locus	gene_names	protein_name	reviewed	organism_id
+Q2YRJ3	Q2YRJ3	Q2YRJ3_BRUA2	BAB1_1192	clpS BAB1_1192	ATP-dependent Clp protease adapter protein ClpS	unreviewed	359391
+Q2YNY4	Q2YNY4	Q2YNY4_BRUA2	BAB1_0115	BAB1_0115	Outer membrane protein, putative	unreviewed	359391
+Q2YPN9	Q2YPN9	Q2YPN9_BRUA2	BAB1_0018	BAB1_0018	Biotin/lipoyl attachment:Biotin-requiring enzyme, attachment site:Carbamoyl-phosphate synthase L chain, ATP-binding:Carbamoyl (EC 6.4.1.4)	unreviewed	359391
+Q2YPD9	Q2YPD9	Q2YPD9_BRUA2	BAB1_0296	BAB1_0296	Endo alpha-1,4 polygalactosaminidase	unreviewed	359391
+Q2YNI2	Q2YNI2	Q2YNI2_BRUA2	BAB1_0875	BAB1_0875	Uncharacterized protein	unreviewed	359391
+Q2YPS8	Q2YPS8	Q2YPS8_BRUA2	BAB1_1435	BAB1_1435	Electron transport protein SCO1/SenC	unreviewed	359391
+Q2YQE6	Q2YQE6	Q2YQE6_BRUA2	BAB1_1357	BAB1_1357	Short-chain dehydrogenase/reductase SDR:Glucose/ribitol dehydrogenase	unreviewed	359391
+Q2YL90	Q2YL90	Q2YL90_BRUA2	BAB2_0019	BAB2_0019	Pentapeptide MXKDX repeat protein	unreviewed	359391
+Q2YRV7	Q2YRV7	Q2YRV7_BRUA2	BAB1_1214	BAB1_1214	Membrane protein, putative	unreviewed	359391
+Q2YKU9	Q2YKU9	Q2YKU9_BRUA2	BAB2_0547	BAB2_0547	Probable sugar-binding periplasmic protein	unreviewed	359391
+Q2YL70	Q2YL70	NIKD_BRUA2	BAB2_0437	nikD BAB2_0437	Nickel import ATP-binding protein NikD (EC 7.2.2.11)	reviewed	359391
+Q2YQQ0	Q2YQQ0	Q2YQQ0_BRUA2	BAB1_2182	BAB1_2182	Cytosol aminopeptidase (EC 3.4.11.1)	unreviewed	359391
+Q2YMI9	Q2YMI9	Q2YMI9_BRUA2	BAB1_0492	BAB1_0492	Cytochrome c oxidase subunit 2 (EC 7.1.1.9)	unreviewed	359391
+Q2YKR5	Q2YKR5	UGPB_BRUA2	BAB2_0585	ugpB BAB2_0585	sn-glycerol-3-phosphate-binding periplasmic protein UgpB	reviewed	359391
+Q2YKZ4	Q2YKZ4	Q2YKZ4_BRUA2	BAB2_0500	BAB2_0500	Quaternary amine transport ATP-binding protein (EC 7.6.2.9)	unreviewed	359391
+Q2YKU7	Q2YKU7	Q2YKU7_BRUA2	BAB2_0551	BAB2_0551	ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase	unreviewed	359391
+Q2YQK7	Q2YQK7	Q2YQK7_BRUA2	BAB1_1325	cobO BAB1_1325	Corrinoid adenosyltransferase (EC 2.5.1.17) (Cob(II)alamin adenosyltransferase) (Cob(II)yrinic acid a,c-diamide adenosyltransferase)	unreviewed	359391
+Q2YRH8	Q2YRH8	Q2YRH8_BRUA2	BAB1_1672	BAB1_1672	RNA polymerase sigma factor	unreviewed	359391
+Q2YLV2	Q2YLV2	Q2YLV2_BRUA2	BAB1_1968	BAB1_1968	cysteine synthase (EC 2.5.1.47)	unreviewed	359391
+Q2YJB2	Q2YJB2	BHUA_BRUA2	BAB2_1150	bhuA BAB2_1150	Heme transporter BhuA (Brucella heme uptake protein A)	reviewed	359391
+Q2YPL0	Q2YPL0	Q2YPL0_BRUA2	BAB1_0017	BAB1_0017	HMG-CoA lyase-like (EC 4.1.3.4)	unreviewed	359391
+Q2YPD7	Q2YPD7	URE31_BRUA2	BAB1_0298	ureA1 ureA ureA-1 BAB1_0298	Urease subunit gamma 1 (EC 3.5.1.5) (Urea amidohydrolase subunit gamma 1)	reviewed	359391
+Q2YPJ6	Q2YPJ6	Q2YPJ6_BRUA2	BAB1_0380	BAB1_0380	Chaperone XdhC, putative	unreviewed	359391
+Q2YL92	Q2YL92	Q2YL92_BRUA2	BAB2_0017	BAB2_0017	Eukaryotic molybdopterin oxidoreductase:Twin-arginine translocation pathway signal (EC 1.7.1.1)	unreviewed	359391
+Q2YM50	Q2YM50	Q2YM50_BRUA2	BAB1_1563	BAB1_1563	Purine nucleoside permease	unreviewed	359391
+Q2YPD5	Q2YPD5	URE11_BRUA2	BAB1_0300	ureC1 BAB1_0300	Urease subunit alpha 1 (EC 3.5.1.5) (Urea amidohydrolase subunit alpha 1)	reviewed	359391
+Q2YL69	Q2YL69	NIKE_BRUA2	BAB2_0438	nikE BAB2_0438	Nickel import ATP-binding protein NikE (EC 7.2.2.11)	reviewed	359391
+Q2YJ50	Q2YJ50	VJBR_BRUA2	BAB2_0118	vjbR BAB2_0118	HTH-type quorum sensing-dependent transcriptional regulator VjbR	reviewed	359391
+Q2YKI6	Q2YKI6	PBP_BRUA2	BAB2_0673	BAB2_0673	Purine-binding protein BAB2_0673	reviewed	359391
+Q2YKP7	Q2YKP7	Q2YKP7_BRUA2	BAB2_0607	BAB2_0607	Twin-arginine translocation pathway signal	unreviewed	359391
+Q2YRL8	Q2YRL8	Q2YRL8_BRUA2	BAB1_1534	BAB1_1534	Beta-lactamase-like	unreviewed	359391
+Q2YJY7	Q2YJY7	Q2YJY7_BRUA2	BAB2_0897	BAB2_0897	Oxidoreductase, N-terminal:Oxidoreductase, C-terminal (EC 1.1.1.18)	unreviewed	359391
+Q2YKZ2	Q2YKZ2	Q2YKZ2_BRUA2	BAB2_0502	BAB2_0502	ATP/GTP-binding site motif A (P-loop):Substrate-binding region of ABC-type glycine betaine transport system	unreviewed	359391
+Q2YPD6	Q2YPD6	URE21_BRUA2	BAB1_0299	ureB1 BAB1_0299	Urease subunit beta 1 (EC 3.5.1.5) (Urea amidohydrolase subunit beta 1)	reviewed	359391
+Q2YLF6	Q2YLF6	Q2YLF6_BRUA2	BAB1_1796	BAB1_1796	ATP/GTP-binding site motif A (P-loop):Mitochondrial substrate carrier:ABC transporter:AAA ATPase	unreviewed	359391
+Q2YKU0	Q2YKU0	Q2YKU0_BRUA2	BAB2_0558	fliY BAB2_0558	Solute-binding protein/glutamate receptor:Bacterial extracellular solute-binding protein, family 3	unreviewed	359391
+Q2YKI4	Q2YKI4	Q2YKI4_BRUA2	BAB2_0675	bfr BAB2_0675	Bacterioferritin (EC 1.16.3.1)	unreviewed	359391
+P0C145	P0C145	UREE1_BRUA2	BAB1_0301	ureE1 BAB1_0301	Urease accessory protein UreE 1	reviewed	359391
+Q2YLI9	Q2YLI9	Q2YLI9_BRUA2	BAB1_1849	rsfS BAB1_1849	Ribosomal silencing factor RsfS	unreviewed	359391
+Q2YK64	Q2YK64	Q2YK64_BRUA2	BAB2_0816	BAB2_0816	Carbohydrate kinase, FGGY:Dihydrodipicolinate synthetase:Glucose/ribitol dehydrogenase (EC 4.2.1.52)	unreviewed	359391
+Q2YLF8	Q2YLF8	LIVB1_BRUA2	BAB1_1794	BAB1_1794	Leu/Ile/Val-binding protein homolog 1	reviewed	359391
+Q2YPF8	Q2YPF8	Q2YPF8_BRUA2	BAB1_0310	BAB1_0310	Peptidase M20/M25/M40 (EC 3.5.1.6)	unreviewed	359391
+Q2YPV4	Q2YPV4	Q2YPV4_BRUA2	BAB1_1151	BAB1_1151	Pyruvate dehydrogenase E1 component subunit beta (EC 1.2.4.1)	unreviewed	359391
+Q2YJ99	Q2YJ99	Q2YJ99_BRUA2	BAB2_0097	BAB2_0097	Amidase	unreviewed	359391
+Q2YKE7	Q2YKE7	Q2YKE7_BRUA2	BAB2_0713	BAB2_0713	Dihydrolipoamide acetyltransferase component of pyruvate dehydrogenase complex (EC 2.3.1.-)	unreviewed	359391
+Q2YRL5	Q2YRL5	Q2YRL5_BRUA2	BAB1_1537	BAB1_1537	Bacterial regulatory protein, MarR family	unreviewed	359391
+Q2YKA8	Q2YKA8	Q2YKA8_BRUA2	BAB2_0756	BAB2_0756	Glyoxalase/Bleomycin resistance protein/dioxygenase domain	unreviewed	359391
+Q2YNC4	Q2YNC4	Q2YNC4_BRUA2	BAB1_0793	hppA BAB1_0793	K(+)-insensitive pyrophosphate-energized proton pump (EC 7.1.3.1) (Membrane-bound proton-translocating pyrophosphatase) (Pyrophosphate-energized inorganic pyrophosphatase) (H(+)-PPase)	unreviewed	359391
+Q2YQE3	Q2YQE3	Q2YQE3_BRUA2	BAB1_1362	BAB1_1362	Periplasmic binding protein/LacI transcriptional regulator	unreviewed	359391
+Q2YL95	Q2YL95	Q2YL95_BRUA2	BAB2_0014	BAB2_0014	Eubacterial/plasma membrane H+-transporting two-sector ATPase, C subunit:AMP-dependent synthetase and ligase (EC 2.7.7.58)	unreviewed	359391
+Q2YMJ5	Q2YMJ5	Q2YMJ5_BRUA2	BAB1_0486	BAB1_0486	3-oxoacyl-[acyl-carrier-protein] synthase 2 (EC 2.3.1.179)	unreviewed	359391
+Q2YPW3	Q2YPW3	Q2YPW3_BRUA2	BAB1_1141	BAB1_1141	histidine kinase (EC 2.7.13.3)	unreviewed	359391
+Q2YPP2	Q2YPP2	Q2YPP2_BRUA2	BAB1_0051	BAB1_0051	YncI copper-binding domain-containing protein	unreviewed	359391
+Q2YRW5	Q2YRW5	QUEF_BRUA2	BAB1_1206	queF BAB1_1206	NADPH-dependent 7-cyano-7-deazaguanine reductase (EC 1.7.1.13) (7-cyano-7-carbaguanine reductase) (NADPH-dependent nitrile oxidoreductase) (PreQ(0) reductase)	reviewed	359391
+Q2YKD8	Q2YKD8	Q2YKD8_BRUA2	BAB2_0724	BAB2_0724	ATPase, BadF/BadG/BcrA/BcrD type (EC 2.7.1.59)	unreviewed	359391
+Q2YL41	Q2YL41	Q2YL41_BRUA2	BAB2_0449	BAB2_0449	Carbonic anhydrase (EC 4.2.1.1) (Carbonate dehydratase)	unreviewed	359391
+Q2YKR9	Q2YKR9	Q2YKR9_BRUA2	BAB2_0579	BAB2_0579	Cytidine/deoxycytidylate deaminase, zinc-binding region	unreviewed	359391
+Q2YNP2	Q2YNP2	Q2YNP2_BRUA2	BAB1_0925	accB BAB1_0925	Biotin carboxyl carrier protein of acetyl-CoA carboxylase	unreviewed	359391
+Q2YLF5	Q2YLF5	Q2YLF5_BRUA2	BAB1_1798	BAB1_1798	Bacterial inner-membrane translocator	unreviewed	359391
+Q2YQN4	Q2YQN4	Q2YQN4_BRUA2	BAB1_1397	BAB1_1397	Aminotransferase, class I and II	unreviewed	359391
+Q2YJK7	Q2YJK7	Q2YJK7_BRUA2	BAB2_1043	BAB2_1043	Bacterial extracellular solute-binding protein, family 5	unreviewed	359391
+Q2YNP0	Q2YNP0	Q2YNP0_BRUA2	BAB1_0927	BAB1_0927	DSBA oxidoreductase	unreviewed	359391
+Q2YPV5	Q2YPV5	Q2YPV5_BRUA2	BAB1_1150	aceF BAB1_1150	Acetyltransferase component of pyruvate dehydrogenase complex (EC 2.3.1.12)	unreviewed	359391
+Q2YJE8	Q2YJE8	Q2YJE8_BRUA2	BAB2_1109	xylF BAB2_1109	D-xylose-binding periplasmic protein	unreviewed	359391
+Q2YRA5	Q2YRA5	RL14_BRUA2	BAB1_1245	rplN BAB1_1245	Large ribosomal subunit protein uL14 (50S ribosomal protein L14)	reviewed	359391
+Q2YLG0	Q2YLG0	LIVB2_BRUA2	BAB1_1792	BAB1_1792	Leu/Ile/Val-binding protein homolog 2	reviewed	359391
+Q2YS19	Q2YS19	Q2YS19_BRUA2	BAB1_1489	BAB1_1489	Outer membrane protein beta-barrel domain-containing protein	unreviewed	359391
+Q2YRK5	Q2YRK5	MASZ_BRUA2	BAB1_1663	glcB BAB1_1663	Malate synthase G (EC 2.3.3.9)	reviewed	359391
+Q2YNA6	Q2YNA6	Q2YNA6_BRUA2	BAB1_0776	BAB1_0776	Uncharacterized protein aq-1923 domain-containing protein	unreviewed	359391
+Q2YLH5	Q2YLH5	ACSA_BRUA2	BAB1_1819	acsA BAB1_1819	Acetyl-coenzyme A synthetase (AcCoA synthetase) (Acs) (EC 6.2.1.1) (Acetate--CoA ligase) (Acyl-activating enzyme)	reviewed	359391
+Q2YKT8	Q2YKT8	Q2YKT8_BRUA2	BAB2_0560	BAB2_0560	HTH marR-type domain-containing protein	unreviewed	359391
+Q2YQK5	Q2YQK5	Q2YQK5_BRUA2	BAB1_1327	BAB1_1327	Dynamin:ATP/GTP-binding site motif A (P-loop):Cobalamin synthesis protein/P47K	unreviewed	359391
+Q2YMN5	Q2YMN5	Q2YMN5_BRUA2	BAB1_0553	BAB1_0553	Glycosyl transferase, group 1	unreviewed	359391
+Q2YKT9	Q2YKT9	Q2YKT9_BRUA2	BAB2_0559	BAB2_0559	Hydantoinase/oxoprolinase:Hydantoinase B/oxoprolinase (EC 3.5.2.14)	unreviewed	359391
+Q2YRF8	Q2YRF8	Q2YRF8_BRUA2	BAB1_1302	BAB1_1302	Membrane protein, putative	unreviewed	359391
+Q2YN33	Q2YN33	Q2YN33_BRUA2	BAB1_0722	BAB1_0722	OmpA-like transmembrane domain	unreviewed	359391
+Q2YMP3	Q2YMP3	Q2YMP3_BRUA2	BAB1_0545	gmd BAB1_0545	GDP-mannose 4,6-dehydratase (EC 4.2.1.47) (GDP-D-mannose dehydratase)	unreviewed	359391
+Q2YIG6	Q2YIG6	Q2YIG6_BRUA2	BAB2_0336	BAB2_0336	Bacterial regulatory proteins, AsnC family:Binding-protein-dependent transport systems inner membrane component:Bacterial reg	unreviewed	359391
+Q2YR76	Q2YR76	Q2YR76_BRUA2	BAB1_1993	ppa BAB1_1993	Inorganic pyrophosphatase (EC 3.6.1.1) (Pyrophosphate phospho-hydrolase) (PPase)	unreviewed	359391
+Q2YIP1	Q2YIP1	Q2YIP1_BRUA2	BAB2_0083	BAB2_0083	2-dehydro-3-deoxy-phosphogluconate aldolase (EC 4.1.2.14)	unreviewed	359391
+Q2YL97	Q2YL97	Q2YL97_BRUA2	BAB2_0012	BAB2_0012	2,3-dihydro-2,3-dihydroxybenzoate dehydrogenase (EC 1.3.1.28)	unreviewed	359391
+Q2YLB2	Q2YLB2	Q2YLB2_BRUA2	BAB2_0289	BAB2_0289	Pyruvate decarboxylase (EC 2.2.1.6)	unreviewed	359391
+Q2YPV3	Q2YPV3	Q2YPV3_BRUA2	BAB1_1152	pdhA BAB1_1152	Pyruvate dehydrogenase E1 component subunit alpha (EC 1.2.4.1)	unreviewed	359391
+Q2YPZ7	Q2YPZ7	Q2YPZ7_BRUA2	BAB1_0292 BAB1_1104	BAB1_0292 BAB1_1104	Site-specific recombinase:Resolvase, N-terminal	unreviewed	359391
+Q2YIG7	Q2YIG7	Q2YIG7_BRUA2	BAB2_0335	BAB2_0335	NADH:flavin oxidoreductase/NADH oxidase	unreviewed	359391
+Q2YRP5	Q2YRP5	EFTS_BRUA2	BAB1_1183	tsf BAB1_1183	Elongation factor Ts (EF-Ts)	reviewed	359391
+Q2YPK8	Q2YPK8	Q2YPK8_BRUA2	BAB1_0364	BAB1_0364	ATP/GTP-binding site motif A (P-loop):Saccharopine dehydrogenase (EC 1.1.1.-)	unreviewed	359391
+Q2YRN2	Q2YRN2	Q2YRN2_BRUA2	BAB1_1508	carB BAB1_1508	Carbamoyl phosphate synthase large chain (EC 6.3.4.16) (EC 6.3.5.5) (Carbamoyl phosphate synthetase ammonia chain)	unreviewed	359391
+Q2YL96	Q2YL96	Q2YL96_BRUA2	BAB2_0013	BAB2_0013	isochorismatase (EC 3.3.2.1)	unreviewed	359391
+Q2YKJ4	Q2YKJ4	Q2YKJ4_BRUA2	BAB2_0665	BAB2_0665	Invasion associated locus B family protein	unreviewed	359391
+Q2YM06	Q2YM06	RL2_BRUA2	BAB1_1252	rplB BAB1_1252	Large ribosomal subunit protein uL2 (50S ribosomal protein L2)	reviewed	359391
+Q2YNK6	Q2YNK6	Q2YNK6_BRUA2	BAB1_0887	BAB1_0887	Bacterial regulatory proteins, AsnC family	unreviewed	359391
+Q2YQ32	Q2YQ32	Q2YQ32_BRUA2	BAB1_1061	BAB1_1061	Beta-lactamase	unreviewed	359391
+Q2YPX4	Q2YPX4	Q2YPX4_BRUA2	BAB1_1129	BAB1_1129	Histone-like bacterial DNA-binding protein	unreviewed	359391
+Q2YNU9	Q2YNU9	Q2YNU9_BRUA2	BAB1_0080	BAB1_0080	RNA 2',3'-cyclic phosphodiesterase (RNA 2',3'-CPDase) (EC 3.1.4.58)	unreviewed	359391
+Q2YM10	Q2YM10	Q2YM10_BRUA2	BAB1_1269	nusG BAB1_1269	Transcription termination/antitermination protein NusG	unreviewed	359391
+Q2YK03	Q2YK03	Q2YK03_BRUA2	BAB2_0879	BAB2_0879	Bacterial extracellular solute-binding protein, family 1	unreviewed	359391
+Q2YKX5	Q2YKX5	Q2YKX5_BRUA2	BAB2_0519	BAB2_0519	Bacterial periplasmic spermidine/putrescine-binding protein:Gliadin, alpha/beta:Bacterial extracellular solute-binding protei	unreviewed	359391
+Q2YNL3	Q2YNL3	TIG_BRUA2	BAB1_0917	tig BAB1_0917	Trigger factor (TF) (EC 5.2.1.8) (PPIase)	reviewed	359391
+Q2YRV0	Q2YRV0	Q2YRV0_BRUA2	BAB1_1221	BAB1_1221	Isocitrate dehydrogenase [NADP] (EC 1.1.1.42)	unreviewed	359391
+Q2YRJ0	Q2YRJ0	EIPB_BRUA2	BAB1_1186	eipB BAB1_1186	Cell envelope integrity protein EipB	reviewed	359391
+Q2YRU2	Q2YRU2	Q2YRU2_BRUA2	BAB1_1229	BAB1_1229	Serine proteases, V8 family:Serine protease, trypsin family:PDZ/DHR/GLGF domain:HtrA/DegQ protease (EC 3.4.21.-)	unreviewed	359391
+Q2YRP7	Q2YRP7	RRF_BRUA2	BAB1_1181	frr BAB1_1181	Ribosome-recycling factor (RRF) (Ribosome-releasing factor)	reviewed	359391
+Q2YJB6	Q2YJB6	Y3646_BRUA2	BAB2_1146	BAB2_1146	Putative binding protein BAB2_1146	reviewed	359391
+Q2YRZ5	Q2YRZ5	Q2YRZ5_BRUA2	BAB1_1749	BAB1_1749	DUF1013 domain-containing protein	unreviewed	359391
+Q2YKV7	Q2YKV7	Q2YKV7_BRUA2	BAB2_0539	BAB2_0539	Bacterial extracellular solute-binding protein, family 1	unreviewed	359391
+Q2YNP3	Q2YNP3	Q2YNP3_BRUA2	BAB1_0924	accC BAB1_0924	Biotin carboxylase (EC 6.3.4.14) (Acetyl-coenzyme A carboxylase biotin carboxylase subunit A)	unreviewed	359391
+Q2YKG1	Q2YKG1	Q2YKG1_BRUA2	BAB2_0699	BAB2_0699	Bacterial extracellular solute-binding protein, family 5	unreviewed	359391
+Q2YQI1	Q2YQI1	Q2YQI1_BRUA2	BAB1_1699	serC BAB1_1699	phosphoserine transaminase (EC 2.6.1.52) (Phosphohydroxythreonine aminotransferase)	unreviewed	359391
+Q2YNI4	Q2YNI4	Q2YNI4_BRUA2	BAB1_0873	BAB1_0873	3-oxoacyl-[acyl-carrier-protein] synthase 1 (EC 2.3.1.41) (3-oxoacyl-[acyl-carrier-protein] synthase I) (Beta-ketoacyl-ACP synthase I)	unreviewed	359391
+Q2YQU1	Q2YQU1	Q2YQU1_BRUA2	BAB1_2141	BAB1_2141	PBP domain-containing protein	unreviewed	359391
+Q2YQN2	Q2YQN2	ILVC_BRUA2	BAB1_1399	ilvC BAB1_1399	Ketol-acid reductoisomerase (NADP(+)) (KARI) (EC 1.1.1.86) (Acetohydroxy-acid isomeroreductase) (AHIR) (Alpha-keto-beta-hydroxylacyl reductoisomerase) (Ketol-acid reductoisomerase type 1) (Ketol-acid reductoisomerase type I)	reviewed	359391
+Q2YPM4	Q2YPM4	Q2YPM4_BRUA2	BAB1_0002	dnaN BAB1_0002	Beta sliding clamp	unreviewed	359391
+Q2YQK6	Q2YQK6	Q2YQK6_BRUA2	BAB1_1326	cobN BAB1_1326	Cobaltochelatase subunit CobN (EC 6.6.1.2)	unreviewed	359391
+Q2YPW4	Q2YPW4	Q2YPW4_BRUA2	BAB1_1140	ntrC BAB1_1140	DNA-binding transcriptional regulator NtrC (Nitrogen regulation protein NR(I))	unreviewed	359391
+Q2YQ82	Q2YQ82	Q2YQ82_BRUA2	BAB1_1008	BAB1_1008	Arsenate reductase (EC 1.20.4.1)	unreviewed	359391
+Q2YNA7	Q2YNA7	SYDND_BRUA2	BAB1_0775	aspS BAB1_0775	Aspartate--tRNA(Asp/Asn) ligase (EC 6.1.1.23) (Aspartyl-tRNA synthetase) (AspRS) (Non-discriminating aspartyl-tRNA synthetase) (ND-AspRS)	reviewed	359391
+Q2YM22	Q2YM22	CARA_BRUA2	BAB1_1502	carA BAB1_1502	Carbamoyl phosphate synthase small chain (EC 6.3.5.5) (Carbamoyl phosphate synthetase glutamine chain)	reviewed	359391
+Q2YKE6	Q2YKE6	Q2YKE6_BRUA2	BAB2_0714	BAB2_0714	3-methyl-2-oxobutanoate dehydrogenase (2-methylpropanoyl-transferring) (EC 1.2.4.4)	unreviewed	359391
+Q2YJ52	Q2YJ52	Q2YJ52_BRUA2	BAB2_0113	BAB2_0113	Bacterial extracellular solute-binding protein, family 1	unreviewed	359391
+Q2YPV0	Q2YPV0	ENO_BRUA2	BAB1_1155	eno BAB1_1155	Enolase (EC 4.2.1.11) (2-phospho-D-glycerate hydro-lyase) (2-phosphoglycerate dehydratase)	reviewed	359391
+Q2YJV3	Q2YJV3	Q2YJV3_BRUA2	BAB2_0938	BAB2_0938	Periplasmic binding protein/LacI transcriptional regulator	unreviewed	359391
+Q2YK66	Q2YK66	Y3312_BRUA2	BAB2_0812	BAB2_0812	Putative ABC transporter peptide-binding protein BAB2_0812	reviewed	359391
+Q2YRA7	Q2YRA7	RL5_BRUA2	BAB1_1243	rplE BAB1_1243	Large ribosomal subunit protein uL5 (50S ribosomal protein L5)	reviewed	359391
+Q2YNM3	Q2YNM3	Q2YNM3_BRUA2	BAB1_0907	BAB1_0907	Peptidoglycan-binding LysM:Peptidase M23/M37	unreviewed	359391
+Q2YJZ9	Q2YJZ9	Q2YJZ9_BRUA2	BAB2_0883	minD BAB2_0883	Septum site-determining protein MinD (Cell division inhibitor MinD)	unreviewed	359391
+Q2YKW8	Q2YKW8	Q2YKW8_BRUA2	BAB2_0526	BAB2_0526	Carbohydrate kinase, PfkB	unreviewed	359391
+Q2YQ07	Q2YQ07	SYT_BRUA2	BAB1_1093	thrS BAB1_1093	Threonine--tRNA ligase (EC 6.1.1.3) (Threonyl-tRNA synthetase) (ThrRS)	reviewed	359391
+Q2YK67	Q2YK67	Q2YK67_BRUA2	BAB2_0811	BAB2_0811	Bacterial regulatory protein, GntR family	unreviewed	359391
+Q2YRP8	Q2YRP8	Q2YRP8_BRUA2	BAB1_1180	BAB1_1180	Isoprenyl transferase (EC 2.5.1.-)	unreviewed	359391
+Q2YK29	Q2YK29	Q2YK29_BRUA2	BAB2_0851	guaB BAB2_0851	Inosine-5'-monophosphate dehydrogenase (IMP dehydrogenase) (IMPD) (IMPDH) (EC 1.1.1.205)	unreviewed	359391
+Q2YKT4	Q2YKT4	Q2YKT4_BRUA2	BAB2_0564	BAB2_0564	Periplasmic binding protein	unreviewed	359391
+Q2YM67	Q2YM67	Q2YM67_BRUA2	BAB1_1454	murF BAB1_1454	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase (EC 6.3.2.10) (D-alanyl-D-alanine-adding enzyme)	unreviewed	359391
+Q2YL68	Q2YL68	Q2YL68_BRUA2	BAB2_0439	BAB2_0439	Acyl-CoA dehydrogenase:Acyl-CoA dehydrogenase, C-terminal:Acyl-CoA dehydrogenase, central domain:Acyl-CoA dehydrogenase, N-te (EC 1.3.99.-)	unreviewed	359391
+Q2YRY8	Q2YRY8	Q2YRY8_BRUA2	BAB1_1758	purK BAB1_1758	N5-carboxyaminoimidazole ribonucleotide synthase (N5-CAIR synthase) (EC 6.3.4.18) (5-(carboxyamino)imidazole ribonucleotide synthetase)	unreviewed	359391
+Q2YMQ4	Q2YMQ4	Q2YMQ4_BRUA2	BAB1_0567	rbsB-1 BAB1_0567	Periplasmic binding protein/LacI transcriptional regulator	unreviewed	359391
+Q2YPN6	Q2YPN6	AROA_BRUA2	BAB1_0023	aroA BAB1_0023	3-phosphoshikimate 1-carboxyvinyltransferase (EC 2.5.1.19) (5-enolpyruvylshikimate-3-phosphate synthase) (EPSP synthase) (EPSPS)	reviewed	359391
+Q2YQG6	Q2YQG6	Q2YQG6_BRUA2	BAB1_1281	BAB1_1281	Serine acetyltransferase (EC 2.3.1.30)	unreviewed	359391
+Q2YQI3	Q2YQI3	Q2YQI3_BRUA2	BAB1_1697	BAB1_1697	D-3-phosphoglycerate dehydrogenase (EC 1.1.1.95)	unreviewed	359391
+Q2YJ40	Q2YJ40	Q2YJ40_BRUA2	BAB2_0427	BAB2_0427	ABC transporter, periplasmic substrate-binding protein	unreviewed	359391
+Q2YJ49	Q2YJ49	Q2YJ49_BRUA2	BAB2_0110	potA BAB2_0110	Spermidine/putrescine import ATP-binding protein PotA (EC 7.6.2.11)	unreviewed	359391
+Q2YMW6	Q2YMW6	Q2YMW6_BRUA2	BAB1_0645	BAB1_0645	Electron transfer flavoprotein-ubiquinone oxidoreductase (ETF-QO) (EC 1.5.5.1)	unreviewed	359391
+Q2YQV3	Q2YQV3	Q2YQV3_BRUA2	BAB1_2128	BAB1_2128	Oxidoreductase, N-terminal:Oxidoreductase, C-terminal	unreviewed	359391
+Q2YKG0	Q2YKG0	Q2YKG0_BRUA2	BAB2_0700	BAB2_0700	Bacterial extracellular solute-binding protein, family 5	unreviewed	359391
+Q2YNJ9	Q2YNJ9	SYR_BRUA2	BAB1_0896	argS BAB1_0896	Arginine--tRNA ligase (EC 6.1.1.19) (Arginyl-tRNA synthetase) (ArgRS)	reviewed	359391
+Q2YMH4	Q2YMH4	Q2YMH4_BRUA2	BAB1_0475	BAB1_0475	Replicative DNA helicase (EC 5.6.2.3)	unreviewed	359391
+Q2YNL2	Q2YNL2	GATB_BRUA2	BAB1_0918	gatB BAB1_0918	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B (Asp/Glu-ADT subunit B) (EC 6.3.5.6) (EC 6.3.5.7) (Glutamyl-tRNA(Gln) amidotransferase subunit B) (Glu-ADT subunit B)	reviewed	359391
+Q2YJP8	Q2YJP8	LEPA_BRUA2	BAB2_1001	lepA BAB2_1001	Elongation factor 4 (EF-4) (EC 3.6.5.n1) (Ribosomal back-translocase LepA)	reviewed	359391
+Q2YKW6	Q2YKW6	Q2YKW6_BRUA2	BAB2_0528	BAB2_0528	Oxidoreductase, N-terminal:Oxidoreductase, C-terminal:TrkA potassium uptake protein (EC 1.1.1.18)	unreviewed	359391
+Q2YLD4	Q2YLD4	Q2YLD4_BRUA2	BAB1_1784	BAB1_1784	Corrinoid adenosyltransferase PduO/GlcC-like domain-containing protein	unreviewed	359391
+Q2YQK0	Q2YQK0	Q2YQK0_BRUA2	BAB1_1333	BAB1_1333	Acyl-CoA dehydrogenase:Acyl-CoA dehydrogenase, C-terminal:Acyl-CoA dehydrogenase, central domain:Acyl-CoA dehydrogenase, N-te (EC 1.3.99.2)	unreviewed	359391
+Q2YNQ2	Q2YNQ2	Q2YNQ2_BRUA2	BAB1_0951	BAB1_0951	Cysteine desulfurase (EC 2.8.1.7) (Probable cysteine desulfurase)	unreviewed	359391
+Q2YQ88	Q2YQ88	Q2YQ88_BRUA2	BAB1_1000	BAB1_1000	Glycosyl transferase, group 1 (EC 2.4.1.-)	unreviewed	359391
+Q2YK54	Q2YK54	Q2YK54_BRUA2	BAB2_0826	BAB2_0826	Short-chain dehydrogenase/reductase SDR:Glucose/ribitol dehydrogenase	unreviewed	359391
+Q2YMD5	Q2YMD5	Q2YMD5_BRUA2	BAB1_0440	BAB1_0440	3-methylmercaptopropionyl-CoA dehydrogenase (EC 1.3.99.41)	unreviewed	359391
+Q2YL21	Q2YL21	Q2YL21_BRUA2	BAB2_0469	BAB2_0469	NAD binding site:Pyridine nucleotide-disulphide oxidoreductase, class I:FAD dependent oxidoreductase (EC 1.1.1.-)	unreviewed	359391
+Q2YLN8	Q2YLN8	RF1_BRUA2	BAB1_1872	prfA BAB1_1872	Peptide chain release factor 1 (RF-1)	reviewed	359391
+Q2YQH0	Q2YQH0	Q2YQH0_BRUA2	BAB1_1274	BAB1_1274	CBS domain	unreviewed	359391
+Q2YR23	Q2YR23	Q2YR23_BRUA2	BAB1_2051	BAB1_2051	Dihydrodipicolinate synthase family protein	unreviewed	359391
+Q2YRY2	Q2YRY2	Q2YRY2_BRUA2	BAB1_1591	BAB1_1591	DUF2333 family protein	unreviewed	359391
+Q2YK45	Q2YK45	Q2YK45_BRUA2	BAB2_0835	ackA BAB2_0835	Acetate kinase (EC 2.7.2.1) (Acetokinase)	unreviewed	359391
+Q2YQ18	Q2YQ18	Q2YQ18_BRUA2	BAB1_1075	BAB1_1075	3-mercaptopyruvate sulfurtransferase (EC 2.8.1.2) (Rhodanese-like protein)	unreviewed	359391
+Q2YIQ9	Q2YIQ9	F16PA_BRUA2	BAB2_0364	fbp BAB2_0364	Fructose-1,6-bisphosphatase class 1 (FBPase class 1) (EC 3.1.3.11) (D-fructose-1,6-bisphosphate 1-phosphohydrolase class 1)	reviewed	359391
+Q2YIQ8	Q2YIQ8	Q2YIQ8_BRUA2	BAB2_0365	fbaA BAB2_0365	Fructose-1,6-bisphosphate aldolase (FBP aldolase) (EC 4.1.2.13)	unreviewed	359391
+Q2YJS0	Q2YJS0	Q2YJS0_BRUA2	BAB2_0976	BAB2_0976	Aldehyde dehydrogenase (EC 1.2.1.3)	unreviewed	359391
+Q2YJT0	Q2YJT0	Q2YJT0_BRUA2	BAB2_0961	BAB2_0961	Dihydrodipicolinate synthetase (EC 4.2.1.52)	unreviewed	359391
+Q2YNH9	Q2YNH9	Q2YNH9_BRUA2	BAB1_0879	phnM BAB1_0879	Amidohydrolase	unreviewed	359391
+Q2YLB9	Q2YLB9	Q2YLB9_BRUA2	BAB2_0282	BAB2_0282	Leu/Ile/Val-binding protein family	unreviewed	359391
+Q2YRK3	Q2YRK3	Q2YRK3_BRUA2	BAB1_1665	rpoH BAB1_1665	RNA polymerase sigma factor RpoH (RNA polymerase sigma-32 factor)	unreviewed	359391
+Q2YLU4	Q2YLU4	Q2YLU4_BRUA2	BAB1_1942	argJ BAB1_1942	Arginine biosynthesis bifunctional protein ArgJ [Cleaved into: Arginine biosynthesis bifunctional protein ArgJ alpha chain; Arginine biosynthesis bifunctional protein ArgJ beta chain] [Includes: Glutamate N-acetyltransferase (EC 2.3.1.35) (Ornithine acetyltransferase) (OATase) (Ornithine transacetylase); Amino-acid acetyltransferase (EC 2.3.1.1) (N-acetylglutamate synthase) (AGSase)]	unreviewed	359391
+Q2YJM9	Q2YJM9	Q2YJM9_BRUA2	BAB2_1020	BAB2_1020	Endonuclease/exonuclease/phosphatase family	unreviewed	359391
+Q2YJM4	Q2YJM4	UBIE_BRUA2	BAB2_1026	ubiE BAB2_1026	Ubiquinone/menaquinone biosynthesis C-methyltransferase UbiE (EC 2.1.1.163) (EC 2.1.1.201) (2-methoxy-6-polyprenyl-1,4-benzoquinol methylase) (Demethylmenaquinone methyltransferase)	reviewed	359391
+Q2YR35	Q2YR35	Q2YR35_BRUA2	BAB1_2037	BAB1_2037	D-alanyl-D-alanine carboxypeptidase 1, S11 family (EC 3.4.16.4)	unreviewed	359391
+Q2YL61	Q2YL61	Q2YL61_BRUA2	BAB2_0343	trx-2 BAB2_0343	Thioredoxin	unreviewed	359391
+Q2YN81	Q2YN81	Q2YN81_BRUA2	BAB1_0770	BAB1_0770	NAD binding site:Flavoprotein monooxygenase:Adrenodoxin reductase:Aromatic-ring hydroxylase (EC 1.14.13.1)	unreviewed	359391
+Q2YLZ4	Q2YLZ4	Q2YLZ4_BRUA2	BAB1_1441	bamD BAB1_1441	Outer membrane protein assembly factor BamD	unreviewed	359391
+Q2YK32	Q2YK32	Q2YK32_BRUA2	BAB2_0848	BAB2_0848	catalase (EC 1.11.1.6)	unreviewed	359391
+Q2YQZ8	Q2YQZ8	Q2YQZ8_BRUA2	BAB1_2076	BAB1_2076	peptidoglycan lytic exotransglycosylase (EC 4.2.2.n1) (Murein hydrolase A)	unreviewed	359391
+Q2YKX9	Q2YKX9	GCSP_BRUA2	BAB2_0515	gcvP BAB2_0515	Glycine dehydrogenase (decarboxylating) (EC 1.4.4.2) (Glycine cleavage system P-protein) (Glycine decarboxylase) (Glycine dehydrogenase (aminomethyl-transferring))	reviewed	359391
+Q2YIL8	Q2YIL8	HUTU_BRUA2	BAB2_0303	hutU BAB2_0303	Urocanate hydratase (Urocanase) (EC 4.2.1.49) (Imidazolonepropionate hydrolase)	reviewed	359391
+Q2YM25	Q2YM25	Q2YM25_BRUA2	BAB1_1499	dnaG BAB1_1499	DNA primase (EC 2.7.7.101)	unreviewed	359391
+Q2YPS1	Q2YPS1	Q2YPS1_BRUA2	BAB1_0058	BAB1_0058	Esterase/lipase/thioesterase, active site	unreviewed	359391
+Q2YN93	Q2YN93	Q2YN93_BRUA2	BAB1_0789	ribD BAB1_0789	Riboflavin biosynthesis protein RibD [Includes: Diaminohydroxyphosphoribosylaminopyrimidine deaminase (DRAP deaminase) (EC 3.5.4.26) (Riboflavin-specific deaminase); 5-amino-6-(5-phosphoribosylamino)uracil reductase (EC 1.1.1.193) (HTP reductase)]	unreviewed	359391
+Q2YQJ3	Q2YQJ3	Q2YQJ3_BRUA2	BAB1_1342	BAB1_1342	Mechanosensitive (MS) ion channel:Mechanosensitive (MS) ion channel subdomain	unreviewed	359391
+Q2YJ94	Q2YJ94	Q2YJ94_BRUA2	BAB2_0104	BAB2_0104	Glycosyl transferase	unreviewed	359391
+Q2YNU6	Q2YNU6	Q2YNU6_BRUA2	BAB1_0083	BAB1_0083	ABC3 transporter permease C-terminal domain-containing protein	unreviewed	359391
+Q2YRN0	Q2YRN0	Q2YRN0_BRUA2	BAB1_1510	BAB1_1510	ABC transporter	unreviewed	359391
+Q2YQZ4	Q2YQZ4	HSLU_BRUA2	BAB1_2080	hslU BAB1_2080	ATP-dependent protease ATPase subunit HslU (Unfoldase HslU)	reviewed	359391
+Q2YMT5	Q2YMT5	Q2YMT5_BRUA2	BAB1_0607	BAB1_0607	Glycosyl transferase, family 51:Penicillin-binding protein, transpeptidase domain	unreviewed	359391
+Q2YQZ9	Q2YQZ9	Q2YQZ9_BRUA2	BAB1_2075	BAB1_2075	Calcium-binding EF-hand	unreviewed	359391
+Q2YQ09	Q2YQ09	Q2YQ09_BRUA2	BAB1_1091	BAB1_1091	Putative NAD(P)H nitroreductase (EC 1.-.-.-)	unreviewed	359391
+Q2YQP0	Q2YQP0	Q2YQP0_BRUA2	BAB1_1391	BAB1_1391	Two pore domain potassium channel family protein	unreviewed	359391
+Q2YJN7	Q2YJN7	DAPB_BRUA2	BAB2_1012	dapB BAB2_1012	4-hydroxy-tetrahydrodipicolinate reductase (HTPA reductase) (EC 1.17.1.8)	reviewed	359391
+Q2YN65	Q2YN65	Q2YN65_BRUA2	BAB1_0725	BAB1_0725	Cytoplasmic protein	unreviewed	359391
+Q2YND6	Q2YND6	Q2YND6_BRUA2	BAB1_0813	BAB1_0813	O-succinylhomoserine sulfhydrylase	unreviewed	359391
+Q2YP08	Q2YP08	Q2YP08_BRUA2	BAB1_0162	BAB1_0162	Heat shock protein Hsp20	unreviewed	359391
+Q2YKF7	Q2YKF7	Q2YKF7_BRUA2	BAB2_0703	BAB2_0703	Nickel import system ATP-binding protein NikD (EC 7.2.2.11)	unreviewed	359391
+Q2YM52	Q2YM52	Q2YM52_BRUA2	BAB1_1561	BAB1_1561	ABC transporter, transmembrane region:ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase	unreviewed	359391
+Q2YNN8	Q2YNN8	Q2YNN8_BRUA2	BAB1_0929	BAB1_0929	aspartate transaminase (EC 2.6.1.1)	unreviewed	359391
+Q2YP21	Q2YP21	Q2YP21_BRUA2	BAB1_0149	BAB1_0149	tRNA/rRNA methyltransferase (SpoU)	unreviewed	359391
+Q2YKJ2	Q2YKJ2	Q2YKJ2_BRUA2	BAB2_0667	ubiH BAB2_0667	Phosphofructokinase:Flavoprotein monooxygenase:Aromatic-ring hydroxylase (EC 1.14.13.-)	unreviewed	359391
+Q2YJK8	Q2YJK8	Q2YJK8_BRUA2	BAB2_1042	BAB2_1042	Alpha/beta hydrolase fold:Biotin/lipoyl attachment:Esterase/lipase/thioesterase, active site:2-oxo acid dehydrogenase, acyltr	unreviewed	359391
+Q2YIG4	Q2YIG4	Q2YIG4_BRUA2	BAB2_0338	BAB2_0338	ATP/GTP-binding site motif A (P-loop):Ornithine cyclodeaminase/mu-crystallin (EC 4.3.1.12)	unreviewed	359391
+Q2YKI9	Q2YKI9	Q2YKI9_BRUA2	BAB2_0670	BAB2_0670	Rhodopsin-like GPCR superfamily:ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase	unreviewed	359391
+Q2YM99	Q2YM99	Q2YM99_BRUA2	BAB1_0404	BAB1_0404	Ancillary SecYEG translocon subunit	unreviewed	359391
+Q2YNR9	Q2YNR9	Q2YNR9_BRUA2	BAB1_0966	valS BAB1_0966	Valine--tRNA ligase (EC 6.1.1.9) (Valyl-tRNA synthetase) (ValRS)	unreviewed	359391
+Q2YIV4	Q2YIV4	Q2YIV4_BRUA2	BAB2_0275	BAB2_0275	Lipoprotein	unreviewed	359391
+Q2YIG5	Q2YIG5	Q2YIG5_BRUA2	BAB2_0337	rocF BAB2_0337	Arginase (EC 3.5.3.1)	unreviewed	359391
+Q2YMU8	Q2YMU8	Q2YMU8_BRUA2	BAB1_0631	BAB1_0631	TPR repeat	unreviewed	359391
+Q2YQS8	Q2YQS8	MIAB_BRUA2	BAB1_2154	miaB BAB1_2154	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase (EC 2.8.4.3) ((Dimethylallyl)adenosine tRNA methylthiotransferase MiaB) (tRNA-i(6)A37 methylthiotransferase)	reviewed	359391
+Q2YP74	Q2YP74	Q2YP74_BRUA2	BAB1_0228	BAB1_0228	Glutamate dehydrogenase	unreviewed	359391
+Q2YIW7	Q2YIW7	Q2YIW7_BRUA2	BAB2_0396	hsdS BAB2_0396	Type I restriction-modification system, S subunit (EC 3.1.21.3)	unreviewed	359391
+Q2YRM6	Q2YRM6	Q2YRM6_BRUA2	BAB1_1514	aspC BAB1_1514	Aminotransferase (EC 2.6.1.-)	unreviewed	359391
+Q2YM26	Q2YM26	Q2YM26_BRUA2	BAB1_1498	rpoD BAB1_1498	RNA polymerase sigma factor RpoD (Sigma-70)	unreviewed	359391
+Q2YM86	Q2YM86	Q2YM86_BRUA2	BAB1_0388	BAB1_0388	4Fe-4S ferredoxin, iron-sulfur binding domain	unreviewed	359391
+Q2YIK8	Q2YIK8	Q2YIK8_BRUA2	BAB2_0233	BAB2_0233	Heme transporter BhuA	unreviewed	359391
+Q2YLU0	Q2YLU0	SECA_BRUA2	BAB1_1946	secA BAB1_1946	Protein translocase subunit SecA (EC 7.4.2.8)	reviewed	359391
+Q2YPL7	Q2YPL7	Q2YPL7_BRUA2	BAB1_0009	BAB1_0009	Bacterial extracellular solute-binding protein, family 5	unreviewed	359391
+Q2YNU1	Q2YNU1	Q2YNU1_BRUA2	BAB1_0090	BAB1_0090	Aconitate hydratase (Aconitase) (EC 4.2.1.3)	unreviewed	359391
+Q2YKW2	Q2YKW2	AHPD_BRUA2	BAB2_0532	ahpD BAB2_0532	Alkyl hydroperoxide reductase AhpD (EC 1.11.1.28) (Alkylhydroperoxidase AhpD)	reviewed	359391
+Q2YQB6	Q2YQB6	Q2YQB6_BRUA2	BAB1_1650	BAB1_1650	ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase	unreviewed	359391
+Q2YJS2	Q2YJS2	Q2YJS2_BRUA2	BAB2_0974	BAB2_0974	Bacterial extracellular solute-binding protein, family 5	unreviewed	359391
+Q2YMS4	Q2YMS4	Q2YMS4_BRUA2	BAB1_0580	BAB1_0580	Prokaryotic transcription elongation factor GreA/GreB	unreviewed	359391
+Q2YLQ7	Q2YLQ7	Q2YLQ7_BRUA2	BAB1_1895	BAB1_1895	ATP/GTP-binding site motif A (P-loop):Cell divisionFtsK/SpoIIIE protein:AAA ATPase	unreviewed	359391
+Q2YJ20	Q2YJ20	Q2YJ20_BRUA2	BAB2_0295	BAB2_0295	2-keto-3-deoxy-galactonokinase (EC 2.7.1.58)	unreviewed	359391
+Q2YRM2	Q2YRM2	Q2YRM2_BRUA2	BAB1_1530	uvrB BAB1_1530	UvrABC system protein B (Protein UvrB) (Excinuclease ABC subunit B)	unreviewed	359391
+Q2YQ60	Q2YQ60	Q2YQ60_BRUA2	BAB1_1030	BAB1_1030	Glutathione reductase (GRase) (EC 1.8.1.7)	unreviewed	359391
+Q2YLM8	Q2YLM8	Q2YLM8_BRUA2	BAB1_1884	BAB1_1884	HemY N-terminal domain-containing protein	unreviewed	359391
+Q2YMJ3	Q2YMJ3	Q2YMJ3_BRUA2	BAB1_0488	BAB1_0488	YicC family protein	unreviewed	359391
+Q2YJ22	Q2YJ22	Q2YJ22_BRUA2	BAB2_0293	BAB2_0293	Oxidoreductase, N-terminal:Oxidoreductase, C-terminal (EC 1.1.1.48)	unreviewed	359391
+Q2YKP5	Q2YKP5	Q2YKP5_BRUA2	BAB2_0611	BAB2_0611	Solute-binding protein/glutamate receptor:Ionotropic glutamate receptor:Bacterial extracellular solute-binding protein, family 3	unreviewed	359391
+Q2YS32	Q2YS32	Q2YS32_BRUA2	BAB1_1408	ilvB BAB1_1408	Acetolactate synthase (EC 2.2.1.6)	unreviewed	359391
+Q2YKM6	Q2YKM6	Q2YKM6_BRUA2	BAB2_0633	BAB2_0633	NUDIX hydrolase	unreviewed	359391
+Q2YQP2	Q2YQP2	Q2YQP2_BRUA2	BAB1_1389	fluC crcB BAB1_1389	Fluoride-specific ion channel FluC	unreviewed	359391
+Q2YIU4	Q2YIU4	Q2YIU4_BRUA2	BAB2_0316	BAB2_0316	Molybdopterin oxidoreductase:Molydopterin dinucleotide binding domain	unreviewed	359391
+Q2YIW6	Q2YIW6	Q2YIW6_BRUA2	BAB2_0397	hsdM BAB2_0397	site-specific DNA-methyltransferase (adenine-specific) (EC 2.1.1.72)	unreviewed	359391
+Q2YK44	Q2YK44	PHK_BRUA2	BAB2_0836	BAB2_0836	Probable phosphoketolase (EC 4.1.2.-)	reviewed	359391
+Q2YIL5	Q2YIL5	HUTI_BRUA2	BAB2_0306	hutI BAB2_0306	Imidazolonepropionase (EC 3.5.2.7) (Imidazolone-5-propionate hydrolase)	reviewed	359391
+Q2YIL6	Q2YIL6	HUTH_BRUA2	BAB2_0305	hutH BAB2_0305	Histidine ammonia-lyase (Histidase) (EC 4.3.1.3)	reviewed	359391
+Q2YP78	Q2YP78	Q2YP78_BRUA2	BAB1_0224	BAB1_0224	ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase	unreviewed	359391
+Q2YQ47	Q2YQ47	Q2YQ47_BRUA2	BAB1_1043	BAB1_1043	Kinesin	unreviewed	359391
+Q2YJN0	Q2YJN0	Q2YJN0_BRUA2	BAB2_1019	BAB2_1019	Aldehyde dehydrogenase	unreviewed	359391
+Q2YN08	Q2YN08	Q2YN08_BRUA2	BAB1_0675	BAB1_0675	Coproporphyrinogen-III oxidase (EC 1.3.98.3)	unreviewed	359391
+Q2YRI3	Q2YRI3	Q2YRI3_BRUA2	BAB1_1655	gabD BAB1_1655	Aldehyde dehydrogenase (EC 1.2.1.16)	unreviewed	359391
+Q2YK69	Q2YK69	NANM_BRUA2	BAB2_0809	nanM BAB2_0809	N-acetylneuraminate epimerase (EC 5.1.3.24) (N-acetylneuraminate mutarotase) (Neu5Ac mutarotase) (Sialic acid epimerase)	reviewed	359391
+Q2YNW9	Q2YNW9	ILVD_BRUA2	BAB1_0096	ilvD BAB1_0096	Dihydroxy-acid dehydratase (DAD) (EC 4.2.1.9)	reviewed	359391
+Q2YPX3	Q2YPX3	LON_BRUA2	BAB1_1130	lon BAB1_1130	Lon protease (EC 3.4.21.53) (ATP-dependent protease La)	reviewed	359391
+Q2YJE9	Q2YJE9	Q2YJE9_BRUA2	BAB2_1108	BAB2_1108	Putative integral membrane protein	unreviewed	359391
+Q2YLD5	Q2YLD5	Q2YLD5_BRUA2	BAB1_1783	phbA-1 BAB1_1783	Beta-ketothiolase	unreviewed	359391
+Q2YQV1	Q2YQV1	DNAJ_BRUA2	BAB1_2130	dnaJ BAB1_2130	Chaperone protein DnaJ	reviewed	359391
+Q2YMK4	Q2YMK4	Q2YMK4_BRUA2	BAB1_0514	BAB1_0514	Haloacid dehalogenase/epoxide hydrolase:Haloacid dehalogenase-like hydrolase:HAD-superfamily hydrolase, subfamily IA, variant	unreviewed	359391
+Q2YQ38	Q2YQ38	Q2YQ38_BRUA2	BAB1_1054	BAB1_1054	ATP/GTP-binding site motif A (P-loop):YcjX-like protein	unreviewed	359391
+Q2YNN5	Q2YNN5	Q2YNN5_BRUA2	BAB1_0932	BAB1_0932	Penicillin-binding protein 1A (EC 2.4.99.28) (EC 3.4.16.4)	unreviewed	359391
+Q2YN94	Q2YN94	NRDR_BRUA2	BAB1_0788	nrdR BAB1_0788	Transcriptional repressor NrdR	reviewed	359391
+Q2YR34	Q2YR34	Q2YR34_BRUA2	BAB1_2038	BAB1_2038	Antifreeze protein, type I:Peptidase M20/M25/M40	unreviewed	359391
+Q2YNU7	Q2YNU7	Q2YNU7_BRUA2	BAB1_0082	BAB1_0082	ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase:Sugar transporter superfamily	unreviewed	359391
+Q2YIP7	Q2YIP7	Q2YIP7_BRUA2	BAB2_0077	BAB2_0077	Homospermidine synthase (EC 2.5.1.44)	unreviewed	359391
+Q2YPX5	Q2YPX5	UVRA_BRUA2	BAB1_1128	uvrA BAB1_1128	UvrABC system protein A (UvrA protein) (Excinuclease ABC subunit A)	reviewed	359391
+Q2YP45	Q2YP45	Q2YP45_BRUA2	BAB1_0194	cysN cysC BAB1_0194	Multifunctional fusion protein [Includes: Sulfate adenylyltransferase subunit 1 (EC 2.7.7.4) (ATP-sulfurylase large subunit) (Sulfate adenylate transferase) (SAT); Adenylyl-sulfate kinase (EC 2.7.1.25) (APS kinase) (ATP adenosine-5'-phosphosulfate 3'-phosphotransferase) (Adenosine-5'-phosphosulfate kinase)]	unreviewed	359391
+Q2YKA6	Q2YKA6	Q2YKA6_BRUA2	BAB2_0758	BAB2_0758	NADH:ubiquinone reductase (non-electrogenic) (EC 1.6.5.9)	unreviewed	359391
+Q2YKA5	Q2YKA5	Q2YKA5_BRUA2	BAB2_0759	BAB2_0759	Uroporphyrin-III C-methyltransferase	unreviewed	359391
+Q2YRH4	Q2YRH4	Q2YRH4_BRUA2	BAB1_1676	BAB1_1676	PRC-barrel domain-containing protein	unreviewed	359391
+Q2YQB2	Q2YQB2	MNMA_BRUA2	BAB1_1607	mnmA trmU BAB1_1607	tRNA-specific 2-thiouridylase MnmA (EC 2.8.1.13)	reviewed	359391
+Q2YJU9	Q2YJU9	Q2YJU9_BRUA2	BAB2_0942	BAB2_0942	Sulfatase-modifying factor enzyme-like domain-containing protein	unreviewed	359391
+Q2YP20	Q2YP20	Q2YP20_BRUA2	BAB1_0150	BAB1_0150	SAM dependent methyltransferase, putative	unreviewed	359391
+Q2YKR3	Q2YKR3	ADEC_BRUA2	BAB2_0587	ade BAB2_0587	Adenine deaminase (Adenase) (Adenine aminase) (EC 3.5.4.2)	reviewed	359391
+Q2YM83	Q2YM83	Q2YM83_BRUA2	BAB1_0391	ccoO BAB1_0391	Cytochrome c heme-binding site:Cytochrome C oxidase, mono-heme subunit/FixO (EC 1.9.3.1)	unreviewed	359391
+Q2YP76	Q2YP76	Q2YP76_BRUA2	BAB1_0226	BAB1_0226	Substrate-binding region of ABC-type glycine betaine transport system	unreviewed	359391
+Q2YLY4	Q2YLY4	Q2YLY4_BRUA2	BAB1_1543	BAB1_1543	Accessory factor UbiK family protein	unreviewed	359391
+Q2YLV3	Q2YLV3	Q2YLV3_BRUA2	BAB1_1967	BAB1_1967	Universal stress protein	unreviewed	359391
+Q2YM85	Q2YM85	Q2YM85_BRUA2	BAB1_0389	BAB1_0389	Cbb3-type cytochrome c oxidase subunit	unreviewed	359391
+Q2YLM7	Q2YLM7	Q2YLM7_BRUA2	BAB1_1885	BAB1_1885	Mitochondrial inner membrane family protein	unreviewed	359391
+Q2YRY3	Q2YRY3	Q2YRY3_BRUA2	BAB1_1763	BAB1_1763	N-formylglutamate amidohydrolase	unreviewed	359391
+Q2YP89	Q2YP89	Q2YP89_BRUA2	BAB1_0247	BAB1_0247	ATP/GTP-binding site motif A (P-loop):Fumarylacetoacetate (FAA) hydrolase (EC 4.1.1.-)	unreviewed	359391
+Q2YLS2	Q2YLS2	ODO1_BRUA2	BAB1_1923	sucA odhA BAB1_1923	2-oxoglutarate dehydrogenase E1 component (EC 1.2.4.2) (Alpha-ketoglutarate dehydrogenase)	reviewed	359391
+Q2YPH7	Q2YPH7	Q2YPH7_BRUA2	BAB1_0327	BAB1_0327	ADP/GDP-polyphosphate phosphotransferase (EC 2.7.4.-) (Polyphosphate kinase PPK2)	unreviewed	359391
+Q2YKT2	Q2YKT2	Q2YKT2_BRUA2	BAB2_0566	BAB2_0566	aldehyde dehydrogenase (NAD(+)) (EC 1.2.1.3)	unreviewed	359391
+Q2YKQ4	Q2YKQ4	Q2YKQ4_BRUA2	BAB2_0598	pcaL BAB2_0598	Alpha/beta hydrolase fold:Esterase/lipase/thioesterase, active site:ATP/GTP-binding site motif A (P-loop):Alpha/beta hydrolase (EC 3.1.1.24)	unreviewed	359391
+Q2YIS2	Q2YIS2	Q2YIS2_BRUA2	BAB2_0169	cycA BAB2_0169	Cytochrome c heme-binding site:Cytochrome c, class IA/ IB:Cytochrome c, class I	unreviewed	359391
+Q2YPZ0	Q2YPZ0	Q2YPZ0_BRUA2	BAB1_1113	BAB1_1113	Uncharacterized protein	unreviewed	359391
+Q2YPG1	Q2YPG1	Q2YPG1_BRUA2	BAB1_0343	BAB1_0343	Uncharacterized protein	unreviewed	359391
+Q2YQH7	Q2YQH7	Q2YQH7_BRUA2	BAB1_1703	ftsH BAB1_1703	ATP-dependent zinc metalloprotease FtsH (EC 3.4.24.-)	unreviewed	359391
+Q2YMQ6	Q2YMQ6	Q2YMQ6_BRUA2	BAB1_0565	BAB1_0565	ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase	unreviewed	359391
+Q2YPS4	Q2YPS4	Q2YPS4_BRUA2	BAB1_0055	pgm BAB1_0055	phosphoglucomutase (alpha-D-glucose-1,6-bisphosphate-dependent) (EC 5.4.2.2)	unreviewed	359391
+Q2YLQ4	Q2YLQ4	Q2YLQ4_BRUA2	BAB1_1898	BAB1_1898	NAD binding site:UbiH/COQ6 monooxygenase:Flavoprotein monooxygenase:Pyridine nucleotide-disulphide oxidoreductase, class I:FA (EC 1.14.13.-)	unreviewed	359391
+Q2YP63	Q2YP63	Q2YP63_BRUA2	BAB1_0211	BAB1_0211	Aldehyde dehydrogenase (EC 1.2.1.3)	unreviewed	359391
+Q2YNT7	Q2YNT7	MOAA_BRUA2	BAB1_0973	moaA BAB1_0973	GTP 3',8-cyclase (EC 4.1.99.22) (Molybdenum cofactor biosynthesis protein A)	reviewed	359391
+Q2YLZ5	Q2YLZ5	Q2YLZ5_BRUA2	BAB1_1440	recN BAB1_1440	DNA repair protein RecN (Recombination protein N)	unreviewed	359391
+Q2YPZ1	Q2YPZ1	Q2YPZ1_BRUA2	BAB1_1112	BAB1_1112	Acriflavin resistance protein	unreviewed	359391
+Q2YJX5	Q2YJX5	Q2YJX5_BRUA2	BAB2_0915	ubiV BAB2_0915	Ubiquinone biosynthesis hydroxylase UbiV (EC 1.97.1.15) (2-(all-trans-polyprenyl)phenol 6-hydroxylase subunit UbiV)	unreviewed	359391
+Q2YQ23	Q2YQ23	NQOR_BRUA2	BAB1_1070	BAB1_1070	NAD(P)H dehydrogenase (quinone) (EC 1.6.5.2) (Flavoprotein WrbA) (NAD(P)H:quinone oxidoreductase) (NQO)	reviewed	359391
+Q2YJX6	Q2YJX6	Q2YJX6_BRUA2	BAB2_0914	ubiU BAB2_0914	Ubiquinone biosynthesis hydroxylase UbiU (EC 1.97.1.15) (2-(all-trans-polyprenyl)phenol 6-hydroxylase subunit UbiU)	unreviewed	359391
+Q2YJA9	Q2YJA9	LIVB5_BRUA2	BAB2_1153	BAB2_1153	Leu/Ile/Val-binding protein homolog 5	reviewed	359391
+Q2YQD8	Q2YQD8	URE12_BRUA2	BAB1_1378	ureC2 BAB1_1378	Urease subunit alpha 2 (EC 3.5.1.5) (Urea amidohydrolase subunit alpha 2)	reviewed	359391
+Q2YL51	Q2YL51	LEUD_BRUA2	BAB2_0353	leuD BAB2_0353	3-isopropylmalate dehydratase small subunit (EC 4.2.1.33) (Alpha-IPM isomerase) (IPMI) (Isopropylmalate isomerase)	reviewed	359391
+Q2YP69	Q2YP69	Q2YP69_BRUA2	BAB1_0236	BAB1_0236	Amidohydrolase 2 (EC 2.4.2.-)	unreviewed	359391
+Q2YLC1	Q2YLC1	Q2YLC1_BRUA2	BAB2_0280	BAB2_0280	Shikimate kinase:ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase	unreviewed	359391
+Q2YP80	Q2YP80	Q2YP80_BRUA2	BAB1_0222	BAB1_0222	Bacterial regulatory protein, MerR family:ATP/GTP-binding site motif A (P-loop)	unreviewed	359391
+Q2YQB9	Q2YQB9	Q2YQB9_BRUA2	BAB1_1647	BAB1_1647	Short-chain dehydrogenase/reductase SDR:Glucose/ribitol dehydrogenase	unreviewed	359391
+Q2YK47	Q2YK47	Q2YK47_BRUA2	BAB2_0833	BAB2_0833	Cytochrome P450:B-class P450:E-class P450, group IV (EC 1.14.-.-)	unreviewed	359391
+Q2YJU8	Q2YJU8	Q2YJU8_BRUA2	BAB2_0943	BAB2_0943	Copper-containing nitrite reductase (EC 1.7.2.1)	unreviewed	359391
+Q2YP66	Q2YP66	Q2YP66_BRUA2	BAB1_0204	BAB1_0204	alcohol dehydrogenase (EC 1.1.1.1)	unreviewed	359391
+Q2YJT6	Q2YJT6	Q2YJT6_BRUA2	BAB2_0955	BAB2_0955	Cytochrome c heme-binding site (EC 1.7.99.7)	unreviewed	359391
+Q2YLA0	Q2YLA0	Q2YLA0_BRUA2	BAB2_0009	BAB2_0009	Adenine nucleotide translocator 1:Basic membrane lipoprotein	unreviewed	359391
+Q2YLP7	Q2YLP7	LEUC_BRUA2	BAB1_1905	leuC BAB1_1905	3-isopropylmalate dehydratase large subunit (EC 4.2.1.33) (Alpha-IPM isomerase) (IPMI) (Isopropylmalate isomerase)	reviewed	359391
+Q2YK11	Q2YK11	Q2YK11_BRUA2	BAB2_0869	BAB2_0869	Secretion protein HlyD	unreviewed	359391
+Q2YJL5	Q2YJL5	Q2YJL5_BRUA2	BAB2_1035	BAB2_1035	Aldehyde dehydrogenase	unreviewed	359391
+Q2YP35	Q2YP35	Q2YP35_BRUA2	BAB1_0170	grpE BAB1_0170	Protein GrpE (HSP-70 cofactor)	unreviewed	359391
+Q2YLS1	Q2YLS1	Q2YLS1_BRUA2	BAB1_1925	sucD BAB1_1925	Succinate--CoA ligase [ADP-forming] subunit alpha (EC 6.2.1.5) (Succinyl-CoA synthetase subunit alpha) (SCS-alpha)	unreviewed	359391
+Q2YJ21	Q2YJ21	Q2YJ21_BRUA2	BAB2_0294	BAB2_0294	Dihydroxy-acid and 6-phosphogluconate dehydratase:ATP/GTP-binding site motif A (P-loop) (EC 4.2.1.6)	unreviewed	359391
+Q2YL14	Q2YL14	Q2YL14_BRUA2	BAB2_0476	BAB2_0476	Glutamate--cysteine ligase (EC 6.3.2.2)	unreviewed	359391
+Q2YRI6	Q2YRI6	Q2YRI6_BRUA2	BAB1_1652	BAB1_1652	PepSY domain-containing protein	unreviewed	359391
+Q2YJY3	Q2YJY3	Q2YJY3_BRUA2	BAB2_0905	narH BAB2_0905	Cytochrome c heme-binding site:4Fe-4S ferredoxin, iron-sulfur binding domain:Nitrate reductase, beta subunit (EC 1.7.99.4)	unreviewed	359391
+Q2YP88	Q2YP88	Q2YP88_BRUA2	BAB1_0248	BAB1_0248	L-fuconate dehydratase (EC 4.2.1.68)	unreviewed	359391
+Q2YP92	Q2YP92	Q2YP92_BRUA2	BAB1_0244	BAB1_0244	Oxidoreductase, N-terminal	unreviewed	359391
+Q2YLR9	Q2YLR9	MDH_BRUA2	BAB1_1927	mdh BAB1_1927	Malate dehydrogenase (EC 1.1.1.37)	reviewed	359391
+Q2YIE9	Q2YIE9	Q2YIE9_BRUA2	BAB2_0050	BAB2_0050	Heat shock protein Hsp20	unreviewed	359391
+Q2YLC0	Q2YLC0	Q2YLC0_BRUA2	BAB2_0281	BAB2_0281	ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase	unreviewed	359391
+Q2YJT8	Q2YJT8	Q2YJT8_BRUA2	BAB2_0953	BAB2_0953	Chaperonin clpA/B:ATP/GTP-binding site motif A (P-loop) (EC 1.7.99.7)	unreviewed	359391
+Q2YJW2	Q2YJW2	Q2YJW2_BRUA2	BAB2_0928	nosZ BAB2_0928	Nitrous-oxide reductase (EC 1.7.2.4) (N(2)OR) (N2O reductase)	unreviewed	359391
+Q2YMR6	Q2YMR6	Q2YMR6_BRUA2	BAB1_0591	BAB1_0591	Superoxide dismutase (EC 1.15.1.1)	unreviewed	359391
+Q2YQG1	Q2YQG1	Q2YQG1_BRUA2	BAB1_1279	BAB1_1279	Bacterial transferase hexapeptide repeat	unreviewed	359391
+Q2YK12	Q2YK12	Q2YK12_BRUA2	BAB2_0868	BAB2_0868	DUF1269 domain-containing protein	unreviewed	359391
+Q2YMP8	Q2YMP8	BETB_BRUA2	BAB1_0576	betB BAB1_0576	Betaine aldehyde dehydrogenase (BADH) (EC 1.2.1.8)	reviewed	359391
+Q2YK18	Q2YK18	HDEA_BRUA2	BAB2_0862	hdeA BAB2_0862	Probable acid stress chaperone HdeA	reviewed	359391
+Q2YQJ6	Q2YQJ6	Q2YQJ6_BRUA2	BAB1_1337	BAB1_1337	Bacterial regulatory protein LysR, HTH motif:LysR substrate binding domain	unreviewed	359391
+Q2YP94	Q2YP94	Q2YP94_BRUA2	BAB1_0242	BAB1_0242	Mandelate racemase/muconate lactonizing enzyme (EC 5.1.2.2)	unreviewed	359391
+Q2YNA4	Q2YNA4	BPT_BRUA2	BAB1_0778	bpt BAB1_0778	Aspartate/glutamate leucyltransferase (EC 2.3.2.29)	reviewed	359391
+Q2YLV6	Q2YLV6	Q2YLV6_BRUA2	BAB1_1964	BAB1_1964	Tetracycline resistance protein:NADH-ubiquinone oxidoreductase, chain 4:General substrate transporter:Major facilitator super	unreviewed	359391
+Q2YLS0	Q2YLS0	Q2YLS0_BRUA2	BAB1_1926	sucC BAB1_1926	Succinate--CoA ligase [ADP-forming] subunit beta (EC 6.2.1.5) (Succinyl-CoA synthetase subunit beta) (SCS-beta)	unreviewed	359391
+Q2YP95	Q2YP95	Q2YP95_BRUA2	BAB1_0241	BAB1_0241	ATP/GTP-binding site motif A (P-loop):ABC transporter:AAA ATPase	unreviewed	359391
+Q2YLN5	Q2YLN5	UBIG_BRUA2	BAB1_1875	ubiG BAB1_1875	Ubiquinone biosynthesis O-methyltransferase (2-polyprenyl-6-hydroxyphenol methylase) (EC 2.1.1.222) (3-demethylubiquinone 3-O-methyltransferase) (EC 2.1.1.64)	reviewed	359391
+Q2YQD6	Q2YQD6	UREG2_BRUA2	BAB1_1381	ureG2 BAB1_1381	Urease accessory protein UreG 2	reviewed	359391
+Q2YRZ8	Q2YRZ8	Q2YRZ8_BRUA2	BAB1_1744	BAB1_1744	AMP-dependent synthetase and ligase (EC 6.2.1.17)	unreviewed	359391
+Q2YP97	Q2YP97	Q2YP97_BRUA2	BAB1_0239	BAB1_0239	Binding-protein-dependent transport systems inner membrane component	unreviewed	359391
+Q2YKV1	Q2YKV1	RISB2_BRUA2	BAB2_0545	ribH2 ribH-2 BAB2_0545	6,7-dimethyl-8-ribityllumazine synthase 2 (DMRL synthase 2) (LS 2) (Lumazine synthase 2) (EC 2.5.1.78) (BLS) (Type II lumazine synthase)	reviewed	359391
+Q2YK02	Q2YK02	Q2YK02_BRUA2	BAB2_0880	BAB2_0880	DUF3597 domain-containing protein	unreviewed	359391

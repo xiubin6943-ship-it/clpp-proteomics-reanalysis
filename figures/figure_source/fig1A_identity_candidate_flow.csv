@@ -1,0 +1,11 @@
+node,count,unit,parent,loss_reason,source
+accessions,2207,UniProt accession,,,Table 1; Table S9a
+mapped_accessions,1919,accession,accessions,288 unmapped (285 symbol_not_found; 3 symbol_ambiguous),Table 1
+unique_genes,1917,NCBI gene,mapped_accessions,2 duplicate gene mappings (BAB1_2023; BAB2_0299),Table 1
+unique_GN_strings,2202,ProteinPilot GN,accessions,1446 locus-tag + 756 unique gene-symbol records,Table 1
+identity_groups,2200,identity group,unique_GN_strings,2 groups contain two GN strings each,Table 1
+C337,337,source DEP accession,,source labels,Table 1; Table S9a
+C332,332,crosswalk-mapped candidate,C337,5 without mmc4 crosswalk locus,Table S8b
+C286,286,contained candidate,C332,46 namespace join failures,Table S8
+crosswalk_missing,5,candidate,C337,no mmc4 crosswalk locus,Table S8b
+namespace_lost,46,candidate,C332,mmc4 locus absent / ProteinPilot GN present,Table S8

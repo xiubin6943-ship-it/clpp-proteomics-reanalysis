@@ -1,0 +1,20 @@
+analysis_id	statistical_unit	candidate_definition	background_definition	annotation_rule	candidate_count	background_count	containment_status	included_in_analysis	exclusion_reason	source_file	verification_status
+A01	accession	C337	eligible 2,076	primary	337	2076	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)
+A02	accession	C337	complete 2,007	primary	337	2007	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)
+A03	accession	C337	strict 1,989	primary	337	1989	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)
+A04	accession	C337	identified 2,207	primary	337	2207	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)
+A05	accession	C337	any 2,172	primary	337	2172	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)
+A06	accession	C332	eligible 2,076	primary	332	2076	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)
+A07	accession	C286	eligible 2,076	primary	286	2076	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)
+A08	accession	C337	eligible 2,076	annotation recovery (A08)	337	2076	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)
+A09	gene	C297	eligible 1,801	primary	297	1801	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)
+A10	gene	C297	complete 1,734	primary	297	1734	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)
+A11	gene	C297	all 1,917	primary	297	1917	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)
+A12	gene	C286 genes	eligible 1,801	primary	265	1801	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)
+A13	group	C337 groups	eligible 2,069	primary	337	2069	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)
+A14	group	C337 groups	all 2,200	primary	337	2200	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)
+A15	gn	C286 GN	earlier 2,202	primary	286	2202	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)
+A16	gn	C337 PSGN	earlier 2,202	primary	337	2202	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)
+A17	gn	C332 locus join	earlier 2,202	primary	332	2202	fail	0	46 outside the background (286 retained in the intersection).	BACKGROUND_CANDIDATE_GRID.tsv	Expected containment failure
+A18	gn	C337 locus join	earlier 2,202	primary	337	2202	fail	0	46 outside the background (291 retained in the intersection).	BACKGROUND_CANDIDATE_GRID.tsv	Expected containment failure
+A19	gn	C337 PSGN	earlier eligible 2,071	primary	337	2071	pass	1		Figure S1; fig2C_design_matrix.csv; Table S2	verified (Figure S1/S2; A01 2x2 recomputed)

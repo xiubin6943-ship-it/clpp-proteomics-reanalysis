@@ -1,0 +1,18 @@
+row_type	category	n	signed_c	signed_0	abs_c	abs_0	value
+category	proteostasis_quality_control	83.0	0.1371366046222017	0.1371366046222017	-0.0226757506695119	-0.0288781820709833	
+category	cofactor_heme_iron_respiration	68.0	0.1463411061635808	0.1463411061635808	0.1897996250292946	0.19082493555191	
+category	envelope_transport_secretion	201.0	-0.0132696517412935	-0.0132696517412935	0.1211621890547263	0.1222500829187396	
+category	information_flow	299.0	-0.1126151135938026	-0.1126151135938026	-0.1250708137987627	-0.1232677674408975	
+category	central_and_secondary_metabolism	470.0	-0.0958864365014176	-0.0958864365014176	0.0334795050475609	0.0363808590127447	
+category	other_annotated	682.0	0.0844991311738199	0.0844991311738199	-0.0410578221704245	-0.0439461958876963	
+category	unannotated	273.0	0.0288733267102652	0.0288733267102652	0.0251676591110867	0.0253179986957026	
+summary	eligible_proteins						2076.0
+summary	sign_changes_shift_vs_unshifted						23.0
+summary	sign_changes_among_337_candidates						0.0
+summary	spearman_abs_shift_vs_unshifted						0.9992290532395398
+summary	kendall_abs_shift_vs_unshifted						0.9811421323096524
+summary	max_abs_residual_46_vs_published						7.971113991089851e-09
+summary	median_abs_candidates_shifted						1.6475916572564664
+summary	median_abs_candidates_unshifted						1.6500646397898928
+summary	median_abs_noncandidates_shifted						0.3763412964981653
+summary	median_abs_noncandidates_unshifted						0.3776049777543268

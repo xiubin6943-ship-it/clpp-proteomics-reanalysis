@@ -1,0 +1,39 @@
+{
+  "protein_summary_files": [
+    {
+      "name": "20200915-PG1-20060012_3iTRAQ_set1_ProteinSummary.txt",
+      "bytes": 934781,
+      "sha256": "8ff7bf2b73c27fe98160a1f43990d03b84bf68551f31a2cb6a950986eb09e5bb"
+    },
+    {
+      "name": "20200916-PG1-20060012_3iTRAQ_set2_ProteinSummary.txt",
+      "bytes": 946244,
+      "sha256": "4194fcdf13a332296eef1a9685a54678a5d20615538f60a54a93497332913348"
+    },
+    {
+      "name": "20200918-PG1-20060012_3iTRAQ_set3_ProteinSummary.txt",
+      "bytes": 943018,
+      "sha256": "4af92e821010594bc40622d25e2fb954eaf1601877d6627314ea829b8923c703"
+    }
+  ],
+  "source_dep_file": {
+    "name": "MOESM6.xls",
+    "bytes": 148992,
+    "sha256": "c70154efce03c3202b6d4794fa62fdcce1295170f01fddc73ed72cf126c95dc6",
+    "source": "Sun et al. 2023, Additional file 6"
+  },
+  "frozen_mapping_table": {
+    "name": "Table_S7d_member_category_assignments.tsv",
+    "sha256": "88dae716fb6ab028db0ed421e8797883496b03ee8f34632289c29eec0769fbc0"
+  },
+  "frozen_46_list": {
+    "name": "Table_S8_excluded_46_member_audit.tsv",
+    "sha256": "658a50af12eccd0db66f316f568214330b1e06b5b126328470ec8ef9dfc06959"
+  },
+  "frozen_5_list": {
+    "name": "Table_S9c_key_difference_members.tsv",
+    "sha256": "e270b5d0804275e66adf94e35749999db4362ccfcc22102ae0fea2963b8b8563"
+  },
+  "reverse_rows_removed": 760,
+  "duplicate_rows_collapsed_within_run": "one row per (run, accession)"
+}

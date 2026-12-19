@@ -1,0 +1,76 @@
+{
+  "n_dep": 337,
+  "n_C286_recon": 286,
+  "n_outside_C286_recon": 51,
+  "n_frozen_C332": 332,
+  "n_frozen_C286": 286,
+  "n_frozen_46": 46,
+  "n_frozen_5": 5,
+  "C286_reconstruction": {
+    "tp": 286,
+    "fp": 0,
+    "fn": 0,
+    "tn": 51,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "exact": true
+  },
+  "outside_C286_reconstruction": {
+    "tp": 51,
+    "fp": 0,
+    "fn": 0,
+    "tn": 286,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "exact": true
+  },
+  "rule_metrics": {
+    "locus_in_integrated_MOESM7": {
+      "tp": 286,
+      "fp": 0,
+      "fn": 0,
+      "tn": 51,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "exact": true
+    },
+    "locus_in_2202_GN_union": {
+      "tp": 220,
+      "fp": 0,
+      "fn": 66,
+      "tn": 51,
+      "sensitivity": 0.7692307692307693,
+      "specificity": 1.0,
+      "exact": false
+    },
+    "locus_or_gene_in_2202_GN_union": {
+      "tp": 286,
+      "fp": 51,
+      "fn": 0,
+      "tn": 0,
+      "sensitivity": 1.0,
+      "specificity": 0.0,
+      "exact": false
+    },
+    "locus_or_gene_in_mmc5_RNAseq": {
+      "tp": 151,
+      "fp": 31,
+      "fn": 135,
+      "tn": 20,
+      "sensitivity": 0.527972027972028,
+      "specificity": 0.39215686274509803,
+      "exact": false
+    }
+  },
+  "mmc4_locus_agreement_46": 46,
+  "five_members": [
+    "Q2YKV1",
+    "Q2YPD5",
+    "Q2YPD6",
+    "Q2YPD7",
+    "Q2YQB2"
+  ],
+  "C332_status": "NOT_INDEPENDENTLY_SELECTED",
+  "C332_note": "The archived mmc4 table records five unmapped entries. This script checks the 332 mapped candidates against the retained member lists. It does not derive the historical crosswalk from public inputs.",
+  "C286_note": "C286 is exactly regenerated (286/286) from MOESM6 + MOESM7 + UniProt ordered-locus names, without using S8/S9c as a filter. The rule is 'any UniProt ordered locus is present in the 1,787-locus integrated source table'. The 46 namespace-loss members are exactly the C332 DEPs outside that locus set."
+}

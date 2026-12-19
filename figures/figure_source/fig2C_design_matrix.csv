@@ -1,0 +1,18 @@
+spec_id,unit,candidate,background,n_candidates,n_background
+A01,accession,C337,"eligible 2,076",337,2076
+A02,accession,C337,"complete 2,007",337,2007
+A03,accession,C337,"strict 1,989",337,1989
+A04,accession,C337,"identified 2,207",337,2207
+A05,accession,C337,"any 2,172",337,2172
+A06,accession,C332,"eligible 2,076",332,2076
+A07,accession,C286,"eligible 2,076",286,2076
+A08,accession,C337,"eligible 2,076",337,2076
+A09,gene,C297,"eligible 1,801",297,1801
+A10,gene,C297,"complete 1,734",297,1734
+A11,gene,C297,"all 1,917",297,1917
+A12,gene,C286 genes,"eligible 1,801",265,1801
+A13,group,C337 groups,"eligible 2,069",337,2069
+A14,group,C337 groups,"all 2,200",337,2200
+A15,gn,C286 GN,"earlier 2,202",286,2202
+A16,gn,C337 PSGN,"earlier 2,202",337,2202
+A19,gn,C337 PSGN,"earlier eligible 2,071",337,2071

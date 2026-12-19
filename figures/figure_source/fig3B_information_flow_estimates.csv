@@ -1,0 +1,9 @@
+estimate,annotation_source,unit,OR,ci_lo,ci_hi,p,q,stat_type,family_id,bh_rank,family_size,role
+Keyword (gene),keyword,gene,0.544331,0.367753,0.805695,0.001524,0.005335,q,F_KEYWORD_GENE,2.0,7.0,primary
+GO (whole),GO,gene,0.633642,0.396923,1.011539,0.047015,0.329107,q,F_GO_GENE,1.0,7.0,primary
+KEGG (whole),KEGG,gene,0.635714,0.380081,1.06328,0.084804,0.098938,q,F_KEGG_GENE,6.0,7.0,primary
+GO (shared),GO,gene,0.516937,0.29633,0.901778,0.01497,,P_unadjusted,EXPLORATORY,,,exploratory
+GO (outside),GO,gene,1.291315,0.573694,2.906593,0.648884,,P_unadjusted,EXPLORATORY,,,exploratory
+Keyword (acc.),keyword,accession,0.563243,0.38169,0.831155,0.002248,0.007866,q,F_KEYWORD_ACCESSION,2.0,7.0,primary
+"Keyword (MH, raw)",keyword,accession,0.739591,0.429868,1.272474,0.339208,,P_CMH_cc,MH,,10.0,primary
+"Keyword (MH, +0.5)",keyword,accession,0.896286,0.544907,1.47425,0.752398,,P_CMH_cc,MH_sensitivity,,10.0,sensitivity

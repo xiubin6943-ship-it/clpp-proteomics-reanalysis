@@ -1,0 +1,3 @@
+group,n,median_signed,median_absolute,source_table,source_row
+Candidates,337,1.06505113024698,1.650064639789893,Table_S4b,eligible_2076
+Non-candidates,1739,-0.0176015291456379,0.3776049777543268,Table_S4b,eligible_2076

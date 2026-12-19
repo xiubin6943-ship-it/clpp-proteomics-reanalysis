@@ -1,0 +1,6 @@
+set,n_accessions,definition,bar_role
+identified,2207,all identified accessions,gray
+quantified,2172,at least one valid 119:118 ratio and P value,blue
+eligible,2076,at least one kept run (Total ProtScore >= 1.5),green
+strict,1989,at least two kept runs,blue
+complete_case,2007,valid 119 and 121 ratios in all three runs,blue

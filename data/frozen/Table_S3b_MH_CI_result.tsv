@@ -1,0 +1,13 @@
+parameter	estimate	ci_low	ci_high	method	role	status	note
+n_strata	10.0			count	recovery	VERIFIED	Ten absolute-effect deciles; all ten stratum tables present.
+n_zero_candidate_strata	7.0			count	recovery	VERIFIED	Strata 1-7 contain zero candidates; candidate-vs-noncandidate OR undefined.
+sum_a	31.0			sum	recovery	VERIFIED	candidate in category
+sum_b	306.0			sum	recovery	VERIFIED	candidate outside category
+sum_c	268.0			sum	recovery	VERIFIED	non-candidate in category
+sum_d	1471.0			sum	recovery	VERIFIED	non-candidate outside category
+mh_or_raw_primary	0.7395912338218384	0.42986763789036053	1.2724735358785548	Mantel-Haenszel on raw cells; full RBG variance	primary	VERIFIED	Primary estimate. Seven zero-candidate strata carry zero weight; no pseudo-count.
+cmh_chi2_continuity_corrected	0.9134205911784721			CMH score statistic, 1 df, continuity correction	test	VERIFIED	Raw cells.
+cmh_p_continuity_corrected	0.33920846128517923			chi-square 1 df survival function	p_value	VERIFIED	Primary p. Continuity-corrected CMH p; the uncorrected value is given separately.
+cmh_p_uncorrected	0.27394183955670104			CMH score statistic, 1 df, no continuity correction	p_value_sensitivity	VERIFIED	Raw cells.
+mh_or_haldane_sensitivity	0.89628624696208	0.5449069063091387	1.4742500548114232	Mantel-Haenszel with +0.5 in every cell of every stratum; full RBG variance	sensitivity	VERIFIED	Not primary: the +0.5 correction adds 0.5 to every cell in every stratum (candidate-row total +1.0) and creates pseudo-candidates in each of the seven zero-candidate strata.
+cmh_p_haldane_sensitivity	0.7523983016330092			CMH score statistic on +0.5 cells, continuity correction	p_value_sensitivity	VERIFIED	Belongs to OR 0.896286.

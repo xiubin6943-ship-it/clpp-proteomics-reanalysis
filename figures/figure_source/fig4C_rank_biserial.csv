@@ -1,0 +1,15 @@
+category_label,metric,rank_biserial,boot_ci_lo,boot_ci_hi,ci_status
+Cofactor/heme/iron/respiration,signed,0.1463411061635808,,,not_retained
+Cofactor/heme/iron/respiration,absolute,0.19082493555191,,,not_retained
+Central/secondary metabolism,signed,-0.0958877613205797,,,not_retained
+Central/secondary metabolism,absolute,0.0363821838319069,,,not_retained
+Envelope/transport/secretion,signed,-0.0132669983416252,-0.105669,0.079176,reported
+Envelope/transport/secretion,absolute,0.1222474295190714,0.034246,0.208224,reported
+Proteostasis/QC,signed,0.137142649876979,,,not_retained
+Proteostasis/QC,absolute,-0.0288842273257606,,,not_retained
+Information flow,signed,-0.1126151135938026,,,not_retained
+Information flow,absolute,-0.1232677674408975,,,not_retained
+Other annotated,signed,0.0844980793261442,,,not_retained
+Other annotated,absolute,-0.0439451440400207,,,not_retained
+Unannotated,signed,0.0288733267102652,,,not_retained
+Unannotated,absolute,0.0253179986957026,,,not_retained

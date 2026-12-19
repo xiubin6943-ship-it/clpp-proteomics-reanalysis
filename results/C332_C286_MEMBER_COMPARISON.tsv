@@ -1,0 +1,338 @@
+accession	direction	entry_name	ordered_locus	gene_names	reviewed	in_integrated	C337_recon	C286_recon	outside_C286_recon	frozen_C337	frozen_C332	frozen_C286	frozen_46	frozen_5	recon_status	mmc4_locus_frozen	mmc4_locus_matches_uniprot	locus_in_gn_union	gene_in_gn_union	locus_or_gene_in_mmc5
+P0C145	down	UREE1_BRUA2	BAB1_0301	ureE1 BAB1_0301	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_0301	True	False	True	False
+Q2YIE9	up	Q2YIE9_BRUA2	BAB2_0050	BAB2_0050	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YIG4	up	Q2YIG4_BRUA2	BAB2_0338	BAB2_0338	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YIG5	up	Q2YIG5_BRUA2	BAB2_0337	rocF BAB2_0337	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YIG6	down	Q2YIG6_BRUA2	BAB2_0336	BAB2_0336	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YIG7	down	Q2YIG7_BRUA2	BAB2_0335	BAB2_0335	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YIK8	up	Q2YIK8_BRUA2	BAB2_0233	BAB2_0233	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YIL5	up	HUTI_BRUA2	BAB2_0306	hutI BAB2_0306	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB2_0306	True	False	True	True
+Q2YIL6	up	HUTH_BRUA2	BAB2_0305	hutH BAB2_0305	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YIL8	up	HUTU_BRUA2	BAB2_0303	hutU BAB2_0303	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB2_0303	True	False	True	True
+Q2YIP1	down	Q2YIP1_BRUA2	BAB2_0083	BAB2_0083	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YIP7	up	Q2YIP7_BRUA2	BAB2_0077	BAB2_0077	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YIQ8	up	Q2YIQ8_BRUA2	BAB2_0365	fbaA BAB2_0365	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YIQ9	up	F16PA_BRUA2	BAB2_0364	fbp BAB2_0364	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB2_0364	True	False	True	False
+Q2YIS2	up	Q2YIS2_BRUA2	BAB2_0169	cycA BAB2_0169	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YIU4	up	Q2YIU4_BRUA2	BAB2_0316	BAB2_0316	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YIV4	up	Q2YIV4_BRUA2	BAB2_0275	BAB2_0275	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YIW6	up	Q2YIW6_BRUA2	BAB2_0397	hsdM BAB2_0397	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YIW7	up	Q2YIW7_BRUA2	BAB2_0396	hsdS BAB2_0396	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YJ20	up	Q2YJ20_BRUA2	BAB2_0295	BAB2_0295	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJ21	up	Q2YJ21_BRUA2	BAB2_0294	BAB2_0294	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJ22	up	Q2YJ22_BRUA2	BAB2_0293	BAB2_0293	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJ40	down	Q2YJ40_BRUA2	BAB2_0427	BAB2_0427	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YJ49	down	Q2YJ49_BRUA2	BAB2_0110	potA BAB2_0110	unreviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB2_0110	True	False	True	True
+Q2YJ50	down	VJBR_BRUA2	BAB2_0118	vjbR BAB2_0118	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB2_0118	True	False	True	False
+Q2YJ52	down	Q2YJ52_BRUA2	BAB2_0113	BAB2_0113	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YJ94	up	Q2YJ94_BRUA2	BAB2_0104	BAB2_0104	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJ99	down	Q2YJ99_BRUA2	BAB2_0097	BAB2_0097	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJA9	up	LIVB5_BRUA2	BAB2_1153	BAB2_1153	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YJB2	down	BHUA_BRUA2	BAB2_1150	bhuA BAB2_1150	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB2_1150	True	False	True	True
+Q2YJB6	down	Y3646_BRUA2	BAB2_1146	BAB2_1146	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJE8	down	Q2YJE8_BRUA2	BAB2_1109	xylF BAB2_1109	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YJE9	up	Q2YJE9_BRUA2	BAB2_1108	BAB2_1108	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YJK7	down	Q2YJK7_BRUA2	BAB2_1043	BAB2_1043	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJK8	up	Q2YJK8_BRUA2	BAB2_1042	BAB2_1042	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJL5	up	Q2YJL5_BRUA2	BAB2_1035	BAB2_1035	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJM4	up	UBIE_BRUA2	BAB2_1026	ubiE BAB2_1026	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB2_1026	True	False	True	True
+Q2YJM9	up	Q2YJM9_BRUA2	BAB2_1020	BAB2_1020	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YJN0	up	Q2YJN0_BRUA2	BAB2_1019	BAB2_1019	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJN7	up	DAPB_BRUA2	BAB2_1012	dapB BAB2_1012	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YJP8	down	LEPA_BRUA2	BAB2_1001	lepA BAB2_1001	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB2_1001	True	False	True	True
+Q2YJS0	up	Q2YJS0_BRUA2	BAB2_0976	BAB2_0976	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJS2	up	Q2YJS2_BRUA2	BAB2_0974	BAB2_0974	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJT0	up	Q2YJT0_BRUA2	BAB2_0961	BAB2_0961	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YJT6	up	Q2YJT6_BRUA2	BAB2_0955	BAB2_0955	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YJT8	up	Q2YJT8_BRUA2	BAB2_0953	BAB2_0953	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJU8	up	Q2YJU8_BRUA2	BAB2_0943	BAB2_0943	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJU9	up	Q2YJU9_BRUA2	BAB2_0942	BAB2_0942	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJV3	down	Q2YJV3_BRUA2	BAB2_0938	BAB2_0938	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJW2	up	Q2YJW2_BRUA2	BAB2_0928	nosZ BAB2_0928	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YJX5	up	Q2YJX5_BRUA2	BAB2_0915	ubiV BAB2_0915	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJX6	up	Q2YJX6_BRUA2	BAB2_0914	ubiU BAB2_0914	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJY3	up	Q2YJY3_BRUA2	BAB2_0905	narH BAB2_0905	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YJY7	down	Q2YJY7_BRUA2	BAB2_0897	BAB2_0897	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YJZ9	down	Q2YJZ9_BRUA2	BAB2_0883	minD BAB2_0883	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YK02	up	Q2YK02_BRUA2	BAB2_0880	BAB2_0880	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YK03	down	Q2YK03_BRUA2	BAB2_0879	BAB2_0879	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YK11	up	Q2YK11_BRUA2	BAB2_0869	BAB2_0869	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YK12	up	Q2YK12_BRUA2	BAB2_0868	BAB2_0868	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YK18	up	HDEA_BRUA2	BAB2_0862	hdeA BAB2_0862	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YK29	down	Q2YK29_BRUA2	BAB2_0851	guaB BAB2_0851	unreviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB2_0851	True	False	True	False
+Q2YK32	up	Q2YK32_BRUA2	BAB2_0848	BAB2_0848	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YK44	up	PHK_BRUA2	BAB2_0836	BAB2_0836	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YK45	up	Q2YK45_BRUA2	BAB2_0835	ackA BAB2_0835	unreviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB2_0835	True	False	True	True
+Q2YK47	up	Q2YK47_BRUA2	BAB2_0833	BAB2_0833	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YK54	down	Q2YK54_BRUA2	BAB2_0826	BAB2_0826	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YK64	down	Q2YK64_BRUA2	BAB2_0816	BAB2_0816	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YK66	down	Y3312_BRUA2	BAB2_0812	BAB2_0812	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YK67	down	Q2YK67_BRUA2	BAB2_0811	BAB2_0811	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YK69	up	NANM_BRUA2	BAB2_0809	nanM BAB2_0809	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB2_0809	True	False	True	False
+Q2YKA5	up	Q2YKA5_BRUA2	BAB2_0759	BAB2_0759	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YKA6	up	Q2YKA6_BRUA2	BAB2_0758	BAB2_0758	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YKA8	down	Q2YKA8_BRUA2	BAB2_0756	BAB2_0756	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YKD8	down	Q2YKD8_BRUA2	BAB2_0724	BAB2_0724	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YKE6	down	Q2YKE6_BRUA2	BAB2_0714	BAB2_0714	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YKE7	down	Q2YKE7_BRUA2	BAB2_0713	BAB2_0713	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YKF7	up	Q2YKF7_BRUA2	BAB2_0703	BAB2_0703	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YKG0	down	Q2YKG0_BRUA2	BAB2_0700	BAB2_0700	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YKG1	down	Q2YKG1_BRUA2	BAB2_0699	BAB2_0699	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YKI4	down	Q2YKI4_BRUA2	BAB2_0675	bfr BAB2_0675	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YKI6	down	PBP_BRUA2	BAB2_0673	BAB2_0673	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YKI9	up	Q2YKI9_BRUA2	BAB2_0670	BAB2_0670	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YKJ2	up	Q2YKJ2_BRUA2	BAB2_0667	ubiH BAB2_0667	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YKJ4	down	Q2YKJ4_BRUA2	BAB2_0665	BAB2_0665	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YKM6	up	Q2YKM6_BRUA2	BAB2_0633	BAB2_0633	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YKP5	up	Q2YKP5_BRUA2	BAB2_0611	BAB2_0611	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YKP7	down	Q2YKP7_BRUA2	BAB2_0607	BAB2_0607	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YKQ4	up	Q2YKQ4_BRUA2	BAB2_0598	pcaL BAB2_0598	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YKR3	up	ADEC_BRUA2	BAB2_0587	ade BAB2_0587	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB2_0587	True	False	True	False
+Q2YKR5	down	UGPB_BRUA2	BAB2_0585	ugpB BAB2_0585	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YKR9	down	Q2YKR9_BRUA2	BAB2_0579	BAB2_0579	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YKT2	up	Q2YKT2_BRUA2	BAB2_0566	BAB2_0566	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YKT4	down	Q2YKT4_BRUA2	BAB2_0564	BAB2_0564	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YKT8	down	Q2YKT8_BRUA2	BAB2_0560	BAB2_0560	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YKT9	down	Q2YKT9_BRUA2	BAB2_0559	BAB2_0559	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YKU0	down	Q2YKU0_BRUA2	BAB2_0558	fliY BAB2_0558	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YKU7	down	Q2YKU7_BRUA2	BAB2_0551	BAB2_0551	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YKU9	down	Q2YKU9_BRUA2	BAB2_0547	BAB2_0547	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YKV1	up	RISB2_BRUA2	BAB2_0545	ribH2 ribH-2 BAB2_0545	reviewed	False	True	False	True	True	False	False	False	True	5_crosswalk_missing_not_independently_selected			False	True	True
+Q2YKV7	down	Q2YKV7_BRUA2	BAB2_0539	BAB2_0539	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YKW2	up	AHPD_BRUA2	BAB2_0532	ahpD BAB2_0532	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB2_0532	True	False	True	True
+Q2YKW6	down	Q2YKW6_BRUA2	BAB2_0528	BAB2_0528	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YKW8	down	Q2YKW8_BRUA2	BAB2_0526	BAB2_0526	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YKX5	down	Q2YKX5_BRUA2	BAB2_0519	BAB2_0519	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YKX9	up	GCSP_BRUA2	BAB2_0515	gcvP BAB2_0515	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YKZ2	down	Q2YKZ2_BRUA2	BAB2_0502	BAB2_0502	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YKZ4	down	Q2YKZ4_BRUA2	BAB2_0500	BAB2_0500	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YL14	up	Q2YL14_BRUA2	BAB2_0476	BAB2_0476	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YL21	up	Q2YL21_BRUA2	BAB2_0469	BAB2_0469	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YL41	down	Q2YL41_BRUA2	BAB2_0449	BAB2_0449	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YL51	up	LEUD_BRUA2	BAB2_0353	leuD BAB2_0353	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YL61	up	Q2YL61_BRUA2	BAB2_0343	trx-2 BAB2_0343	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YL68	down	Q2YL68_BRUA2	BAB2_0439	BAB2_0439	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YL69	down	NIKE_BRUA2	BAB2_0438	nikE BAB2_0438	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB2_0438	True	False	True	False
+Q2YL70	down	NIKD_BRUA2	BAB2_0437	nikD BAB2_0437	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB2_0437	True	False	True	True
+Q2YL90	down	Q2YL90_BRUA2	BAB2_0019	BAB2_0019	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YL92	down	Q2YL92_BRUA2	BAB2_0017	BAB2_0017	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YL95	down	Q2YL95_BRUA2	BAB2_0014	BAB2_0014	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YL96	down	Q2YL96_BRUA2	BAB2_0013	BAB2_0013	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YL97	down	Q2YL97_BRUA2	BAB2_0012	BAB2_0012	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YLA0	up	Q2YLA0_BRUA2	BAB2_0009	BAB2_0009	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YLB2	down	Q2YLB2_BRUA2	BAB2_0289	BAB2_0289	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YLB9	up	Q2YLB9_BRUA2	BAB2_0282	BAB2_0282	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YLC0	up	Q2YLC0_BRUA2	BAB2_0281	BAB2_0281	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YLC1	up	Q2YLC1_BRUA2	BAB2_0280	BAB2_0280	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YLD4	down	Q2YLD4_BRUA2	BAB1_1784	BAB1_1784	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YLD5	up	Q2YLD5_BRUA2	BAB1_1783	phbA-1 BAB1_1783	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YLF5	down	Q2YLF5_BRUA2	BAB1_1798	BAB1_1798	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YLF6	down	Q2YLF6_BRUA2	BAB1_1796	BAB1_1796	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YLF8	down	LIVB1_BRUA2	BAB1_1794	BAB1_1794	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YLG0	down	LIVB2_BRUA2	BAB1_1792	BAB1_1792	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YLH5	down	ACSA_BRUA2	BAB1_1819	acsA BAB1_1819	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1819	True	False	True	False
+Q2YLI9	down	Q2YLI9_BRUA2	BAB1_1849	rsfS BAB1_1849	unreviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1849	True	False	True	True
+Q2YLM7	up	Q2YLM7_BRUA2	BAB1_1885	BAB1_1885	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YLM8	up	Q2YLM8_BRUA2	BAB1_1884	BAB1_1884	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YLN5	up	UBIG_BRUA2	BAB1_1875	ubiG BAB1_1875	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YLN8	up	RF1_BRUA2	BAB1_1872	prfA BAB1_1872	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YLP7	up	LEUC_BRUA2	BAB1_1905	leuC BAB1_1905	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YLQ4	up	Q2YLQ4_BRUA2	BAB1_1898	BAB1_1898	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YLQ7	up	Q2YLQ7_BRUA2	BAB1_1895	BAB1_1895	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YLR9	up	MDH_BRUA2	BAB1_1927	mdh BAB1_1927	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YLS0	up	Q2YLS0_BRUA2	BAB1_1926	sucC BAB1_1926	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YLS1	up	Q2YLS1_BRUA2	BAB1_1925	sucD BAB1_1925	unreviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1925	True	False	True	True
+Q2YLS2	up	ODO1_BRUA2	BAB1_1923	sucA odhA BAB1_1923	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YLU0	up	SECA_BRUA2	BAB1_1946	secA BAB1_1946	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1946	True	False	True	True
+Q2YLU4	up	Q2YLU4_BRUA2	BAB1_1942	argJ BAB1_1942	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YLV2	down	Q2YLV2_BRUA2	BAB1_1968	BAB1_1968	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YLV3	up	Q2YLV3_BRUA2	BAB1_1967	BAB1_1967	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YLV6	up	Q2YLV6_BRUA2	BAB1_1964	BAB1_1964	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YLY4	up	Q2YLY4_BRUA2	BAB1_1543	BAB1_1543	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YLZ4	up	Q2YLZ4_BRUA2	BAB1_1441	bamD BAB1_1441	unreviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1441	True	False	True	False
+Q2YLZ5	up	Q2YLZ5_BRUA2	BAB1_1440	recN BAB1_1440	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YM06	down	RL2_BRUA2	BAB1_1252	rplB BAB1_1252	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YM10	down	Q2YM10_BRUA2	BAB1_1269	nusG BAB1_1269	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YM22	down	CARA_BRUA2	BAB1_1502	carA BAB1_1502	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1502	True	False	True	True
+Q2YM25	up	Q2YM25_BRUA2	BAB1_1499	dnaG BAB1_1499	unreviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1499	True	False	True	True
+Q2YM26	up	Q2YM26_BRUA2	BAB1_1498	rpoD BAB1_1498	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YM50	down	Q2YM50_BRUA2	BAB1_1563	BAB1_1563	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YM52	up	Q2YM52_BRUA2	BAB1_1561	BAB1_1561	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YM67	down	Q2YM67_BRUA2	BAB1_1454	murF BAB1_1454	unreviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1454	True	False	True	True
+Q2YM83	up	Q2YM83_BRUA2	BAB1_0391	ccoO BAB1_0391	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YM85	up	Q2YM85_BRUA2	BAB1_0389	BAB1_0389	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YM86	up	Q2YM86_BRUA2	BAB1_0388	BAB1_0388	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YM99	up	Q2YM99_BRUA2	BAB1_0404	BAB1_0404	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YMD5	down	Q2YMD5_BRUA2	BAB1_0440	BAB1_0440	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YMH4	down	Q2YMH4_BRUA2	BAB1_0475	BAB1_0475	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YMI9	down	Q2YMI9_BRUA2	BAB1_0492	BAB1_0492	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YMJ3	up	Q2YMJ3_BRUA2	BAB1_0488	BAB1_0488	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YMJ5	down	Q2YMJ5_BRUA2	BAB1_0486	BAB1_0486	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YMK4	up	Q2YMK4_BRUA2	BAB1_0514	BAB1_0514	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YMN5	down	Q2YMN5_BRUA2	BAB1_0553	BAB1_0553	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YMP3	down	Q2YMP3_BRUA2	BAB1_0545	gmd BAB1_0545	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YMP8	up	BETB_BRUA2	BAB1_0576	betB BAB1_0576	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_0576	True	False	True	True
+Q2YMQ4	down	Q2YMQ4_BRUA2	BAB1_0567	rbsB-1 BAB1_0567	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YMQ6	up	Q2YMQ6_BRUA2	BAB1_0565	BAB1_0565	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YMR6	up	Q2YMR6_BRUA2	BAB1_0591	BAB1_0591	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YMS4	up	Q2YMS4_BRUA2	BAB1_0580	BAB1_0580	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YMT5	up	Q2YMT5_BRUA2	BAB1_0607	BAB1_0607	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YMU8	up	Q2YMU8_BRUA2	BAB1_0631	BAB1_0631	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YMW6	down	Q2YMW6_BRUA2	BAB1_0645	BAB1_0645	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YN08	up	Q2YN08_BRUA2	BAB1_0675	BAB1_0675	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YN33	down	Q2YN33_BRUA2	BAB1_0722	BAB1_0722	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YN65	up	Q2YN65_BRUA2	BAB1_0725	BAB1_0725	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YN81	up	Q2YN81_BRUA2	BAB1_0770	BAB1_0770	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YN93	up	Q2YN93_BRUA2	BAB1_0789	ribD BAB1_0789	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YN94	up	NRDR_BRUA2	BAB1_0788	nrdR BAB1_0788	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_0788	True	False	True	True
+Q2YNA4	up	BPT_BRUA2	BAB1_0778	bpt BAB1_0778	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_0778	True	False	True	False
+Q2YNA6	down	Q2YNA6_BRUA2	BAB1_0776	BAB1_0776	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YNA7	down	SYDND_BRUA2	BAB1_0775	aspS BAB1_0775	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YNC4	down	Q2YNC4_BRUA2	BAB1_0793	hppA BAB1_0793	unreviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_0793	True	False	True	False
+Q2YND6	up	Q2YND6_BRUA2	BAB1_0813	BAB1_0813	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YNH9	up	Q2YNH9_BRUA2	BAB1_0879	phnM BAB1_0879	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YNI2	down	Q2YNI2_BRUA2	BAB1_0875	BAB1_0875	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YNI4	down	Q2YNI4_BRUA2	BAB1_0873	BAB1_0873	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YNJ9	down	SYR_BRUA2	BAB1_0896	argS BAB1_0896	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YNK6	down	Q2YNK6_BRUA2	BAB1_0887	BAB1_0887	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YNL2	down	GATB_BRUA2	BAB1_0918	gatB BAB1_0918	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YNL3	down	TIG_BRUA2	BAB1_0917	tig BAB1_0917	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_0917	True	False	True	True
+Q2YNM3	down	Q2YNM3_BRUA2	BAB1_0907	BAB1_0907	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YNN5	up	Q2YNN5_BRUA2	BAB1_0932	BAB1_0932	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YNN8	up	Q2YNN8_BRUA2	BAB1_0929	BAB1_0929	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YNP0	down	Q2YNP0_BRUA2	BAB1_0927	BAB1_0927	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YNP2	down	Q2YNP2_BRUA2	BAB1_0925	accB BAB1_0925	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YNP3	down	Q2YNP3_BRUA2	BAB1_0924	accC BAB1_0924	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YNQ2	down	Q2YNQ2_BRUA2	BAB1_0951	BAB1_0951	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YNR9	up	Q2YNR9_BRUA2	BAB1_0966	valS BAB1_0966	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YNT7	up	MOAA_BRUA2	BAB1_0973	moaA BAB1_0973	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_0973	True	False	True	True
+Q2YNU1	up	Q2YNU1_BRUA2	BAB1_0090	BAB1_0090	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YNU6	up	Q2YNU6_BRUA2	BAB1_0083	BAB1_0083	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YNU7	up	Q2YNU7_BRUA2	BAB1_0082	BAB1_0082	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YNU9	down	Q2YNU9_BRUA2	BAB1_0080	BAB1_0080	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YNW9	up	ILVD_BRUA2	BAB1_0096	ilvD BAB1_0096	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YNY4	down	Q2YNY4_BRUA2	BAB1_0115	BAB1_0115	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YP08	up	Q2YP08_BRUA2	BAB1_0162	BAB1_0162	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YP20	up	Q2YP20_BRUA2	BAB1_0150	BAB1_0150	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YP21	up	Q2YP21_BRUA2	BAB1_0149	BAB1_0149	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YP35	up	Q2YP35_BRUA2	BAB1_0170	grpE BAB1_0170	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YP45	up	Q2YP45_BRUA2	BAB1_0194	cysN cysC BAB1_0194	unreviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_0194	True	False	True	False
+Q2YP63	up	Q2YP63_BRUA2	BAB1_0211	BAB1_0211	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YP66	up	Q2YP66_BRUA2	BAB1_0204	BAB1_0204	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YP69	up	Q2YP69_BRUA2	BAB1_0236	BAB1_0236	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YP74	up	Q2YP74_BRUA2	BAB1_0228	BAB1_0228	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YP76	up	Q2YP76_BRUA2	BAB1_0226	BAB1_0226	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YP78	up	Q2YP78_BRUA2	BAB1_0224	BAB1_0224	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YP80	up	Q2YP80_BRUA2	BAB1_0222	BAB1_0222	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YP88	up	Q2YP88_BRUA2	BAB1_0248	BAB1_0248	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YP89	up	Q2YP89_BRUA2	BAB1_0247	BAB1_0247	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YP92	up	Q2YP92_BRUA2	BAB1_0244	BAB1_0244	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YP94	up	Q2YP94_BRUA2	BAB1_0242	BAB1_0242	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YP95	up	Q2YP95_BRUA2	BAB1_0241	BAB1_0241	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YP97	up	Q2YP97_BRUA2	BAB1_0239	BAB1_0239	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YPD5	down	URE11_BRUA2	BAB1_0300	ureC1 BAB1_0300	reviewed	False	True	False	True	True	False	False	False	True	5_crosswalk_missing_not_independently_selected			False	True	False
+Q2YPD6	down	URE21_BRUA2	BAB1_0299	ureB1 BAB1_0299	reviewed	False	True	False	True	True	False	False	False	True	5_crosswalk_missing_not_independently_selected			False	True	False
+Q2YPD7	down	URE31_BRUA2	BAB1_0298	ureA1 ureA ureA-1 BAB1_0298	reviewed	False	True	False	True	True	False	False	False	True	5_crosswalk_missing_not_independently_selected			False	True	True
+Q2YPD9	down	Q2YPD9_BRUA2	BAB1_0296	BAB1_0296	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YPF8	down	Q2YPF8_BRUA2	BAB1_0310	BAB1_0310	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YPG1	up	Q2YPG1_BRUA2	BAB1_0343	BAB1_0343	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YPH7	up	Q2YPH7_BRUA2	BAB1_0327	BAB1_0327	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YPJ6	down	Q2YPJ6_BRUA2	BAB1_0380	BAB1_0380	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YPK8	down	Q2YPK8_BRUA2	BAB1_0364	BAB1_0364	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YPL0	down	Q2YPL0_BRUA2	BAB1_0017	BAB1_0017	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YPL7	up	Q2YPL7_BRUA2	BAB1_0009	BAB1_0009	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YPM4	down	Q2YPM4_BRUA2	BAB1_0002	dnaN BAB1_0002	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YPN6	down	AROA_BRUA2	BAB1_0023	aroA BAB1_0023	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YPN9	down	Q2YPN9_BRUA2	BAB1_0018	BAB1_0018	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YPP2	down	Q2YPP2_BRUA2	BAB1_0051	BAB1_0051	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YPS1	up	Q2YPS1_BRUA2	BAB1_0058	BAB1_0058	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YPS4	up	Q2YPS4_BRUA2	BAB1_0055	pgm BAB1_0055	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YPS8	down	Q2YPS8_BRUA2	BAB1_1435	BAB1_1435	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YPV0	down	ENO_BRUA2	BAB1_1155	eno BAB1_1155	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YPV3	down	Q2YPV3_BRUA2	BAB1_1152	pdhA BAB1_1152	unreviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1152	True	False	True	True
+Q2YPV4	down	Q2YPV4_BRUA2	BAB1_1151	BAB1_1151	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YPV5	down	Q2YPV5_BRUA2	BAB1_1150	aceF BAB1_1150	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YPW3	down	Q2YPW3_BRUA2	BAB1_1141	BAB1_1141	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YPW4	down	Q2YPW4_BRUA2	BAB1_1140	ntrC BAB1_1140	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YPX3	up	LON_BRUA2	BAB1_1130	lon BAB1_1130	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1130	True	False	True	True
+Q2YPX4	down	Q2YPX4_BRUA2	BAB1_1129	BAB1_1129	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YPX5	up	UVRA_BRUA2	BAB1_1128	uvrA BAB1_1128	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1128	True	False	True	False
+Q2YPZ0	up	Q2YPZ0_BRUA2	BAB1_1113	BAB1_1113	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YPZ1	up	Q2YPZ1_BRUA2	BAB1_1112	BAB1_1112	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YPZ7	down	Q2YPZ7_BRUA2	BAB1_0292 BAB1_1104	BAB1_0292 BAB1_1104	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YQ07	down	SYT_BRUA2	BAB1_1093	thrS BAB1_1093	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1093	True	False	True	True
+Q2YQ09	up	Q2YQ09_BRUA2	BAB1_1091	BAB1_1091	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YQ18	up	Q2YQ18_BRUA2	BAB1_1075	BAB1_1075	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YQ23	up	NQOR_BRUA2	BAB1_1070	BAB1_1070	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YQ32	down	Q2YQ32_BRUA2	BAB1_1061	BAB1_1061	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YQ38	up	Q2YQ38_BRUA2	BAB1_1054	BAB1_1054	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YQ47	up	Q2YQ47_BRUA2	BAB1_1043	BAB1_1043	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YQ60	up	Q2YQ60_BRUA2	BAB1_1030	BAB1_1030	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YQ82	down	Q2YQ82_BRUA2	BAB1_1008	BAB1_1008	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YQ88	down	Q2YQ88_BRUA2	BAB1_1000	BAB1_1000	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YQB2	up	MNMA_BRUA2	BAB1_1607	mnmA trmU BAB1_1607	reviewed	False	True	False	True	True	False	False	False	True	5_crosswalk_missing_not_independently_selected			False	True	False
+Q2YQB6	up	Q2YQB6_BRUA2	BAB1_1650	BAB1_1650	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YQB9	up	Q2YQB9_BRUA2	BAB1_1647	BAB1_1647	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YQD6	up	UREG2_BRUA2	BAB1_1381	ureG2 BAB1_1381	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1381	True	False	True	True
+Q2YQD8	up	URE12_BRUA2	BAB1_1378	ureC2 BAB1_1378	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1378	True	False	True	True
+Q2YQE3	down	Q2YQE3_BRUA2	BAB1_1362	BAB1_1362	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YQE6	down	Q2YQE6_BRUA2	BAB1_1357	BAB1_1357	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YQG1	up	Q2YQG1_BRUA2	BAB1_1279	BAB1_1279	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YQG6	down	Q2YQG6_BRUA2	BAB1_1281	BAB1_1281	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YQH0	up	Q2YQH0_BRUA2	BAB1_1274	BAB1_1274	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YQH7	up	Q2YQH7_BRUA2	BAB1_1703	ftsH BAB1_1703	unreviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1703	True	False	True	False
+Q2YQI1	down	Q2YQI1_BRUA2	BAB1_1699	serC BAB1_1699	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YQI3	down	Q2YQI3_BRUA2	BAB1_1697	BAB1_1697	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YQJ3	up	Q2YQJ3_BRUA2	BAB1_1342	BAB1_1342	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YQJ6	up	Q2YQJ6_BRUA2	BAB1_1337	BAB1_1337	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YQK0	down	Q2YQK0_BRUA2	BAB1_1333	BAB1_1333	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YQK5	down	Q2YQK5_BRUA2	BAB1_1327	BAB1_1327	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YQK6	down	Q2YQK6_BRUA2	BAB1_1326	cobN BAB1_1326	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YQK7	down	Q2YQK7_BRUA2	BAB1_1325	cobO BAB1_1325	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YQN2	down	ILVC_BRUA2	BAB1_1399	ilvC BAB1_1399	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1399	True	False	True	False
+Q2YQN4	down	Q2YQN4_BRUA2	BAB1_1397	BAB1_1397	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YQP0	up	Q2YQP0_BRUA2	BAB1_1391	BAB1_1391	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YQP2	up	Q2YQP2_BRUA2	BAB1_1389	fluC crcB BAB1_1389	unreviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1389	True	False	True	True
+Q2YQQ0	down	Q2YQQ0_BRUA2	BAB1_2182	BAB1_2182	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YQS8	up	MIAB_BRUA2	BAB1_2154	miaB BAB1_2154	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_2154	True	False	True	False
+Q2YQU1	down	Q2YQU1_BRUA2	BAB1_2141	BAB1_2141	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YQV1	up	DNAJ_BRUA2	BAB1_2130	dnaJ BAB1_2130	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YQV3	down	Q2YQV3_BRUA2	BAB1_2128	BAB1_2128	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YQZ4	up	HSLU_BRUA2	BAB1_2080	hslU BAB1_2080	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YQZ8	up	Q2YQZ8_BRUA2	BAB1_2076	BAB1_2076	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YQZ9	up	Q2YQZ9_BRUA2	BAB1_2075	BAB1_2075	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YR23	up	Q2YR23_BRUA2	BAB1_2051	BAB1_2051	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YR34	up	Q2YR34_BRUA2	BAB1_2038	BAB1_2038	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YR35	up	Q2YR35_BRUA2	BAB1_2037	BAB1_2037	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YR76	down	Q2YR76_BRUA2	BAB1_1993	ppa BAB1_1993	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YRA5	down	RL14_BRUA2	BAB1_1245	rplN BAB1_1245	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YRA7	down	RL5_BRUA2	BAB1_1243	rplE BAB1_1243	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YRF8	down	Q2YRF8_BRUA2	BAB1_1302	BAB1_1302	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YRH4	up	Q2YRH4_BRUA2	BAB1_1676	BAB1_1676	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YRH8	down	Q2YRH8_BRUA2	BAB1_1672	BAB1_1672	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YRI3	up	Q2YRI3_BRUA2	BAB1_1655	gabD BAB1_1655	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YRI6	up	Q2YRI6_BRUA2	BAB1_1652	BAB1_1652	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YRJ0	down	EIPB_BRUA2	BAB1_1186	eipB BAB1_1186	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YRJ3	down	Q2YRJ3_BRUA2	BAB1_1192	clpS BAB1_1192	unreviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1192	True	False	True	True
+Q2YRK3	up	Q2YRK3_BRUA2	BAB1_1665	rpoH BAB1_1665	unreviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1665	True	False	True	False
+Q2YRK5	down	MASZ_BRUA2	BAB1_1663	glcB BAB1_1663	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1663	True	False	True	True
+Q2YRL5	down	Q2YRL5_BRUA2	BAB1_1537	BAB1_1537	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YRL8	down	Q2YRL8_BRUA2	BAB1_1534	BAB1_1534	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YRM2	up	Q2YRM2_BRUA2	BAB1_1530	uvrB BAB1_1530	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YRM6	up	Q2YRM6_BRUA2	BAB1_1514	aspC BAB1_1514	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YRN0	up	Q2YRN0_BRUA2	BAB1_1510	BAB1_1510	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YRN2	down	Q2YRN2_BRUA2	BAB1_1508	carB BAB1_1508	unreviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1508	True	False	True	True
+Q2YRP5	down	EFTS_BRUA2	BAB1_1183	tsf BAB1_1183	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	True
+Q2YRP7	down	RRF_BRUA2	BAB1_1181	frr BAB1_1181	reviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YRP8	down	Q2YRP8_BRUA2	BAB1_1180	BAB1_1180	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YRU2	down	Q2YRU2_BRUA2	BAB1_1229	BAB1_1229	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YRV0	down	Q2YRV0_BRUA2	BAB1_1221	BAB1_1221	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YRV7	down	Q2YRV7_BRUA2	BAB1_1214	BAB1_1214	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YRW5	down	QUEF_BRUA2	BAB1_1206	queF BAB1_1206	reviewed	False	True	False	True	True	True	False	True	False	46_namespace_loss_verified_on_frozen_C332	BAB1_1206	True	False	True	True
+Q2YRY2	up	Q2YRY2_BRUA2	BAB1_1591	BAB1_1591	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YRY3	up	Q2YRY3_BRUA2	BAB1_1763	BAB1_1763	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YRY8	down	Q2YRY8_BRUA2	BAB1_1758	purK BAB1_1758	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False
+Q2YRZ5	down	Q2YRZ5_BRUA2	BAB1_1749	BAB1_1749	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YRZ8	up	Q2YRZ8_BRUA2	BAB1_1744	BAB1_1744	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	False
+Q2YS19	down	Q2YS19_BRUA2	BAB1_1489	BAB1_1489	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			True	True	True
+Q2YS32	up	Q2YS32_BRUA2	BAB1_1408	ilvB BAB1_1408	unreviewed	True	True	True	False	True	True	True	False	False	C286_reconstructed			False	True	False

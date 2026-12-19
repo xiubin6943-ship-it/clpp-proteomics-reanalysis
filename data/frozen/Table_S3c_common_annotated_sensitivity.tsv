@@ -1,0 +1,5 @@
+analysis_set	annotation_source	background_genes	candidate_genes	a	b	c	d	OR_haldane	CI_lo	CI_hi	Fisher_P	note
+common_annotated	keyword	881	137	22	115	212	532	0.4881588999236058	0.30241426186896897	0.787988999268414	0.0021779646594019333	Exploratory unadjusted comparison; not a BH family.
+common_annotated	GO	881	137	21	116	164	580	0.6512516795595966	0.3983545344784483	1.0647017001689023	0.0866571783451276	Exploratory unadjusted comparison; not a BH family.
+all_eligible	keyword	1801	297	31	266	268	1236	0.544331128743174	0.3677500166745333	0.8057005147087366	0.001524302645911497	Reference whole-set comparison; q values for the seven-category families are in Table S3b.
+all_eligible	GO	1801	297	21	276	164	1340	0.6336424146820053	0.3969193056798775	1.0115474453839277	0.04701525267661477	Reference whole-set comparison; q values for the seven-category families are in Table S3b.

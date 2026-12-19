@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: Please cite this software and the original data sources when using these materials.
+type: software
+title: Code and supporting tables for Protein identity, annotation, and candidate selection shape functional enrichment in a Brucella abortus ΔclpP proteomics
+  reanalysis
+authors:
+- family-names: Yang
+  given-names: Xiubin
+- family-names: Xi
+  given-names: Yujie
+- family-names: Wang
+  given-names: Fuyu
+- family-names: Wen
+  given-names: Anbang
+- family-names: Zhang
+  given-names: Tinyan
+- family-names: Liu
+  given-names: Fengjiang
+keywords:
+- proteomics
+- functional enrichment
+- protein identifiers
+- reproducibility

@@ -1,0 +1,10 @@
+# Core analysis and figure dependencies (tested with Python 3.13.12)
+pandas==3.0.2
+numpy==2.4.4
+scipy==1.18.0
+matplotlib==3.10.8
+xlrd==2.0.1
+openpyxl==3.1.5
+requests==2.32.5
+# Required only for scripts/verify_mh_from_strata.py
+statsmodels==0.14.6

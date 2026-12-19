@@ -1,0 +1,12 @@
+software	version	use
+Python	3.13.12	package runtime
+pandas	3.0.2	table handling
+numpy	2.4.4	numerical operations
+scipy	1.18.0	Fisher exact test, chi-square
+matplotlib	3.10.8	figure rendering
+xlrd	2.0.1	reading the legacy .xls source table (MOESM6.xls)
+openpyxl	3.1.5	reading the two externally supplied workbooks, mmc5.xlsx and MOESM7.xlsx
+requests	2.32.5	optional UniProt retrieval script
+statsmodels	0.14.6	optional MH verification script (StratifiedTable)
+R	4.3.1	historical statistical environment, outside the Python reconstruction
+ggplot2	4.0.3	earlier figures only, outside the current plotting scripts

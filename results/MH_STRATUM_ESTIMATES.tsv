@@ -1,0 +1,11 @@
+stratum	n	candidate_total	noncandidate_total	a_candidate_in_category	b_candidate_outside	c_noncandidate_in_category	d_noncandidate_outside	raw_or	informative_for_candidate_or	reason_if_not_informative	haldane_or	haldane_pseudo_per_cell
+1	208	0	208	0	0	41	167		no	no candidate in stratum (candidate total = 0); candidate-vs-noncandidate OR undefined	4.036144578313253	0.5
+2	208	0	208	0	0	38	170		no	no candidate in stratum (candidate total = 0); candidate-vs-noncandidate OR undefined	4.428571428571429	0.5
+3	207	0	207	0	0	29	178		no	no candidate in stratum (candidate total = 0); candidate-vs-noncandidate OR undefined	6.0508474576271185	0.5
+4	208	0	208	0	0	26	182		no	no candidate in stratum (candidate total = 0); candidate-vs-noncandidate OR undefined	6.886792452830188	0.5
+5	207	0	207	0	0	35	172		no	no candidate in stratum (candidate total = 0); candidate-vs-noncandidate OR undefined	4.859154929577465	0.5
+6	208	0	208	0	0	31	177		no	no candidate in stratum (candidate total = 0); candidate-vs-noncandidate OR undefined	5.634920634920635	0.5
+7	207	0	207	0	0	28	179		no	no candidate in stratum (candidate total = 0); candidate-vs-noncandidate OR undefined	6.298245614035087	0.5
+8	208	55	153	6	49	24	129	0.6581632653061225	yes		0.6940836940836941	0.0
+9	207	125	82	16	109	10	72	1.0568807339449542	yes		1.0404435746901501	0.0
+10	208	157	51	9	148	6	45	0.4560810810810811	yes		0.4478114478114478	0.0

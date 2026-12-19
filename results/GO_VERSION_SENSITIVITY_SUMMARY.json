@@ -1,0 +1,70 @@
+{
+  "go-basic_2026-03-25.obo": {
+    "data_version": "releases/2026-03-25",
+    "sha256": "a77e356737dab39a4f620dce35fc4d6eb531c4b6153af6cacaaa322b49b804bd",
+    "information_flow": {
+      "a": 21.0,
+      "b": 276.0,
+      "c": 164.0,
+      "d": 1340.0,
+      "OR": 0.6336424146820053,
+      "CI_lo": 0.39692271723531636,
+      "CI_hi": 1.0115387511216969,
+      "p": 0.04701525267661477,
+      "obo": "go-basic_2026-03-25.obo",
+      "category": "information_flow",
+      "n_category_genes": 185,
+      "n_category_candidates": 21,
+      "rank": 1,
+      "q": 0.3291067687363034
+    },
+    "frozen_concordance": {
+      "a": NaN,
+      "b": NaN,
+      "c": NaN,
+      "d": NaN,
+      "OR": NaN,
+      "CI_lo": NaN,
+      "CI_hi": NaN,
+      "p": NaN,
+      "obo": "go-basic_2026-03-25.obo",
+      "category": "__concordance__",
+      "n_category_genes": 1798,
+      "n_category_candidates": 1801
+    }
+  },
+  "go-basic_princeton_2026-07-26.obo": {
+    "data_version": "releases/2026-07-26",
+    "sha256": "b08d45b268b8c24ccb2513dbbbc7d4df9f6521c099b413f79eb31e06e0fa3bcc",
+    "information_flow": {
+      "a": 21.0,
+      "b": 276.0,
+      "c": 164.0,
+      "d": 1340.0,
+      "OR": 0.6336424146820053,
+      "CI_lo": 0.39692271723531636,
+      "CI_hi": 1.0115387511216969,
+      "p": 0.04701525267661477,
+      "obo": "go-basic_princeton_2026-07-26.obo",
+      "category": "information_flow",
+      "n_category_genes": 185,
+      "n_category_candidates": 21,
+      "rank": 1,
+      "q": 0.3291067687363034
+    },
+    "frozen_concordance": {
+      "a": NaN,
+      "b": NaN,
+      "c": NaN,
+      "d": NaN,
+      "OR": NaN,
+      "CI_lo": NaN,
+      "CI_hi": NaN,
+      "p": NaN,
+      "obo": "go-basic_princeton_2026-07-26.obo",
+      "category": "__concordance__",
+      "n_category_genes": 1800,
+      "n_category_candidates": 1801
+    }
+  }
+}
